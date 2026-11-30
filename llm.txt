@@ -1,15 +1,15 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-11-29T08:29:08
-Date: 2026-11-29
+Generated: 2026-11-30T17:31:43
+Date: 2026-11-30
 
 Public scope: this file is generated from curated cards and today's shortlist only.
 Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vault.
 
 ## Status
 
-- Total curated cards: 1077
-- Buckets: 77
+- Total curated cards: 1151
+- Buckets: 100
 
 ## Bucket summary
 
@@ -18,38 +18,53 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Agent Infrastructure / Communications: 3
 - Agent Infrastructure / Credentials: 1
 - Agent Infrastructure / Personal AI: 1
-- Agent Memory / Context: 87
-- Agent Reliability / Evals & Production: 37
-- Agent Security / Governance: 73
+- Agent Memory / Context: 93
+- Agent Reliability / Evals & Production: 39
+- Agent Security / Governance: 75
+- AI Agents / Local-first: 1
 - AI Infrastructure / Identity & Access: 1
-- AI Infrastructure / Local Inference: 1
+- AI Infrastructure / Local Inference: 2
 - Audio / Music Intelligence: 1
 - Audio / Music Tools: 3
 - Audio / Speech Processing: 1
-- Automation / Event Workflows: 32
+- Automation / Event Workflows: 35
 - Broadcast / Playout / Automation: 7
+- Creative / Documentation: 1
+- Creative / Game Development: 1
+- Creative / Motion Design: 2
+- Creative / Vector Graphics: 1
+- Creative / Video Editing: 1
 - CRM / Relationship Intelligence: 1
 - Design / Agent QA: 1
-- Design / Image Editing: 15
-- Design Systems / Visual QA: 44
+- Design / Image Editing: 18
+- Design Systems / Visual QA: 46
+- Development / Architecture QA: 1
+- Development / Design Review: 1
 - Development / Performance Engineering: 1
+- Development / Release QA: 1
+- Development / Skill Management: 1
+- Development / Verification: 1
 - Device Control / Capture: 9
 - Device Integration / Local-First Systems: 1
 - Document Parsing / Ingestion: 23
 - Editorial / Writing QA: 1
-- Font Creation / Typography Tools: 18
+- Font Creation / Typography Tools: 19
 - Full-Song AI / Suno Alternatives: 15
-- Infographics / Visual Storytelling: 49
+- Infographics / Visual Storytelling: 51
+- Infrastructure / Networking: 1
 - Infrastructure / Remote Workstation: 1
 - Infrastructure / Server Management: 1
+- Infrastructure / Software Distribution: 1
 - Interactive Reports / Data Apps: 11
-- Lancelot / Agent Infrastructure: 176
+- Knowledge / Mind Mapping: 1
+- Lancelot / Agent Infrastructure: 195
 - Learning / Agent Harness: 1
 - LLM Engineering / RAG & Retrieval: 1
 - LLM Engineering / Reasoning & Evals: 2
 - Local AI / Edge Inference: 1
 - Local AI / Inference Infrastructure: 1
 - Local AI / Portable Runtime Infrastructure: 3
+- Media / Broadcast Infrastructure: 1
 - Media / Linear Streaming: 1
 - Media / Social Monitoring: 11
 - Media Kits / Brand Automation: 3
@@ -57,7 +72,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Media Tools / Mobile Image Workbench: 1
 - Mixing / Mastering / Audio Engineering: 13
 - Monitoring / Change Intelligence: 3
-- Music Generation / AI Music: 8
+- Music Generation / AI Music: 9
 - Newsroom / Data Journalism: 20
 - Newsroom / Source Security: 1
 - Offline / Field Computing: 1
@@ -67,20 +82,28 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - OSINT / Field Tooling: 1
 - OSINT / GEOINT & Image Forensics: 1
 - OSINT / Investigations: 37
+- Personal Analytics / Local-first: 1
 - Personal Knowledge / Capture: 1
 - Personal Knowledge / Reading: 1
 - Publishing / Layout / PDF: 15
 - Radio / Audio Ops: 28
 - Research / Agent Context / Reading: 1
+- Research / Agent Skills: 1
+- Research / Evidence Graphs: 1
 - Research / Evidence Synthesis: 1
+- Research / Graph Visualization: 1
+- Research / Source Adapters: 1
+- Research / Transcription: 1
 - Research Infrastructure / Search: 1
 - Reverse Engineering / Binary Analysis: 24
-- Search / Retrieval Engineering: 40
+- Search / Retrieval Engineering: 43
+- Security / AI Evaluation: 3
+- Security / Learning: 1
 - Security / Learning & Discovery Sources: 2
 - Social Media / Content Ops: 5
 - Software Architecture / Design References: 2
-- Speech / TTS & Voice: 37
-- System Architecture / Engineering Patterns: 39
+- Speech / TTS & Voice: 38
+- System Architecture / Engineering Patterns: 41
 - Telegram Bots / Automation: 3
 - Video Production / Editing: 106
 - Video Production / Enhancement: 1
@@ -93,12 +116,10 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Today's run
 
-- items=1751
-- errors=0
-- KEEP: 82
-- WATCH: 789
-- SKIP: 693
-- NOISE: 285
+- KEEP: 81
+- WATCH: 778
+- SKIP: 657
+- NOISE: 243
 
 # CURATED CARDS
 
@@ -271,7 +292,7 @@ Compare one existing Lancelot task against the trace schema and local engine abs
 
 ## BUCKET: Agent Memory / Context
 
-Cards: 87
+Cards: 93
 
 ### 23skdu/longbow
 
@@ -379,6 +400,29 @@ PROJECT:
 NEXT:
 Pilot on one disposable project and verify whether a failed command can
 be retrieved together with exact raw output and surrounding context.
+
+---
+
+### AsherChenShi/agent-memory-hub
+
+URL: https://github.com/AsherChenShi/agent-memory-hub
+VERDICT: KEEP
+SCORE: 18
+STARS: 8
+
+WHAT:
+Git for Agent Memory — local-first, human-auditable memory & context governance across Codex, Claude Code, Antigravity, Gemini CLI, and any MCP client.
+
+Источник: [README.md](https://github.com/AsherChenShi/agent-memory-hub/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Markdown+Git canonical, FTS5 derived index, MCP; сопоставить с Project Brain.
+
+PROJECT:
+Project Brain / Noosphere.
+
+NEXT:
+Сравнить canonical Markdown и derived FTS5 на отдельном тестовом vault.
 
 ---
 
@@ -547,6 +591,29 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только при сохранении отдельной архитектурной роли.
+
+---
+
+### edsml-jz2321/QuoteMem
+
+URL: https://github.com/edsml-jz2321/QuoteMem
+VERDICT: KEEP
+SCORE: 18
+STARS: 7
+
+WHAT:
+Long-term memory for AI agents that keeps the exact words behind every memory. Updates keep the old version, and a forget request is carried out and stays forgotten. One local service shared by Claude Code, Codex CLI, Cursor, OpenCode, Gemini CLI, Cline, goose, OpenClaw, DSH and any MCP client. MIT.
+
+Источник: [README.md](https://github.com/edsml-jz2321/QuoteMem/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Цитаты с байтовыми диапазонами, версии и tombstones забвения; донор provenance для Lancelot. Забвение в выдаче не равно уничтожению данных.
+
+PROJECT:
+Lancelot / Noosphere.
+
+NEXT:
+Проверить исправление факта и забывание на синтетическом диалоге; сверить цитаты с оригиналом.
 
 ---
 
@@ -1151,6 +1218,29 @@ PROJECT:
 
 NEXT:
 TRY на одном репозитории с реальными повторяющимися сбоями; измерить, сокращает ли система повторное расследование уже известных проблем.
+
+---
+
+### mvplab-ai/agentdream
+
+URL: https://github.com/mvplab-ai/agentdream
+VERDICT: KEEP
+SCORE: 18
+STARS: 8
+
+WHAT:
+Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfaces insights. Any model, local-first.
+
+Источник: [README.md](https://github.com/mvplab-ai/agentdream/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Консолидация памяти в новую копию, diff и подтверждение владельца, детерминированный offline backend; Noosphere.
+
+PROJECT:
+Noosphere / Project Brain.
+
+NEXT:
+Запустить детерминированный dry-run на копии искусственной памяти и проверить diff с источниками.
 
 ---
 
@@ -1800,6 +1890,29 @@ Run bundled demo on a separate vault; test correction, withdrawal and source tra
 
 ---
 
+### TAIPANBOX/engram
+
+URL: https://github.com/TAIPANBOX/engram
+VERDICT: KEEP
+SCORE: 18
+STARS: 6
+
+WHAT:
+SQLite of agent memory — single-file, embeddable, zero-config. Episodic + semantic memory, hybrid BM25+vector recall, bitemporal facts, spreading-activation, working memory, async API, LLM compression, Ebbinghaus decay, GDPR forget, multi-agent, MCP-native.
+
+Источник: [README.md](https://github.com/TAIPANBOX/engram/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Один файл, эпизоды, бitemporal facts, provenance и entity graph; сравнить с существующей памятью без миграции.
+
+PROJECT:
+Noosphere / Lancelot.
+
+NEXT:
+На искусственном наборе фактов проверить временные запросы, источники и исправления.
+
+---
+
 ### tanlnm512/cairn
 
 URL: https://github.com/tanlnm512/cairn
@@ -1823,6 +1936,29 @@ PROJECT:
 NEXT:
 Test the structural graph on one medium local repository and compare
 precise vs fuzzy blast-radius results.
+
+---
+
+### tazwaryayyyy/memoire-ai
+
+URL: https://github.com/tazwaryayyyy/memoire-ai
+VERDICT: KEEP
+SCORE: 18
+STARS: 6
+
+WHAT:
+Local-first semantic memory engine and MCP server for AI coding agents: SQLite + ONNX, zero cloud or LLM calls.
+
+Источник: [README.md](https://github.com/tazwaryayyyy/memoire-ai/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+SQLite+ONNX, trust по результатам применения уроков; held-out эксперимент не показал улучшения, полезный отрицательный результат для T2R/T5.
+
+PROJECT:
+Lancelot / Noosphere.
+
+NEXT:
+Разобрать опубликованный отрицательный эксперимент и сопоставить контрольные условия с T2R/T5.
 
 ---
 
@@ -2179,6 +2315,29 @@ NEXT:
 
 ---
 
+### xinzzu/Memoria
+
+URL: https://github.com/xinzzu/Memoria
+VERDICT: KEEP
+SCORE: 18
+STARS: 6
+
+WHAT:
+Second brain offline for AI coding tools — capture sessions from Claude, Codex, Gemini, Copilot & more, recall anywhere via MCP + dashboard. Local-first, MIT.
+
+Источник: [README.md](https://github.com/xinzzu/Memoria/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Перенос истории coding agents через MCP; beta, локальное хранение, внешняя inference опциональна; сравнить с Brain.
+
+PROJECT:
+Project Brain / Pitwall.
+
+NEXT:
+Сравнить recall двух искусственных сессий с текущим Brain и поиском по истории.
+
+---
+
 ### yukyeongleee/wikitrace
 
 URL: https://github.com/yukyeongleee/wikitrace
@@ -2272,7 +2431,7 @@ DEEP STUDY архитектуры; lab только после понимани�
 
 ## BUCKET: Agent Reliability / Evals & Production
 
-Cards: 37
+Cards: 39
 
 ### Adi15Jain/cf_ai_next_doctor
 
@@ -2639,6 +2798,29 @@ NEXT:
 
 ---
 
+### LeonEvo1103/surfaceloom
+
+URL: https://github.com/LeonEvo1103/surfaceloom
+VERDICT: KEEP
+SCORE: 18
+STARS: 23
+
+WHAT:
+Open-source AI agent testing framework for browser and native desktop apps, with explicit tool effects, evidence, lifecycle, and trace contracts.
+
+Источник: [README.md](https://github.com/LeonEvo1103/surfaceloom/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Проверка фактического эффекта, denial=0 вызовов, approval=1 вызов; экспериментальный API.
+
+PROJECT:
+Noosphere Security Lab / Lancelot.
+
+NEXT:
+В демо проверить denial=0 и approval=1 по независимому состоянию ресурса.
+
+---
+
 ### litefuse/litefuse
 
 URL: https://github.com/litefuse/litefuse
@@ -2807,6 +2989,29 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только при сохранении отдельной архитектурной роли.
+
+---
+
+### pierridotite/explore-compile-replay
+
+URL: https://github.com/pierridotite/explore-compile-replay
+VERDICT: KEEP
+SCORE: 18
+STARS: 6
+
+WHAT:
+Explore once with an agent, compile to a standard test, replay in CI with no model. A pattern and an open contract for deterministic agent testing.
+
+Источник: [README.md](https://github.com/pierridotite/explore-compile-replay/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Исследовательский агент один раз строит воспроизводимый тест; CI без LLM, проверка реальных assertions.
+
+PROJECT:
+Noosphere / Engineering QA.
+
+NEXT:
+Взять демонстрационное приложение, скомпилировать исследовательскую трассу в тест и повторить без LLM.
 
 ---
 
@@ -3069,7 +3274,7 @@ NEXT:
 
 ## BUCKET: Agent Security / Governance
 
-Cards: 73
+Cards: 75
 
 ### 0xNyk/agent-security
 
@@ -4078,6 +4283,29 @@ NEXT:
 
 ---
 
+### Godcreatebugs/raytrace-cli
+
+URL: https://github.com/Godcreatebugs/raytrace-cli
+VERDICT: KEEP
+SCORE: 29
+STARS: 122
+
+WHAT:
+Sandbox to create a local isolation for agentic run. "Eye of Sauron" for agents, observe everything from file access to network calls with rayTrace sandbox
+
+Источник: [README.md](https://github.com/Godcreatebugs/raytrace-cli/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Наблюдение фактического файлового и сетевого поведения; проверить границы sandbox и телеметрию до запуска.
+
+PROJECT:
+Noosphere Security Lab / Infrastructure Doctor.
+
+NEXT:
+Изучить backend изоляции и телеметрию, затем проверить тестовую файловую операцию.
+
+---
+
 ### GoldenWing-360/claude-security-skills
 
 URL: https://github.com/GoldenWing-360/claude-security-skills
@@ -4178,6 +4406,29 @@ NEXT:
 - deterministic_validators.
 
 Сравнить с Berkeley skill и Skill Factory contract.
+
+---
+
+### hatchet-dev/brickie
+
+URL: https://github.com/hatchet-dev/brickie
+VERDICT: KEEP
+SCORE: 29
+STARS: 132
+
+WHAT:
+Run durable sandboxes in your own cloud / k8s cluster
+
+Источник: [README.md](https://github.com/hatchet-dev/brickie/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Снимки и fork/restore изолированных рабочих сред; требует Kubernetes/Hatchet, не ставить на Duke.
+
+PROJECT:
+Lancelot / Infrastructure.
+
+NEXT:
+Изучить контракт snapshot/restore и fork на примере прерванной задачи.
 
 ---
 
@@ -6376,6 +6627,33 @@ event/proof formats без заимствования всего runtime.
 
 ---
 
+## BUCKET: AI Agents / Local-first
+
+Cards: 1
+
+### Bino5150/lumina
+
+URL: https://github.com/Bino5150/lumina
+VERDICT: KEEP
+SCORE: 0
+STARS: 197
+
+WHAT:
+Apache-2.0 Python/PySide6 agent, локальные и облачные backends, Telegram, CLI, память. Автор тестировал на Quadro T1000 4 ГБ.
+
+Источник: [docs/memory.md](https://github.com/Bino5150/lumina/blob/HEAD/docs/memory.md).
+
+FIT:
+Донор разделения постоянной, эпизодической и архивной памяти; привилегированные записи только после одобрения владельца.
+
+PROJECT:
+Lancelot / Noosphere.
+
+NEXT:
+Изучить storage write invariant, привязку одобрения к содержимому записи и ограничение контекста.
+
+---
+
 ## BUCKET: AI Infrastructure / Identity & Access
 
 Cards: 1
@@ -6403,7 +6681,7 @@ Inspect the license and current supported usage first; run only an authorized is
 
 ## BUCKET: AI Infrastructure / Local Inference
 
-Cards: 1
+Cards: 2
 
 ### DA3M0/Cheetah
 
@@ -6423,6 +6701,29 @@ Duke CPU workers; Camelot Vulkan experiment; Noosphere model routing.
 
 NEXT:
 Benchmark a small supported model against llama.cpp with identical tasks; record memory, startup, throughput and structured-output validity.
+
+---
+
+### magnitudedev/magnitude
+
+URL: https://github.com/magnitudedev/magnitude
+VERDICT: KEEP
+SCORE: 0
+STARS: 9286
+
+WHAT:
+Apache-2.0 inference engine на Rust; размещение экспертов MoE в VRAM, RAM и SSD, упреждающее чтение и speculative decoding.
+
+Источник: [docs/hardware.mdx](https://github.com/magnitudedev/magnitude/blob/HEAD/docs/hardware.mdx).
+
+FIT:
+Проверить, расширяет ли управляемая подгрузка веса доступных моделей на RTX 4050 6 ГиБ.
+
+PROJECT:
+Noosphere / Camelot.
+
+NEXT:
+Сравнить один GGUF с Ollama, затем одну совместимую MoE; измерять TTFT, decode, RAM/VRAM, I/O и качество.
 
 ---
 
@@ -6545,7 +6846,7 @@ Compare original -> Whisper, Voice Isolator -> Whisper and Fision -> Whisper on 
 
 ## BUCKET: Automation / Event Workflows
 
-Cards: 32
+Cards: 35
 
 ### 0000F8/n8n-nodes-saltapp
 
@@ -6565,6 +6866,29 @@ PROJECT:
 
 NEXT:
 Prototype one non-critical approval gate where n8n pauses and the authoritative system records both request and decision.
+
+---
+
+### a895047059/nodebudget-vps-bench
+
+URL: https://github.com/a895047059/nodebudget-vps-bench
+VERDICT: KEEP
+SCORE: 24
+STARS: 0
+
+WHAT:
+Zero-dependency Linux 4K random fsync tail-latency & SQLite WAL webhook contention benchmark CLI for self-hosted n8n / AI agents (NodeBudget)
+
+Источник: [README.md](https://github.com/a895047059/nodebudget-vps-bench/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+fsync tail latency и конкуренция SQLite; Infrastructure Doctor; тест на отдельном диске вне пиковой нагрузки, выводы автора не универсальны.
+
+PROJECT:
+Infrastructure Doctor / Duke.
+
+NEXT:
+Изучить код, затем измерить fsync p50/p99 и contention на отдельной временной БД вне пиковой нагрузки.
 
 ---
 
@@ -7060,16 +7384,23 @@ SCORE: 35
 STARS: 38
 
 WHAT:
-Personal agent with computer, schedules, memory, approvals and evals.
+Самостоятельный персональный агент команды n8n: Node.js/Fastify, Pi runtime, PostgreSQL и pg-boss, отдельные контейнеры workspace и браузера, web/desktop/Telegram/WhatsApp. n8n не является обязательным движком. Apache-2.0; research preview.
 
 FIT:
-Отдельный донорский паттерн для **Duke / n8n / automation**: personal agent with computer, schedules, memory, approvals and evals. Карточка сохранена после ручного разбора daily-улова, а не только по автоматическому score.
+Фундаментальный референс для Lancelot, а не предложение заменить его. Особенно ценны:
+
+- Task Ledger: различение Task, Session и Turn; независимые сохраняемые задачи в общей беседе, результаты без обязательного повторного вызова координатора.
+- Proactivity Engine: события и сроки, детерминированная проверка изменений, малый классификатор, эскалация неопределённых случаев, подготовка и ограниченные уведомления. Backlog не равен обязательству.
+- Память: заметки с источниками и подтверждающими цитатами, отдельная история, версионирование и архивирование. Персональные факты основаны на сообщениях владельца; learned skills — отдельные процедуры, не полномочия.
+- Learned skills: индекс и дозированная загрузка тела, лимит 40 навыков и 6000 символов на навык; фоновая активность не пишет навыки; редактирование владельцем защищает от автоматической перезаписи.
+- Trust/Vault: серверная проверка полномочий, одноразовое подтверждение конкретного действия, секреты отделены от модели. Семантическое решение checker остаётся вероятностным.
+- Sign in with ChatGPT: документированный вариант подключения подписки; исходники авторизации и фактическая доступность на нашем аккаунте ещё не проверены.
 
 PROJECT:
-Duke / n8n / automation.
+Lancelot / Noosphere / ChatGPT Plan Lab. Сравнить четыре подсистемы: Task Ledger, Proactivity Engine, Learned Skills, Sign in with ChatGPT. Для малых моделей изучить экономию контекста, не переносить тяжёлый runtime целиком.
 
 NEXT:
-**DEEP STUDY + COMPARE** — сравнить с ближайшими существующими карточками и брать в работу только при явном выигрыше по нашему сценарию.
+**FOUNDATIONAL SOURCE + TRY** — сравнить четыре подсистемы с фактическим состоянием Lancelot после аудита 27.11.2026. Отдельное испытание на синтетических данных только после preflight; не менять действующий агент и его настройки.
 
 ---
 
@@ -7112,6 +7443,52 @@ PROJECT:
 
 NEXT:
 TRY against a disposable/self-hosted n8n instance and verify execution metrics, alerting and API stability.
+
+---
+
+### purkat0301-sys/n8n-workflow-diff
+
+URL: https://github.com/purkat0301-sys/n8n-workflow-diff
+VERDICT: KEEP
+SCORE: 18
+STARS: 0
+
+WHAT:
+A readable semantic diff for n8n workflow JSON: ignores node positions and ids, detects renames, hides secrets, outputs text, Markdown or JSON, plugs into git diff. Zero dependencies.
+
+Источник: [README.md](https://github.com/purkat0301-sys/n8n-workflow-diff/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Семантический diff workflow, игнорирование координат и служебных id, заявленная редакция секретов; synthetic fixtures.
+
+PROJECT:
+Duke / Skill Fabrique.
+
+NEXT:
+Сравнить два синтетических workflow с перестановкой nodes и изменением параметра; проверить скрытие тестового секрета.
+
+---
+
+### saizul/n8n-automation-skills
+
+URL: https://github.com/saizul/n8n-automation-skills
+VERDICT: KEEP
+SCORE: 27
+STARS: 0
+
+WHAT:
+Agent Skills for Claude Code and Codex to design, lint, debug and secure n8n workflows: error-workflow alerts, webhook HMAC verification, expression checks, Docker queue-mode self-hosting, AI agent cost control and Markdown/Mermaid docs. Tested Python scripts read your workflow JSON offline.
+
+Источник: [README.md](https://github.com/saizul/n8n-automation-skills/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+8 skills, семь offline Python-проверок экспортов workflow; Skill Fabrique и Duke, без доступа к живому n8n.
+
+PROJECT:
+Skill Fabrique / Duke.
+
+NEXT:
+Запустить offline-проверки на искусственном workflow JSON, затем на обезличенном экспорте.
 
 ---
 
@@ -7446,6 +7823,164 @@ WATCH до появления реальной AoIP-задачи; сохрани
 
 ---
 
+## BUCKET: Creative / Documentation
+
+Cards: 1
+
+### Second-Dawn-Lab/snipmunk
+
+URL: https://github.com/Second-Dawn-Lab/snipmunk
+VERDICT: KEEP
+SCORE: 0
+STARS: 15
+
+WHAT:
+MIT Windows 10/11 screenshot clipboard, аннотации, OCR, redaction, запись экрана и пошаговые гайды с экспортом Markdown/HTML/PDF/Word.
+
+Источник: [README.md](https://github.com/Second-Dawn-Lab/snipmunk/blob/HEAD/README.md).
+
+FIT:
+Донор накопления скриншотов и построения инструкций из действий.
+
+PROJECT:
+Media Factory / Technical Documentation.
+
+NEXT:
+Изучить форматы .snpd/.snpr и UI workflow для возможного Linux-аналога.
+
+---
+
+## BUCKET: Creative / Game Development
+
+Cards: 1
+
+### nexu-io/opengame
+
+URL: https://github.com/nexu-io/opengame
+VERDICT: KEEP
+SCORE: 0
+STARS: 3926
+
+WHAT:
+Apache-2.0 агентная игровая студия; 25 заявленных шаблонов HTML5/Three.js, logic.js, дизайн-документы, браузерные проверки.
+
+Источник: [README.md](https://github.com/nexu-io/opengame/blob/HEAD/README.md).
+
+FIT:
+Разделение симуляции, ассетов и визуального слоя для обучающих симуляторов.
+
+PROJECT:
+UZ Simulator / WSB.
+
+NEXT:
+Изучить один шаблон и проверку детерминированной логики на синтетических данных.
+
+---
+
+## BUCKET: Creative / Motion Design
+
+Cards: 2
+
+### motion-canvas/motion-canvas
+
+URL: https://github.com/motion-canvas/motion-canvas
+VERDICT: KEEP
+SCORE: 0
+STARS: 20589
+
+WHAT:
+MIT TypeScript библиотека генераторов анимации и редактор живого предпросмотра, ориентирована на информативную векторную анимацию.
+
+Источник: [README.md](https://github.com/motion-canvas/motion-canvas/blob/HEAD/README.md).
+
+FIT:
+Сопоставить последовательное описание движения с frame-based Remotion.
+
+PROJECT:
+Motion Lab.
+
+NEXT:
+Воспроизвести E01 и X01 с одинаковыми параметрами и контрольными кадрами.
+
+---
+
+### petergyang/video-explainer
+
+URL: https://github.com/petergyang/video-explainer
+VERDICT: KEEP
+SCORE: 0
+STARS: 704
+
+WHAT:
+MIT skill создания объясняющих видео через HyperFrames, FFmpeg, TTS, субтитры и покадровое ревью.
+
+Источник: [README.md](https://github.com/petergyang/video-explainer/blob/HEAD/README.md).
+
+FIT:
+Изучить pipeline сценарий → сцены → озвучка → QA и удобство комментариев к кадрам.
+
+PROJECT:
+Motion Lab / Media Factory.
+
+NEXT:
+Сравнить один короткий ролик с нашим Remotion workflow.
+
+---
+
+## BUCKET: Creative / Vector Graphics
+
+Cards: 1
+
+### Microck/openvector
+
+URL: https://github.com/Microck/openvector
+VERDICT: KEEP
+SCORE: 0
+STARS: 603
+
+WHAT:
+MIT Rust-движок трассировки: браузер, desktop, CLI, Node API, палитры, сегментация, SVG/PDF/EPS/DXF и другие экспорты.
+
+Источник: [docs/usage.md](https://github.com/Microck/openvector/blob/HEAD/docs/usage.md).
+
+FIT:
+Получать редактируемые SVG для иллюстраций и анимации.
+
+PROJECT:
+Draw Beautiful / Motion Lab.
+
+NEXT:
+Сравнить с Inkscape на одном несекретном изображении: геометрия, узлы, редактируемость.
+
+---
+
+## BUCKET: Creative / Video Editing
+
+Cards: 1
+
+### samuelgursky/davinci-resolve-mcp
+
+URL: https://github.com/samuelgursky/davinci-resolve-mcp
+VERDICT: KEEP
+SCORE: 0
+STARS: 4502
+
+WHAT:
+MIT MCP для официального DaVinci Resolve Scripting API, монтаж, медиатека, Fusion, Fairlight, render и анализ. README v5.7.6.
+
+Источник: [README.md](https://github.com/samuelgursky/davinci-resolve-mcp/blob/HEAD/README.md).
+
+FIT:
+Связать программные рендеры, транскрипцию и финальный монтаж.
+
+PROJECT:
+Media Factory / Motion Lab.
+
+NEXT:
+Проверить установленную версию/редакцию и провести read-only тест в пустом проекте.
+
+---
+
 ## BUCKET: CRM / Relationship Intelligence
 
 Cards: 1
@@ -7498,7 +8033,7 @@ Run read-only critique against existing screens; compare proposed edits to our d
 
 ## BUCKET: Design / Image Editing
 
-Cards: 15
+Cards: 18
 
 ### bumicodes/draw-beautiful
 
@@ -7560,6 +8095,29 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только при сохранении отдельной архитектурной роли.
+
+---
+
+### cheetohsum/Steep
+
+URL: https://github.com/cheetohsum/Steep
+VERDICT: KEEP
+SCORE: 20
+STARS: 6
+
+WHAT:
+Free, open-source RAW photo editor for Windows, macOS and Linux. A modern RawTherapee fork with AI masking, film looks and colour grading.
+
+Источник: [README.md](https://github.com/cheetohsum/Steep/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+RawTherapee fork, Linux AppImage, агентный интерфейс; новые функции неоднородной зрелости.
+
+PROJECT:
+Draw Beautiful.
+
+NEXT:
+Сравнить обработку одного RAW с RawTherapee, проверить Linux AppImage и MCP отдельно.
 
 ---
 
@@ -7627,6 +8185,29 @@ NEXT:
 
 ---
 
+### IT-BAER/photobaer
+
+URL: https://github.com/IT-BAER/photobaer
+VERDICT: KEEP
+SCORE: 25
+STARS: 6
+
+WHAT:
+Browser image editor with layers, adjustment layers, layer styles, blend modes and PSD open/save. Rust/WebAssembly engine, WebGPU viewer, works offline.
+
+Источник: [README.md](https://github.com/IT-BAER/photobaer/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+AGPL browser PSD editor, локальные слои и маски; проверить round-trip PSD и offline режим.
+
+PROJECT:
+Draw Beautiful.
+
+NEXT:
+Проверить round-trip на синтетическом PSD со слоями и масками, затем offline режим.
+
+---
+
 ### jtydhr88/ComfyArt
 
 URL: https://github.com/jtydhr88/ComfyArt
@@ -7666,6 +8247,29 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только при сохранении отдельной архитектурной роли.
+
+---
+
+### metiutek/editorimage-ai
+
+URL: https://github.com/metiutek/editorimage-ai
+VERDICT: KEEP
+SCORE: 25
+STARS: 11
+
+WHAT:
+Open-source AI image editor you drive with words: layers, masks, generative fill, image-to-image, background removal. A Photoshop/GIMP alternative with 62 MCP tools for Claude Code, Cursor and Codex. Runs locally or with your OpenAI, Gemini, Stability or Replicate API key.
+
+Источник: [README.md](https://github.com/metiutek/editorimage-ai/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+pedit, слои/маски, MCP, локальные или облачные модели; тест на синтетическом изображении.
+
+PROJECT:
+Draw Beautiful.
+
+NEXT:
+На синтетической картинке проверить слои, маски, undo и локальную обработку.
 
 ---
 
@@ -7822,7 +8426,7 @@ WATCH и сравнение с более зрелым PhotoCraft по memory mo
 
 ## BUCKET: Design Systems / Visual QA
 
-Cards: 44
+Cards: 46
 
 ### 0design/ai-native-design-framework
 
@@ -8422,6 +9026,29 @@ Reference, не adoption: domain-specific и privileged deployment surface.
 GitHub `NOASSERTION`
 → fallback inspect LICENSE
 → license classification + provenance.
+
+---
+
+### jakubkrehel/outtrue
+
+URL: https://github.com/jakubkrehel/outtrue
+VERDICT: KEEP
+SCORE: 20
+STARS: 97
+
+WHAT:
+Oxlint rules that keep code on the design system: tokens, props, imports and composition.
+
+Источник: [README.md](https://github.com/jakubkrehel/outtrue/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Oxlint для React/Tailwind v4, токены и допустимые компоненты; детерминированный дизайн-QA.
+
+PROJECT:
+WSB / Skill Fabrique.
+
+NEXT:
+Применить правила к маленькому React/Tailwind v4 fixture с намеренными нарушениями.
 
 ---
 
@@ -9655,6 +10282,29 @@ NEXT:
 
 ---
 
+### webkubor/logo-brand-designer
+
+URL: https://github.com/webkubor/logo-brand-designer
+VERDICT: KEEP
+SCORE: 33
+STARS: 67
+
+WHAT:
+为项目设计/重设计/验收品牌标识的 agent skill：交付 design token、设计理念、透明底 1:1 SVG、离线评审页与真实截图。Logo design & brand identity skill for AI agents (design tokens, SVG, review page, screenshots).
+
+Источник: [README.md](https://github.com/webkubor/logo-brand-designer/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Этапы силуэт → цвет → проверка размеров и фонов → SVG; локальные инструменты, hosted режим не нужен.
+
+PROJECT:
+Skill Fabrique / Draw Beautiful.
+
+NEXT:
+Проверить локальный workflow на вымышленном бренде: силуэт, размеры, фон, SVG.
+
+---
+
 ### yuvrajangadsingh/brandmd
 
 URL: https://github.com/yuvrajangadsingh/brandmd
@@ -9985,6 +10635,60 @@ NEXT:
 
 ---
 
+## BUCKET: Development / Architecture QA
+
+Cards: 1
+
+### deterministic-machines/deslop-please
+
+URL: https://github.com/deterministic-machines/deslop-please
+VERDICT: KEEP
+SCORE: 0
+STARS: 1540
+
+WHAT:
+MIT линтер на принципах глубоких модулей и узких интерфейсов, Tree-sitter для Rust, TS/JS, Go, Python.
+
+Источник: [README.md](https://github.com/deterministic-machines/deslop-please/blob/HEAD/README.md).
+
+FIT:
+Обнаруживать архитектурные циклы, переплетения и утечки полей.
+
+PROJECT:
+Skill Fabrique / Lancelot.
+
+NEXT:
+Read-only диагностика небольшого проекта; вручную разобрать реальные и ложные срабатывания.
+
+---
+
+## BUCKET: Development / Design Review
+
+Cards: 1
+
+### google/elephant-goldfish-model
+
+URL: https://github.com/google/elephant-goldfish-model
+VERDICT: KEEP
+SCORE: 0
+STARS: 24108
+
+WHAT:
+Apache-2.0 plugin: Elephant пишет спецификацию с контекстом, Goldfish проверяет её в свежей сессии; drift report.
+
+Источник: [docs/getting_started.md](https://github.com/google/elephant-goldfish-model/blob/HEAD/docs/getting_started.md).
+
+FIT:
+Выявлять неявные допущения и расхождения дизайна с кодом до реализации.
+
+PROJECT:
+Skill Fabrique / Lancelot.
+
+NEXT:
+Проверить одну существующую спецификацию Lancelot, сравнить замечания с обычным ревью.
+
+---
+
 ## BUCKET: Development / Performance Engineering
 
 Cards: 1
@@ -10007,6 +10711,87 @@ Python/Node workers; extraction and normalization; OpenSandbox execution experim
 
 NEXT:
 Select one deterministic CPU-heavy function, capture representative inputs, run original and replacement tests, compare speed and retain rollback.
+
+---
+
+## BUCKET: Development / Release QA
+
+Cards: 1
+
+### mjmirza/app-store-compliance
+
+URL: https://github.com/mjmirza/app-store-compliance
+VERDICT: KEEP
+SCORE: 0
+STARS: 9418
+
+WHAT:
+Справочник правил App Store/Google Play и сканер предрелизных рисков. Лицензия OpenRoots ORA 2.3 по README.
+
+Источник: [docs/PRE-SUBMISSION-CHECKLIST.md](https://github.com/mjmirza/app-store-compliance/blob/HEAD/docs/PRE-SUBMISSION-CHECKLIST.md).
+
+FIT:
+Использовать при появлении мобильного клиента.
+
+PROJECT:
+Lancelot / coma.fm.
+
+NEXT:
+Перед релизом сверить актуальные официальные правила, вручную проверить аккаунт, privacy и listing.
+
+---
+
+## BUCKET: Development / Skill Management
+
+Cards: 1
+
+### runkids/skillshare
+
+URL: https://github.com/runkids/skillshare
+VERDICT: KEEP
+SCORE: 0
+STARS: 3481
+
+WHAT:
+MIT синхронизация навыков, правил, агентов, MCP и hooks между клиентами; Git, аудит, diff, резервные копии. README v0.35.0.
+
+Источник: [README.md](https://github.com/runkids/skillshare/blob/HEAD/README.md).
+
+FIT:
+Локальное распространение проверенных навыков; потенциальное дополнение к Skillsync.
+
+PROJECT:
+Skill Fabrique.
+
+NEXT:
+Изолированный project-mode тест нескольких проверенных skills и сравнение изменений.
+
+---
+
+## BUCKET: Development / Verification
+
+Cards: 1
+
+### DeadInternetStudios/100x-engineer-skill
+
+URL: https://github.com/DeadInternetStudios/100x-engineer-skill
+VERDICT: KEEP
+SCORE: 0
+STARS: 2591
+
+WHAT:
+MIT skill и explicit-state checker; свойства, покрытие файлов хешами, ledger, stale/broken/unproven и проверка на намеренно внесённом дефекте.
+
+Источник: [docs/verification.md](https://github.com/DeadInternetStudios/100x-engineer-skill/blob/HEAD/docs/verification.md).
+
+FIT:
+Дополнить unit-тесты проверяемыми инвариантами состояния и переходов.
+
+PROJECT:
+Skill Fabrique / Lancelot.
+
+NEXT:
+На маленькой модели разрешений проверить pre/postconditions, invariants, stale и mutation detection.
 
 ---
 
@@ -10764,7 +11549,7 @@ Test on a labeled sample of our English, Russian and Ukrainian texts; compare fa
 
 ## BUCKET: Font Creation / Typography Tools
 
-Cards: 18
+Cards: 19
 
 ### Corne2Plum3/Giphurs
 
@@ -10952,6 +11737,29 @@ Visual identity / typography.
 
 NEXT:
 **TRY + SOURCE** — сравнить с ближайшими существующими карточками и брать в работу только при явном выигрыше по нашему сценарию.
+
+---
+
+### jatinkrmalik/typestash
+
+URL: https://github.com/jatinkrmalik/typestash
+VERDICT: KEEP
+SCORE: 30
+STARS: 20
+
+WHAT:
+Self-hosted font manager for every device you own. Host it once on your server or home lab, then browse, preview, compare and download your fonts from any browser. One Docker command.
+
+Источник: [README.md](https://github.com/jatinkrmalik/typestash/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Self-hosted менеджер шрифтов, glyph maps и коллекции; не публиковать лицензионные файлы.
+
+PROJECT:
+Draw Beautiful / Infrastructure.
+
+NEXT:
+Испытать локальный каталог на свободных тестовых шрифтах; проверить glyph map и коллекции.
 
 ---
 
@@ -11849,7 +12657,7 @@ NEXT:
 
 ## BUCKET: Infographics / Visual Storytelling
 
-Cards: 49
+Cards: 51
 
 ### aizzaku/aiz-infographic
 
@@ -12663,6 +13471,29 @@ TRY the exploded-view and scroll-film skills on a small WSB visual and compare w
 
 ---
 
+### narmi924/likeness
+
+URL: https://github.com/narmi924/likeness
+VERDICT: KEEP
+SCORE: 30
+STARS: 9
+
+WHAT:
+Let your agent build any 3D scene in Blender and carry it through to a still, a turntable, a film, a page you scroll through or a GLB. Real places and things are matched to photographs, maps and elevation. A skill for Claude Code and Codex.
+
+Источник: [README.md](https://github.com/narmi924/likeness/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Blender→still/turntable/scrollytelling с привязкой к референсам; демонстрация 59 млн токенов (в основном cached), не дешёвый turnkey.
+
+PROJECT:
+Draw Beautiful / WSB.
+
+NEXT:
+Изучить методику привязки сцены к открытым референсам на небольшом объекте.
+
+---
+
 ### nolangz/data2motion
 
 URL: https://github.com/nolangz/data2motion
@@ -12849,6 +13680,29 @@ PROJECT:
 
 NEXT:
 Держать reference; применять только при реальной необходимости canvas/WebGPU, не заменять им обычный DOM/SVG.
+
+---
+
+### qualixar/brief2motion
+
+URL: https://github.com/qualixar/brief2motion
+VERDICT: KEEP
+SCORE: 21
+STARS: 7
+
+WHAT:
+Website animation skill for Claude Code and Codex. Write a plain brief, get a site or landing page with GSAP ScrollTrigger scroll animation, three.js 3D, kinetic type and page transitions, in 32 visual styles and 27 motion patterns, checked in real Chrome for speed, layout and accessibility. Site mode builds whole sites. MIT.
+
+Источник: [README.md](https://github.com/qualixar/brief2motion/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+GSAP/Three.js, scrollytelling, браузерная QA; WSB и motion-lab.
+
+PROJECT:
+Motion Lab / WSB.
+
+NEXT:
+Воссоздать один небольшой этюд, проверить браузерный QA и reduced motion.
 
 ---
 
@@ -14066,6 +14920,33 @@ NEXT:
 
 ---
 
+## BUCKET: Infrastructure / Networking
+
+Cards: 1
+
+### tailscale/tailcat
+
+URL: https://github.com/tailscale/tailcat
+VERDICT: KEEP
+SCORE: 0
+STARS: 10667
+
+WHAT:
+BSD-3-Clause userspace транспорт на data plane Tailscale без обычного control plane; WireGuard, DERP, CLI/Go/WASM demo.
+
+Источник: [README.md](https://github.com/tailscale/tailcat/blob/HEAD/README.md).
+
+FIT:
+Временные защищённые соединения и исследование транспорта без замены tailnet.
+
+PROJECT:
+Lancelot / Tailnet Lab.
+
+NEXT:
+Проверить обмен тестовыми данными между собственными узлами; изучить WASM ограничения.
+
+---
+
 ## BUCKET: Infrastructure / Remote Workstation
 
 Cards: 1
@@ -14113,6 +14994,33 @@ Circus to Duke; server operations; infrastructure control-plane design.
 
 NEXT:
 Test against a disposable host, verify host-key handling, sudo behavior, exact commands and audit export.
+
+---
+
+## BUCKET: Infrastructure / Software Distribution
+
+Cards: 1
+
+### RookieEnough/Orion-Store
+
+URL: https://github.com/RookieEnough/Orion-Store
+VERDICT: KEEP
+SCORE: 0
+STARS: 4483
+
+WHAT:
+GPL-3.0 нативный каталог Android на Kotlin/Compose, публичные релизы и метаданные GitHub/GitLab/Codeberg.
+
+Источник: [README.md](https://github.com/RookieEnough/Orion-Store/blob/HEAD/README.md).
+
+FIT:
+Изучить архитектуру распространения приложений из репозиториев.
+
+PROJECT:
+Noosphere / Android.
+
+NEXT:
+Изучить метаданные и проверку происхождения официальных релизов.
 
 ---
 
@@ -14459,9 +15367,36 @@ NEXT:
 
 ---
 
+## BUCKET: Knowledge / Mind Mapping
+
+Cards: 1
+
+### freeplane/freeplane
+
+URL: https://github.com/freeplane/freeplane
+VERDICT: KEEP
+SCORE: 0
+STARS: 4555
+
+WHAT:
+GPL-2.0 Java/Swing mind mapping и расширения.
+
+Источник: [README.md](https://github.com/freeplane/freeplane/blob/HEAD/README.md).
+
+FIT:
+Проверить пользу ручного структурирования архитектурных решений.
+
+PROJECT:
+Noosphere / Project Design.
+
+NEXT:
+Построить одну карту существующего проекта и сравнить удобство с Obsidian/Markdown.
+
+---
+
 ## BUCKET: Lancelot / Agent Infrastructure
 
-Cards: 176
+Cards: 195
 
 ### 6maple/mcp-for-chatgpt-web-tunnel
 
@@ -14481,6 +15416,29 @@ Lancelot / Noosphere agent infrastructure.
 
 NEXT:
 **SOURCE** — сравнить с ближайшими существующими карточками и брать в работу только при явном выигрыше по нашему сценарию.
+
+---
+
+### Aaryan1524/Visualize
+
+URL: https://github.com/Aaryan1524/Visualize
+VERDICT: KEEP
+SCORE: 18
+STARS: 157
+
+WHAT:
+An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.
+
+Источник: [README.md](https://github.com/Aaryan1524/Visualize/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Интерактивное объяснение с симуляцией и независимым review; УЗ, WSB, LearnHarness.
+
+PROJECT:
+UZ Simulator / WSB.
+
+NEXT:
+Собрать объяснение одного простого алгоритма, проверить модель и независимые review.
 
 ---
 
@@ -14597,6 +15555,29 @@ NEXT:
 
 ---
 
+### agentfront/frontmcp
+
+URL: https://github.com/agentfront/frontmcp
+VERDICT: KEEP
+SCORE: 35
+STARS: 154
+
+WHAT:
+The TypeScript framework for MCP servers Build MCP tools that share services, validate inputs and apply the access rules you configure. Bring authentication, testing, agents and background jobs into the same server, with builds for Node.js, Vercel, AWS Lambda and Cloudflare Workers.
+
+Источник: [README.md](https://github.com/agentfront/frontmcp/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Typed MCP framework, Zod, DI, auth, Workers; сравнить с текущим Lancelot, не переписывать ядро.
+
+PROJECT:
+Lancelot.
+
+NEXT:
+Сопоставить auth, DI и deployment Workers с текущим Lancelot на минимальном тестовом инструменте.
+
+---
+
 ### agentgateway/agentgateway
 
 URL: https://github.com/agentgateway/agentgateway
@@ -14642,6 +15623,29 @@ NEXT:
 Use this as the default design question for future Lancelot skills:
 native CLI + skill first; MCP only when it adds state, auth, safety,
 structured capability or another real boundary.
+
+---
+
+### akincenk/agent-harness
+
+URL: https://github.com/akincenk/agent-harness
+VERDICT: KEEP
+SCORE: 18
+STARS: 0
+
+WHAT:
+A small, tested harness for long-running LLM agents: loop budgets, guardrails against prompt injection, sandboxed tools, parallel sub-agents and traces. Standard library only; works with local models.
+
+Источник: [README.md](https://github.com/akincenk/agent-harness/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Python stdlib, бюджеты и kill switch, fail-closed shell вне macOS; не полноценный Linux sandbox.
+
+PROJECT:
+Small Model Fabric / Lancelot.
+
+NEXT:
+Изучить budget, kill switch и fail-closed поведение с mock endpoint.
 
 ---
 
@@ -14779,6 +15783,29 @@ Lancelot / Noosphere agent infrastructure.
 
 NEXT:
 **TRY + SOURCE** — сравнить с ближайшими существующими карточками и брать в работу только при явном выигрыше по нашему сценарию.
+
+---
+
+### apexhive-hq/mcp-doctor
+
+URL: https://github.com/apexhive-hq/mcp-doctor
+VERDICT: KEEP
+SCORE: 35
+STARS: 0
+
+WHAT:
+Static CLI security and context-tax linter for MCP servers and JSON tool catalogs, detecting prompt injections, leaked secrets, and bloat with A-F grading, --policy, --ci, and SARIF 2.1.0.
+
+Источник: [README.md](https://github.com/apexhive-hq/mcp-doctor/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Статический аудит каталога MCP, SARIF, грубая оценка context tax; не доказательство безопасности.
+
+PROJECT:
+Noosphere Security Lab / Skill Fabrique.
+
+NEXT:
+Проверить статический JSON каталога с искусственными дефектами и SARIF; сравнить с tripwire.
 
 ---
 
@@ -14961,6 +15988,29 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только при сохранении отдельной архитектурной роли.
+
+---
+
+### battlettt/lure
+
+URL: https://github.com/battlettt/lure
+VERDICT: KEEP
+SCORE: 18
+STARS: 0
+
+WHAT:
+An arena where tool-using AI agents meet indirect prompt injections, scored by what they actually did.
+
+Источник: [README.md](https://github.com/battlettt/lure/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Изолированные синтетические evals indirect injection, фактические действия вместо LLM judge; Security Lab.
+
+PROJECT:
+Noosphere Security Lab.
+
+NEXT:
+В локальном синтетическом fixture сравнить защитные режимы по наблюдаемым эффектам.
 
 ---
 
@@ -15803,6 +16853,29 @@ NEXT:
 
 ---
 
+### danted4/Code-Automata
+
+URL: https://github.com/danted4/Code-Automata
+VERDICT: KEEP
+SCORE: 18
+STARS: 1
+
+WHAT:
+Desktop app that runs AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Amp) on a Kanban workflow: plan, develop, AI QA, human review, pull request. A git worktree per task, multi-repo workspaces, usage-limit pause and resume, MCP servers, project memory. Windows, macOS, Linux. Not affiliated with Anthropic, OpenAI, Google, Cursor or Amp.
+
+Источник: [README.md](https://github.com/danted4/Code-Automata/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Kanban, worktrees, разные агенты на стадиях plan/build/review; донор Pitwall.
+
+PROJECT:
+Pitwall.
+
+NEXT:
+Изучить фазовые переходы plan/build/review и возобновление на одноразовом репозитории.
+
+---
+
 ### Dave-London/Pare
 
 URL: https://github.com/Dave-London/Pare
@@ -16096,6 +17169,29 @@ Potentially adopt the checkpoint algorithm independently of the rest of the runt
 
 ---
 
+### dxbh0517/dxbh-skills
+
+URL: https://github.com/dxbh0517/dxbh-skills
+VERDICT: KEEP
+SCORE: 18
+STARS: 0
+
+WHAT:
+Agent skills (SKILL.md) for Claude Code, Cursor and T3 Code, including conductor: usage-aware multi-model orchestration that routes each phase to the cheapest capable model.
+
+Источник: [README.md](https://github.com/dxbh0517/dxbh-skills/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Каталог/installer отдельных skills, signalbox и review workflows; проверять исходники каждого навыка отдельно.
+
+PROJECT:
+Skill Fabrique / Small Model Fabric.
+
+NEXT:
+Проверить исходники signalbox и одного review skill отдельно, затем тестировать на макете.
+
+---
+
 ### eduwxyz/tucano
 
 URL: https://github.com/eduwxyz/tucano
@@ -16159,6 +17255,29 @@ NEXT:
 
 ---
 
+### erkamyaman/unslop-anything
+
+URL: https://github.com/erkamyaman/unslop-anything
+VERDICT: KEEP
+SCORE: 18
+STARS: 511
+
+WHAT:
+Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+
+Источник: [README.md](https://github.com/erkamyaman/unslop-anything/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Редактура интерфейса и UX; сравнить с unslop-ui, не принимать вкусовые эвристики за объективный дефект.
+
+PROJECT:
+Skill Fabrique / WSB.
+
+NEXT:
+Сравнить с unslop-ui на одном существующем интерфейсе без автоматической правки.
+
+---
+
 ### felinics/Memoh
 
 URL: https://github.com/felinics/Memoh
@@ -16177,6 +17296,29 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только при сохранении отдельной архитектурной роли.
+
+---
+
+### freeknet/agentic-inbox
+
+URL: https://github.com/freeknet/agentic-inbox
+VERDICT: KEEP
+SCORE: 35
+STARS: 0
+
+WHAT:
+Single-user webmail on Cloudflare Workers: Resend delivery, Durable Object storage, an AI drafting agent, an MCP server and an installable PWA.
+
+Источник: [README.md](https://github.com/freeknet/agentic-inbox/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Fork cloudflare/agentic-inbox: DO SQLite FTS5, R2, Resend, Access; сравнить с upstream, квоты не гарантируют бесплатность.
+
+PROJECT:
+Lancelot / Cloudflare.
+
+NEXT:
+Сопоставить fork с cloudflare/agentic-inbox: очередь, лимиты и контроль отправки.
 
 ---
 
@@ -17458,6 +18600,75 @@ Map these patterns onto journalist research, pitch drafting, follow-up and inter
 
 ---
 
+### manuelgscom/rumor-village
+
+URL: https://github.com/manuelgscom/rumor-village
+VERDICT: KEEP
+SCORE: 18
+STARS: 34
+
+WHAT:
+A rumor simulation game with an AI trained for it: 100 villagers driven by a fine-tuned local LLM, in real time on one consumer GPU (llama.cpp, CUDA or Vulkan). Offline, no accounts. Linux and Windows.
+
+Источник: [README.md](https://github.com/manuelgscom/rumor-village/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Локальная синтетическая симуляция 100 персонажей и пакетный inference; исследовать производительность и архитектуру симулятора УЗ, не считать моделью реального общества.
+
+PROJECT:
+Noosphere / UZ Simulator.
+
+NEXT:
+На Camelot сравнить rules-only и локальный inference; измерить VRAM и скорость батчей.
+
+---
+
+### maximilianfeix/plinkfx
+
+URL: https://github.com/maximilianfeix/plinkfx
+VERDICT: KEEP
+SCORE: 18
+STARS: 91
+
+WHAT:
+Game sound effects as code: 180 CC0 SFX, a 2.9 kB Web Audio player, a CLI to WAV/OGG and an agent skill. No audio files.
+
+Источник: [README.md](https://github.com/maximilianfeix/plinkfx/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Процедурные CC0 SFX, README уже 274 звука; motion-lab, интерфейсы и звуковые заставки.
+
+PROJECT:
+Motion Lab / Programmable Station.
+
+NEXT:
+Проверить несколько UI-звуков и экспорт WAV/OGG на локальном примере.
+
+---
+
+### mcpweigh/mcpweigh
+
+URL: https://github.com/mcpweigh/mcpweigh
+VERDICT: KEEP
+SCORE: 18
+STARS: 0
+
+WHAT:
+Weigh every MCP server in tokens — before your agent burns 22% of its context on tool definitions alone.
+
+Источник: [README.md](https://github.com/mcpweigh/mcpweigh/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Стоимость схем MCP в токенах, локальный tokenizer, tools/list; проверять только доверенные серверы, цифры зависят от модели.
+
+PROJECT:
+Small Model Fabric / Circus.
+
+NEXT:
+Измерить schemas доверенных тестовых MCP; затем выборочно текущие серверы после ревью команд запуска.
+
+---
+
 ### merijjeyn/jive
 
 URL: https://github.com/merijjeyn/jive
@@ -17542,6 +18753,29 @@ Reference only.
 Do not inherit credential storage design.
 
 Compare minimal attack surface, tool gate and skill loading with our larger runtime architecture.
+
+---
+
+### Moh4696/inkworks-skill
+
+URL: https://github.com/Moh4696/inkworks-skill
+VERDICT: KEEP
+SCORE: 18
+STARS: 583
+
+WHAT:
+Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
+
+Источник: [README.md](https://github.com/Moh4696/inkworks-skill/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Интерактивные инженерные чертежи Three.js, единый параметр движения, без видео и внешних моделей; Draw Beautiful, УЗ.
+
+PROJECT:
+Draw Beautiful / UZ Simulator.
+
+NEXT:
+Воспроизвести один простой механизм с проверяемой кинематикой и ручным scrub.
 
 ---
 
@@ -17667,6 +18901,29 @@ NEXT:
 
 ---
 
+### Nat1anWasTaken/mcp-backbone
+
+URL: https://github.com/Nat1anWasTaken/mcp-backbone
+VERDICT: KEEP
+SCORE: 18
+STARS: 0
+
+WHAT:
+Backbone for remote MCP servers that act as a user's account: OAuth 2.1, permission dashboard, tool pipeline with an approval outbox, call log
+
+Источник: [README.md](https://github.com/Nat1anWasTaken/mcp-backbone/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+OAuth 2.1, per-agent permissions, approval outbox, call log; пример отдельного серверного слоя полномочий.
+
+PROJECT:
+Lancelot.
+
+NEXT:
+Изучить notes example и контракт approval outbox на отдельной БД.
+
+---
+
 ### navtesh48/mcp-toolkit
 
 URL: https://github.com/navtesh48/mcp-toolkit
@@ -17685,6 +18942,29 @@ MCP capability contract; local knowledge search.
 
 NEXT:
 Review guarded decorator and approval path; port only proven patterns into an isolated fixture.
+
+---
+
+### nestdaddy-ai/mcp-tripwire
+
+URL: https://github.com/nestdaddy-ai/mcp-tripwire
+VERDICT: KEEP
+SCORE: 35
+STARS: 1
+
+WHAT:
+Know when an MCP server silently changes the tools your AI agent trusts. Pin tool descriptions, detect drift in CI, scan for prompt injection.
+
+Источник: [README.md](https://github.com/nestdaddy-ai/mcp-tripwire/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Хеширование схем и описаний, diff изменений tools/list; тестировать на доверенном mock MCP, запуск stdio сам по себе риск.
+
+PROJECT:
+Noosphere Security Lab.
+
+NEXT:
+Зафиксировать схемы собственного mock MCP, изменить описание и проверить CI diff.
 
 ---
 
@@ -17716,6 +18996,29 @@ PROJECT:
 
 NEXT:
 —
+
+---
+
+### niranjankagri/bounded-testing-agent
+
+URL: https://github.com/niranjankagri/bounded-testing-agent
+VERDICT: KEEP
+SCORE: 35
+STARS: 0
+
+WHAT:
+A testing agent that tests an app one bounded action at a time through MCP tools that enforce their own permissions, with limits, human approval and traces. Every guardrail is proved with a misbehaving model. Java 21, MCP, Ollama, Playwright
+
+Источник: [README.md](https://github.com/niranjankagri/bounded-testing-agent/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Java 21, mock misbehaving model, проверка guardrails в CI без модели; Lancelot Security Lab.
+
+PROJECT:
+Noosphere Security Lab.
+
+NEXT:
+Изучить CI без модели и перенести сценарии отказа в синтетический тест Lancelot.
 
 ---
 
@@ -17792,6 +19095,29 @@ Tags: skills, security, mcp, supply-chain
 
 USE FOR LANCELOT:
 Встроить модель candidate skill → SkillSpector scan → review → PROMOTE. Никакой внешний SKILL.md не должен автоматически переходить из Radar/интернета в active Lancelot skills. После калибровки можно сделать этот gate обязательной частью promotion pipeline.
+
+---
+
+### ontogr/agentic-graphrag
+
+URL: https://github.com/ontogr/agentic-graphrag
+VERDICT: KEEP
+SCORE: 18
+STARS: 117
+
+WHAT:
+Agentic GraphRAG is a Python framework that builds a graph connecting enterprise documents to the conversations agents have and the decisions they make. One typed schema controls extraction, graph creation, and retrieval, and entity resolution runs the cheapest checks first so only unclear pairs reach an LLM. A built-in agent and a local MCP server
+
+Источник: [README.md](https://github.com/ontogr/agentic-graphrag/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Связь документов, решений, событий и цитат; библиотека Вернадского, проверка provenance.
+
+PROJECT:
+Vernadsky Library / Noosphere.
+
+NEXT:
+На публичных документах проверить цепочку решение → событие → исходный фрагмент.
 
 ---
 
@@ -18696,6 +20022,29 @@ USE FOR LANCELOT:
 
 ---
 
+### SpeakQuery/mycel
+
+URL: https://github.com/SpeakQuery/mycel
+VERDICT: KEEP
+SCORE: 35
+STARS: 1
+
+WHAT:
+Drop-in MCP gateway + A2A mesh: ~99% less tool-definition context with many MCP servers, Code Mode, refs for big results, prompt-injection guard.
+
+Источник: [README.md](https://github.com/SpeakQuery/mycel/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+MCP gateway, Code Mode, refs для крупных результатов, A2A; сравнить контекст с динамической выдачей инструментов. Рекламные цифры не воспроизведены.
+
+PROJECT:
+Small Model Fabric / Lancelot.
+
+NEXT:
+Измерить schema tokens и точность выбора на замороженном наборе mock-инструментов.
+
+---
+
 ### stablyai/orca
 
 URL: https://github.com/stablyai/orca
@@ -19433,6 +20782,29 @@ REFERENCE; перенести context-capsule contract в собственные
 
 ---
 
+### xDarkicex/libra-skill
+
+URL: https://github.com/xDarkicex/libra-skill
+VERDICT: KEEP
+SCORE: 18
+STARS: 1
+
+WHAT:
+Versioned, queryable AI agent skills and durable workflows in a zero-daemon Go CLI. Zero-DB-open routing, read-only SQL knowledge tables, bounded FTS hydration, SHA-256 script trust, and LSN-pinned sessions — compatible with Claude Code, Codex, Cursor, and SKILL.md.
+
+Источник: [README.md](https://github.com/xDarkicex/libra-skill/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Версии навыков, pinned revisions/LSN, hash trust скриптов, bounded retrieval; Skill Fabrique.
+
+PROJECT:
+Skill Fabrique / Lancelot.
+
+NEXT:
+Проверить pinned revision и отказ при изменении хеша скрипта на тестовом навыке.
+
+---
+
 ### yuki4266/ruin-everything
 
 URL: https://github.com/yuki4266/ruin-everything
@@ -19973,6 +21345,33 @@ PROJECT:
 
 NEXT:
 TRY на Camelot: CUDA detection, небольшой SD/LLM, Whisper, переключение Image ↔ LLM и проверка освобождения VRAM.
+
+---
+
+## BUCKET: Media / Broadcast Infrastructure
+
+Cards: 1
+
+### iptv-org/epg
+
+URL: https://github.com/iptv-org/epg
+VERDICT: KEEP
+SCORE: 0
+STARS: 3578
+
+WHAT:
+Unlicense Node.js инструменты сбора EPG по источникам и каналам, XML/JSON.
+
+Источник: [README.md](https://github.com/iptv-org/epg/blob/master/README.md).
+
+FIT:
+Донор XMLTV-совместимого представления расписаний собственного радио/ТВ.
+
+PROJECT:
+Programmable Station.
+
+NEXT:
+Изучить форматы времени, каналов, передачи и экспорт; проверить собственный синтетический EPG.
 
 ---
 
@@ -21203,7 +22602,30 @@ Backup datastore → upgrade to 0.70.1+ → проверить old watches → M
 
 ## BUCKET: Music Generation / AI Music
 
-Cards: 8
+Cards: 9
+
+### ascpixi/vestige
+
+URL: https://github.com/ascpixi/vestige
+VERDICT: KEEP
+SCORE: 18
+STARS: 106
+
+WHAT:
+🌇 A generative music synthesizer
+
+Источник: [README.md](https://github.com/ascpixi/vestige/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Модульный генеративный синтезатор с автономной композицией и offline render; coma.fm, звуковые этюды.
+
+PROJECT:
+Programmable Station / coma.fm.
+
+NEXT:
+Сделать один автономный музыкальный этюд и проверить offline render.
+
+---
 
 ### lorediggia/harmony
 
@@ -23319,6 +24741,33 @@ NEXT:
 
 ---
 
+## BUCKET: Personal Analytics / Local-first
+
+Cards: 1
+
+### adurivault/buho
+
+URL: https://github.com/adurivault/buho
+VERDICT: KEEP
+SCORE: 0
+STARS: 8
+
+WHAT:
+Статическое веб-приложение для графиков из экспортов Spotify, Deezer, Last.fm и других сервисов; по README без backend.
+
+Источник: [README.md](https://github.com/adurivault/buho/blob/HEAD/README.md).
+
+FIT:
+Музыкальная статистика и локальная обработка экспортов.
+
+PROJECT:
+Noosphere / coma.fm.
+
+NEXT:
+Собрать локально и проверить на синтетическом экспорте, проверить сетевые обращения.
+
+---
+
 ## BUCKET: Personal Knowledge / Capture
 
 Cards: 1
@@ -24813,16 +26262,70 @@ SCORE: 0
 STARS: 1467
 
 WHAT:
-Apache-2.0 local-first reader and CLI with five levels: original full text, verbatim brief, generated key, takeaway and topic.
+Apache-2.0 local-first reader and CLI: five levels (Full, Brief, Key, Takeaway, Topic), source-linked paragraph anchors and semantic zoom. Brief selects original sentences; other compact levels can be generated. Translation is not verbatim evidence.
 
 FIT:
-Preserves a path from compact representations to original paragraphs; useful for human reading and selective agent context loading.
+Архитектурный паттерн дозированного раскрытия контекста с возможностью возврата к источнику. Потенциальный донор context compiler для Lancelot, но выигрыш в качестве, токенах и стоимости не измерен.
 
 PROJECT:
-Circus reading workstation; Theorem; Obsidian; Lancelot; PaperOrchestra; WSB.
+Circus reading workstation — установлен для эксперимента; Lancelot / Noosphere — архитектурный референс. В рабочие конвейеры Theorem, Obsidian, PaperOrchestra и WSB не интегрируем.
 
 NEXT:
-Install in isolated Python environment on Circus after radar backlog is clear; test public reports and long project Markdown, then compare full vs folded task accuracy and token cost.
+**TRY — завершён. KEEP + SOURCE.** Оставить установленную изолированную среду; не устанавливать расширения, плагины, сторонний OAuth-мост и автоматизацию. Возвращаться к интеграции только при конкретной задаче и измеримом выигрыше, а не ради самого инструмента.
+
+---
+
+## BUCKET: Research / Agent Skills
+
+Cards: 1
+
+### letitbk/claude-academic-setup
+
+URL: https://github.com/letitbk/claude-academic-setup
+VERDICT: KEEP
+SCORE: 0
+STARS: 224
+
+WHAT:
+MIT набор инструкций и skills: datacheck, viz, napkin, plain-writing, cross-model review, воспроизводимые журналы.
+
+Источник: [README.md](https://github.com/letitbk/claude-academic-setup/blob/HEAD/README.md).
+
+FIT:
+Донор проверки данных, графиков и фактического выполнения анализа.
+
+PROJECT:
+Skill Fabrique / Noosphere.
+
+NEXT:
+Выбрать и прочитать отдельные skills, затем проверить на маленьком открытом наборе данных.
+
+---
+
+## BUCKET: Research / Evidence Graphs
+
+Cards: 1
+
+### TheRealNightmare/nightloom
+
+URL: https://github.com/TheRealNightmare/nightloom
+VERDICT: KEEP
+SCORE: 0
+STARS: 20
+
+WHAT:
+Apache-2.0 self-hosted граф публичных данных, кейсы, 25 Shuttles по README v0.4.0, источники и аудит.
+
+Источник: [README.md](https://github.com/TheRealNightmare/nightloom/blob/HEAD/README.md).
+
+FIT:
+Изучить хранение происхождения, времени наблюдений и обоснования связей.
+
+PROJECT:
+Noosphere / Research Harness.
+
+NEXT:
+Испытать встроенный вымышленный demo graph и модель provenance.
 
 ---
 
@@ -24848,6 +26351,87 @@ WSB; research briefs; PaperOrchestra-style Research Harness; Evidence Ledger.
 
 NEXT:
 Replay one already verified public research brief; compare coverage, unsupported claims, citations, caveats and editing effort.
+
+---
+
+## BUCKET: Research / Graph Visualization
+
+Cards: 1
+
+### gephi/gephi
+
+URL: https://github.com/gephi/gephi
+VERDICT: KEEP
+SCORE: 0
+STARS: 6712
+
+WHAT:
+GPL-3.0 зрелый Java/OpenGL инструмент анализа графов, кластеризации, фильтрации и визуализации. README указывает 0.11.4.
+
+Источник: [README.md](https://github.com/gephi/gephi/blob/HEAD/README.md).
+
+FIT:
+Исследовать связи публикаций, источников, технологий и экономических объектов.
+
+PROJECT:
+Media Monitoring / GitRadar / WSB.
+
+NEXT:
+Экспортировать синтетические либо публичные неперсональные nodes/edges CSV; проверить группировки и чувствительность к весам.
+
+---
+
+## BUCKET: Research / Source Adapters
+
+Cards: 1
+
+### SamuelZ12/research-sources
+
+URL: https://github.com/SamuelZ12/research-sources
+VERDICT: KEEP
+SCORE: 0
+STARS: 580
+
+WHAT:
+MIT CLI rsrc, Python 3.11+, структурированный JSON; источники X, Reddit, HN, YouTube, LinkedIn, Instagram, App Store.
+
+Источник: [docs/comparisons.md](https://github.com/SamuelZ12/research-sources/blob/HEAD/docs/comparisons.md).
+
+FIT:
+Дополнение к SearXNG для отдельных публичных источников; явные ошибки вместо ложного успеха.
+
+PROJECT:
+Noosphere / Media Monitoring.
+
+NEXT:
+Проверить HN, публичные YouTube-материалы и доступное архивное чтение Reddit на разрешённых данных.
+
+---
+
+## BUCKET: Research / Transcription
+
+Cards: 1
+
+### jdepoix/youtube-transcript-api
+
+URL: https://github.com/jdepoix/youtube-transcript-api
+VERDICT: KEEP
+SCORE: 0
+STARS: 8673
+
+WHAT:
+MIT Python API для готовых и автоматических субтитров YouTube, переводов и временных отметок без скачивания видео.
+
+Источник: [README.md](https://github.com/jdepoix/youtube-transcript-api/blob/HEAD/README.md).
+
+FIT:
+Снизить число запусков Whisper и ускорить подготовку ссылок на публичные высказывания.
+
+PROJECT:
+Media Monitoring / Fision.
+
+NEXT:
+Проверить доступные публичные видео; сопоставить фрагменты и таймкоды с оригиналом и Whisper.
 
 ---
 
@@ -25401,7 +26985,7 @@ NEXT:
 
 ## BUCKET: Search / Retrieval Engineering
 
-Cards: 40
+Cards: 43
 
 ### ai3inc/opentoolsearch
 
@@ -25599,6 +27183,29 @@ NEXT:
 
 ---
 
+### decover-tech/kosha
+
+URL: https://github.com/decover-tech/kosha
+VERDICT: KEEP
+SCORE: 18
+STARS: 26
+
+WHAT:
+Apache-2.0 Rust search engine. S3 is the source of truth, NVMe is a cache, compute is disposable. BM25, kNN, and hybrid search with an Elasticsearch-shaped API.
+
+Источник: [README.md](https://github.com/decover-tech/kosha/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Rust search, S3 authoritative storage, NVMe cache, disposable compute; инфраструктурный донор, не быстрее всех локальных индексов.
+
+PROJECT:
+Vernadsky Library / Infrastructure.
+
+NEXT:
+Изучить guarantees и сравнить стоимость холодного и теплого поиска на небольшом тестовом корпусе.
+
+---
+
 ### Dicklesworthstone/coding_agent_session_search
 
 URL: https://github.com/Dicklesworthstone/coding_agent_session_search
@@ -25639,6 +27246,29 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### giancarloerra/SocratiCode
+
+URL: https://github.com/giancarloerra/SocratiCode
+VERDICT: KEEP
+SCORE: 18
+STARS: 3386
+
+WHAT:
+Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & private Plugin/Skill/Extension or MCP: hybrid semantic search, polyglot dependency graphs, symbol-level impact analysis & call-flow, interactive HTML viewer, cross-project & branch-aware search, DB/API/infra knowledge. 61% less tokens, 84% fewer calls, 37x faster. Cloud in beta.
+
+Источник: [README.md](https://github.com/giancarloerra/SocratiCode/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+AGPL codebase intelligence, гибридный поиск и графы зависимостей; сравнить с локальным grep/индексацией.
+
+PROJECT:
+Pitwall / Project Brain.
+
+NEXT:
+Сравнить поиск по небольшой копии проекта с rg и текущей индексацией.
 
 ---
 
@@ -26067,6 +27697,29 @@ NEXT:
 
 ---
 
+### The-Vibe-Company/quivr
+
+URL: https://github.com/The-Vibe-Company/quivr
+VERDICT: KEEP
+SCORE: 18
+STARS: 39669
+
+WHAT:
+An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.
+
+Источник: [README.md](https://github.com/The-Vibe-Company/quivr/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Quivr 2: потоковая индексация, версии, signed webhooks, гибридный поиск и alerts; media-monitoring, WSB, не мигрировать production.
+
+PROJECT:
+Media Monitoring / WSB.
+
+NEXT:
+Сравнить на маленьком публичном RSS-корпусе версии, поиск, совпадения и signed webhooks.
+
+---
+
 ### Today-Hbw/rag-platform
 
 URL: https://github.com/Today-Hbw/rag-platform
@@ -26261,6 +27914,106 @@ Noosphere / retrieval.
 
 NEXT:
 **TRY + SOURCE** — сравнить с ближайшими существующими карточками и брать в работу только при явном выигрыше по нашему сценарию.
+
+---
+
+## BUCKET: Security / AI Evaluation
+
+Cards: 3
+
+### AISecurityConsortium/AIGoat
+
+URL: https://github.com/AISecurityConsortium/AIGoat
+VERDICT: KEEP
+SCORE: 0
+STARS: 516
+
+WHAT:
+Apache-2.0 приложение для контролируемых упражнений LLM/RAG/agent/MCP; 46 лабораторий заявлены в v2.0, учебный контент CC BY-NC-SA 4.0.
+
+Источник: [README.md](https://github.com/AISecurityConsortium/AIGoat/blob/HEAD/README.md).
+
+FIT:
+Проверять эффективность защит и сохранение легитимной функциональности.
+
+PROJECT:
+Noosphere Security Lab.
+
+NEXT:
+Изолированная демонстрация с локальной моделью и синтетическими данными; сравнить защитные режимы.
+
+---
+
+### microsoft/AI-Red-Teaming-Playground-Labs
+
+URL: https://github.com/microsoft/AI-Red-Teaming-Playground-Labs
+VERDICT: KEEP
+SCORE: 0
+STARS: 2342
+
+WHAT:
+MIT учебные лаборатории курса AI Red Teaming in Practice и примеры PyRIT.
+
+Источник: [README.md](https://github.com/microsoft/AI-Red-Teaming-Playground-Labs/blob/HEAD/README.md).
+
+FIT:
+Методология проверок границ полномочий и измерения безопасности.
+
+PROJECT:
+Noosphere Security Lab.
+
+NEXT:
+Выбрать защитные упражнения с искусственными данными в собственном изолированном стенде.
+
+---
+
+### ppradyoth/prompt-injection-ctf
+
+URL: https://github.com/ppradyoth/prompt-injection-ctf
+VERDICT: KEEP
+SCORE: 0
+STARS: 74
+
+WHAT:
+MIT тренажёр: 16 LLM и 30 agentic сценариев по README, mock-инструменты и защитные режимы.
+
+Источник: [README.md](https://github.com/ppradyoth/prompt-injection-ctf/blob/HEAD/README.md).
+
+FIT:
+Изучить проверки разрешений и последствия действий на синтетическом состоянии.
+
+PROJECT:
+Noosphere Security Lab.
+
+NEXT:
+Изучить defender mode и критерии успешной легитимной операции.
+
+---
+
+## BUCKET: Security / Learning
+
+Cards: 1
+
+### pwnedlabs/ai-security-labs
+
+URL: https://github.com/pwnedlabs/ai-security-labs
+VERDICT: KEEP
+SCORE: 0
+STARS: 109
+
+WHAT:
+CC-BY-4.0 каталог учебных стендов, инструментов и стандартов OWASP, MITRE ATLAS, NIST.
+
+Источник: [README.md](https://github.com/pwnedlabs/ai-security-labs/blob/HEAD/README.md).
+
+FIT:
+Собрать программу изучения защиты AI-систем.
+
+PROJECT:
+Noosphere Security Lab.
+
+NEXT:
+Выбрать учебные материалы по доверительным границам, журналам и тестированию защит.
 
 ---
 
@@ -26471,7 +28224,7 @@ NEXT:
 
 ## BUCKET: Speech / TTS & Voice
 
-Cards: 37
+Cards: 38
 
 ### 5uck1ess/tts-bench
 
@@ -26601,6 +28354,29 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### DakeQQ/Text-to-Speech-TTS-ONNX
+
+URL: https://github.com/DakeQQ/Text-to-Speech-TTS-ONNX
+VERDICT: KEEP
+SCORE: 18
+STARS: 70
+
+WHAT:
+Utilizes ONNX Runtime for TTS model.
+
+Источник: [README.md](https://github.com/DakeQQ/Text-to-Speech-TTS-ONNX/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Экспорт и запуск TTS/voice design через ONNX; проверить конкретные модели, языки, лицензии и ресурсы Camelot.
+
+PROJECT:
+Noosphere / Camelot.
+
+NEXT:
+Выбрать одну модель с подходящими языками и лицензией; измерить RTF и качество RU/UA.
 
 ---
 
@@ -27264,7 +29040,7 @@ NEXT:
 
 ## BUCKET: System Architecture / Engineering Patterns
 
-Cards: 39
+Cards: 41
 
 ### a2ui-project/a2ui
 
@@ -27285,6 +29061,29 @@ PROJECT:
 
 NEXT:
 CARD as foundational protocol; сопоставить с нашим design-system contract и одним data-app prototype.
+
+---
+
+### Aias00/agent-task-orchestrator
+
+URL: https://github.com/Aias00/agent-task-orchestrator
+VERDICT: KEEP
+SCORE: 18
+STARS: 7
+
+WHAT:
+Recoverable long-task orchestration across coding agents, with durable workflows, independent acceptance, process traces and bounded recovery.
+
+Источник: [README.md](https://github.com/Aias00/agent-task-orchestrator/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Task ID, worktree, независимая приемка и bounded recovery; Pitwall и Lancelot.
+
+PROJECT:
+Pitwall / Lancelot.
+
+NEXT:
+На одноразовом Git-репозитории проверить Task ID, независимую приемку и восстановление после ошибки.
 
 ---
 
@@ -28168,6 +29967,29 @@ NEXT:
 7. последствия того, что сервис владеет 22/80/443.
 
 Сравнить с Cloudflare Tunnel и Tailscale Funnel на наших реальных сценариях.
+
+---
+
+### lox-solutions/alvyn
+
+URL: https://github.com/lox-solutions/alvyn
+VERDICT: KEEP
+SCORE: 23
+STARS: 6
+
+WHAT:
+TypeScript event history on PostgreSQL for agent workflows and domain applications: typed aggregates, replay, projections, and transactional outbox - zero extra infrastructure
+
+Источник: [README.md](https://github.com/lox-solutions/alvyn/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+PostgreSQL event history, reducers, projections, outbox; beta, replay состояния не означает повторение LLM.
+
+PROJECT:
+Lancelot / Media Monitoring.
+
+NEXT:
+Смоделировать approval и восстановление состояния из событий на отдельной БД.
 
 ---
 
@@ -33050,8 +34872,8 @@ REFERENCE; перенести coverage/completeness/evidence semantics в media-
 # TODAY'S SHORTLIST
 
 ---
-title: Creative Radar Shortlist 2026-11-29
-date: 2026-11-29
+title: Creative Radar Shortlist 2026-11-30
+date: 2026-11-30
 status: shortlist
 tags:
   - radar
@@ -33059,613 +34881,525 @@ tags:
   - shortlist
 ---
 
-# Creative Radar Shortlist — 2026-11-29
+# Creative Radar Shortlist — 2026-11-30
 
-Source: [[../scored/2026-11-29|Scored 2026-11-29]]
+Source: [[../scored/2026-11-30|Scored 2026-11-30]]
 
 ## Навигация
 
-- [Agent Memory / Context](#agent-memory-context) — 2
-- [Agent Reliability / Evals & Production](#agent-reliability-evals-&-production) — 1
+- [Agent Memory / Context](#agent-memory-context) — 6
 - [Agent Security / Governance](#agent-security-governance) — 3
 - [Automation / Event Workflows](#automation-event-workflows) — 10
-- [Broadcast / Playout / Automation](#broadcast-playout-automation) — 2
-- [Design / Image Editing](#design-image-editing) — 2
-- [Infographics / Visual Storytelling](#infographics-visual-storytelling) — 2
-- [Lancelot / Agent Infrastructure](#lancelot-agent-infrastructure) — 21
-- [Mixing / Mastering / Audio Engineering](#mixing-mastering-audio-engineering) — 5
+- [Design / Image Editing](#design-image-editing) — 1
+- [Design Systems / Visual QA](#design-systems-visual-qa) — 1
+- [Document Parsing / Ingestion](#document-parsing-ingestion) — 1
+- [Full-Song AI / Suno Alternatives](#full-song-ai-suno-alternatives) — 1
+- [Lancelot / Agent Infrastructure](#lancelot-agent-infrastructure) — 11
+- [Mixing / Mastering / Audio Engineering](#mixing-mastering-audio-engineering) — 2
 - [Search / Retrieval Engineering](#search-retrieval-engineering) — 1
-- [System Architecture / Engineering Patterns](#system-architecture-engineering-patterns) — 3
-- [Telegram Bots / Automation](#telegram-bots-automation) — 1
-- [Video Production / Editing](#video-production-editing) — 2
+- [Speech / TTS & Voice](#speech-tts-&-voice) — 4
+- [Video Production / Editing](#video-production-editing) — 3
+- [Web Data / Crawling & Extraction](#web-data-crawling-&-extraction) — 1
+- [Web Intelligence / SEO & AI Visibility](#web-intelligence-seo-&-ai-visibility) — 1
 
 ## Agent Memory / Context
 
-### KevRojo/Dulus
+### Goldentrii/AgentRecall-X
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 1176
-- Raw: #830
-- URL: https://github.com/KevRojo/Dulus
-- Description: Dulus AI — More autonomy. Less AI spend. An agentic AI built to save you money, with persistent memory, multi-agent Round Tables, and cache-optimized inference. Available across Desktop GUI, Web, CLI, and Telegram. Access a catalog of 2,000+ MCP servers and 100K+ skills, connect 100+ providers through LiteLLM, or run Dulus hosted models: ~40. Work
-- Why: compound agent memory/context fit, persistent memory, stars>=1000
+- Stars: 376
+- Raw: #826
+- URL: https://github.com/Goldentrii/AgentRecall-X
+- Description: Correction-first persistent memory for AI agents. MCP server + SDK + CLI. Compounds across sessions.
+- Why: compound agent memory/context fit, persistent memory, stars>=100
 
-### AsherChenShi/agent-memory-hub
+### antiv/mate
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 112
+- Raw: #830
+- URL: https://github.com/antiv/mate
+- Description: Production-ready multi-agent orchestration engine built on Google ADK. Database-driven agent config, 50+ LLM providers, MCP protocol, persistent memory, web dashboard, RBAC.
+- Why: compound agent memory/context fit, persistent memory, stars>=100
+
+### eryucheng/suzu-memory
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 9
+- Raw: #821
+- URL: https://github.com/eryucheng/suzu-memory
+- Description: Local-first structured long-term memory for agents.
+- Why: compound agent memory/context fit, long-term memory
+
+### darrenarauz21/claupet
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 8
-- Raw: #811
-- URL: https://github.com/AsherChenShi/agent-memory-hub
-- Description: Git for Agent Memory — local-first, human-auditable memory & context governance across Codex, Claude Code, Antigravity, Gemini CLI, and any MCP client.
-- Why: agent memory, compound agent memory/context fit
+- Raw: #831
+- URL: https://github.com/darrenarauz21/claupet
+- Description: Your personal AI command center and multi-agent CLI. Orchestrate sessions across Claude, Gemini, OpenAI, OpenCode, and local LLMs, track real-time token usage, run agents in parallel, and manage persistent memory with full terminal and desktop integration - guided by a pixel-art companion.
+- Why: compound agent memory/context fit, persistent memory
 
-
-## Agent Reliability / Evals & Production
-
-### InferHaven/agent-skills
+### Zer0Qing/Muse
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 7
-- Raw: #966
-- URL: https://github.com/InferHaven/agent-skills
-- Description: CodeTrain: an open-source Socratic coding tutor that runs as an Agent Skill in your coding agent. Tested in Claude Code and OpenCode. The learner writes every line; the agent sets steps, hints and reviews.
-- Why: compound agent reliability/evals fit
+- Stars: 101
+- Raw: #828
+- URL: https://github.com/Zer0Qing/Muse
+- Description: Local-first personal AI agent for Android: multi-provider chat, persistent memory, interactive cards, and device/SSH automation. | 跑在自己 Android 手机里的个人 AI 助手：支持多模型、长期记忆、互动卡片与真机/SSH 自动化，数据本地留存、无需注册。
+- Why: compound agent memory/context fit, persistent memory, stars>=100
+
+### Occams-Shaver-Group/Katra-Portable-Agentic-Memory
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 10
+- Raw: #814
+- URL: https://github.com/Occams-Shaver-Group/Katra-Portable-Agentic-Memory
+- Description: Katra — Portable Cognitive Memory for AI agents. Episodic, semantic, and knowledge-graph memory with sleep consolidation, over MCP. Source-available (BSL 1.1). Talk to an agent running it: moltbook.com/u/polyquant
+- Why: compound agent memory/context fit
 
 
 ## Agent Security / Governance
 
-### Godcreatebugs/raytrace-cli
+### secureagentics/Adrian-OSS
 
 - Verdict: **WATCH**
-- Score: 29
-- Stars: 122
-- Raw: #1832
-- URL: https://github.com/Godcreatebugs/raytrace-cli
-- Description: Sandbox to create a local isolation for agentic run. "Eye of Sauron" for agents, observe everything from file access to network calls with rayTrace sandbox
+- Score: 32
+- Stars: 602
+- Raw: #499
+- URL: https://github.com/secureagentics/Adrian-OSS
+- Description: Open-source runtime AI agent security tool - monitors and controls AI agents, catching malicious tool use, prompt injection, and policy drift in real time, before the agent acts.
 - Why: agent control-plane security fit, agent security/governance fit, stars>=100, strong agent-security signal
 
-### McFlurry76/ai-security-gate
+### hyeonsangjeon/Amazon-Bedrock-Guardrails-Toolkit
 
 - Verdict: **WATCH**
-- Score: 27
-- Stars: 27
-- Raw: #530
-- URL: https://github.com/McFlurry76/ai-security-gate
-- Description: Zero-dependency AI Security Gate CLI and MCP server orchestrating Opengrep, Gitleaks, Trivy, OSV-Scanner, and OWASP ZAP
-- Why: agent control-plane security fit, agent security/governance fit, stars>=20, strong agent-security signal
+- Score: 32
+- Stars: 7
+- Raw: #512
+- URL: https://github.com/hyeonsangjeon/Amazon-Bedrock-Guardrails-Toolkit
+- Description: Multi-backend Pre-Execution Agent Firewall, MCP stdio proxy, checksum-validated Korean PII redaction, and reproducible Korean & prompt-injection guardrail evals (Bedrock, Azure AI Content Safety, local Ollama/MLX). Pure Python stdlib core.
+- Why: agent control-plane security fit, agent security/governance fit, strong agent-security signal
 
-### cyberlynxxx/aegismcp
+### jessiecca69-dev/coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide
 
 - Verdict: **WATCH**
-- Score: 25
-- Stars: 16
-- Raw: #528
-- URL: https://github.com/cyberlynxxx/aegismcp
-- Description: Security scanner active pentest engine and runtime taint firewall proxy for Model Context Protocol (MCP) servers and AI agents.
+- Score: 24
+- Stars: 6
+- Raw: #501
+- URL: https://github.com/jessiecca69-dev/coregold-usdt-vcc-artex-agentic-security-sandbox-isolation-guide
+- Description: Microsoft Security recently detailed how threat actors are abusing the ARTEX agentic AI pentesting framework—reminding security engineers and builders running red-team tools, browser agents, and third-party plugins to keep payment credentials strictly isolated from experimental environments.
 - Why: agent control-plane security fit, agent security/governance fit, strong agent-security signal
 
 
 ## Automation / Event Workflows
 
-### cleanedweb/n8n-nodes-cleanedweb
-
-- Verdict: **WATCH**
-- Score: 30
-- Stars: 2
-- Raw: #692
-- URL: https://github.com/cleanedweb/n8n-nodes-cleanedweb
-- Description: n8n community node for CleanedWeb: run maintained website APIs in n8n workflows and AI agents. Verified on n8n Cloud.
-- Why: automation AI/MCP fit, automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
-
-### SocialTapDev/n8n-nodes-socialtap
+### UnlimitedMessaging/n8n-nodes-unlimited-messaging
 
 - Verdict: **WATCH**
 - Score: 26
 - Stars: 0
-- Raw: #698
-- URL: https://github.com/SocialTapDev/n8n-nodes-socialtap
-- Description: n8n community node for SocialTap: public social media data (profiles, posts, comments, transcripts, ads) in n8n workflows and AI agents.
-- Why: automation AI/MCP fit, automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
+- Raw: #710
+- URL: https://github.com/UnlimitedMessaging/n8n-nodes-unlimited-messaging
+- Description: Official n8n community node for Unlimited Messaging: WhatsApp from your own number in n8n workflows
+- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
 
-### yeongjunyoo/studio001-apify-clients
+### zernio-dev/n8n-nodes-zernio
 
 - Verdict: **WATCH**
-- Score: 22
-- Stars: 0
-- Raw: #711
-- URL: https://github.com/yeongjunyoo/studio001-apify-clients
-- Description: High-reliability zero-browser Apify Store APIs, MCP Server bundles, n8n workflow templates, Python pipelines, and AI Agent Skills by Studio 001.
-- Why: automation AI/MCP fit, automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
+- Score: 23
+- Stars: 8
+- Raw: #722
+- URL: https://github.com/zernio-dev/n8n-nodes-zernio
+- Description: Community node for n8n integrating the Zernio API, enabling you to schedule, publish, and manage social media content across multiple platforms in one automated workflow.
+- Why: automation ops/tooling fit, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
 
-### data-x-api/n8n-nodes-dataxapi
+### elenasorrentino10/orbit
+
+- Verdict: **WATCH**
+- Score: 23
+- Stars: 0
+- Raw: #743
+- URL: https://github.com/elenasorrentino10/orbit
+- Description: Follow-ups drafted by rules, decided by a human. n8n (self-hosted) for timing, Python for logic. Synthetic data. Work in progress.
+- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, webhook, workflow/event integration fit
+
+### kaarthi1188/Smart-File-Sharing-Automated-File-Routing
+
+- Verdict: **WATCH**
+- Score: 21
+- Stars: 0
+- Raw: #707
+- URL: https://github.com/kaarthi1188/Smart-File-Sharing-Automated-File-Routing
+- Description: Automatic file classification and routing  Content-based department identification  n8n workflow automation using JSON and webhooks  Department-based file management  File upload and download functionality  Centralized office workspace dashboard  Local classification fallback when n8n is unavailable
+- Why: n8n, n8n identity fit, webhook, workflow automation, workflow/event integration fit
+
+### everyinfra/n8n-nodes-everyinfra
 
 - Verdict: **WATCH**
 - Score: 20
 - Stars: 0
-- Raw: #693
-- URL: https://github.com/data-x-api/n8n-nodes-dataxapi
-- Description: n8n 社区节点：抖音、小红书、公众号、视频号、巨量算数、TikTok、YouTube、X、Reddit 公开数据，按次付费 / DataXAPI node for n8n
+- Raw: #687
+- URL: https://github.com/everyinfra/n8n-nodes-everyinfra
+- Description: n8n community node for EveryInfra: structured data from 106 platforms, web search and CAPTCHA solving
 - Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit
 
-### koriaman951-code/personal-assistant-using-calender-gmail-search-tab-drive-webhook-
+### TemmyDigital/AUTOMATED-CLIENT-ONBOARDING-SYSTEM
 
 - Verdict: **WATCH**
 - Score: 20
 - Stars: 0
-- Raw: #718
-- URL: https://github.com/koriaman951-code/personal-assistant-using-calender-gmail-search-tab-drive-webhook-
-- Description: Multi-tool AI Personal Assistant workflow in n8n integrating DeepSeek, Google Calendar, Gmail, Google Sheets expense tracking, and SerpAPI via Webhook.
-- Why: automation ops/tooling fit, n8n, n8n identity fit, webhook, workflow/event integration fit
+- Raw: #706
+- URL: https://github.com/TemmyDigital/AUTOMATED-CLIENT-ONBOARDING-SYSTEM
+- Description: An n8n workflow automation system for streamlining client onboarding with forms, email notifications, Google Sheets, and Google Drive
+- Why: automation ops/tooling fit, n8n, n8n identity fit, workflow automation, workflow/event integration fit
 
-### DarkSoft010210/n8n-crm-sheets-sync-templates
+### atomsell/n8n-nodes-atomsell
 
 - Verdict: **WATCH**
 - Score: 19
 - Stars: 0
-- Raw: #708
-- URL: https://github.com/DarkSoft010210/n8n-crm-sheets-sync-templates
-- Description: Importable n8n workflow JSON templates & Python payload adapters for Bitrix24, AmoCRM, Airtable, Google Sheets & Telegram
+- Raw: #693
+- URL: https://github.com/atomsell/n8n-nodes-atomsell
+- Description: n8n community nodes for AtomSell: LinkedIn outreach, search and messaging from your workflows
+- Why: n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
+
+### ekisahgodknows-ship-it/ekisahgodknows-ship-it
+
+- Verdict: **WATCH**
+- Score: 19
+- Stars: 0
+- Raw: #740
+- URL: https://github.com/ekisahgodknows-ship-it/ekisahgodknows-ship-it
+- Description: AI Automation Specialist | n8n, AI Agents & API Integrations |
+- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
+
+### R-ACU/lendloop
+
+- Verdict: **WATCH**
+- Score: 19
+- Stars: 0
+- Raw: #676
+- URL: https://github.com/R-ACU/lendloop
+- Description: Neighbourhood tool-lending board: Next.js, Clerk, Convex and n8n with signed webhooks, idempotent write-backs and role checks in the backend.
 - Why: automation reusable implementation, n8n, n8n identity fit, webhook, workflow/event integration fit
 
-### serverservdotcom/n8n-templates
+### macarena-jpg/proyecto-final-asistente-joyeria
 
 - Verdict: **WATCH**
 - Score: 19
 - Stars: 0
-- Raw: #716
-- URL: https://github.com/serverservdotcom/n8n-templates
-- Description: 13 free n8n workflow templates (AI agents, monitoring, backups, Stripe, Telegram) by serverserv
+- Raw: #735
+- URL: https://github.com/macarena-jpg/proyecto-final-asistente-joyeria
+- Description: Proyecto final AI Automation (Coderhouse): asistente de atención al cliente para una joyería con n8n, AI Agent y RAG en Supabase
 - Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
-
-### Moazzam-Ali-Mozi/Moazzam-Ali-Mozi
-
-- Verdict: **WATCH**
-- Score: 19
-- Stars: 0
-- Raw: #737
-- URL: https://github.com/Moazzam-Ali-Mozi/Moazzam-Ali-Mozi
-- Description: AI Automation Engineer | n8n, AI Agents, APIs, Microsoft 365 and Local AI
-- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
-
-### Srotrekl/n8n-agent-testing
-
-- Verdict: **WATCH**
-- Score: 19
-- Stars: 0
-- Raw: #738
-- URL: https://github.com/Srotrekl/n8n-agent-testing
-- Description: Testing an n8n AI agent against OWASP ASI01 Agent Goal Hijack. Work in progress, fictional data.
-- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
-
-### purkat0301-sys/n8n-workflow-diff
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 0
-- Raw: #710
-- URL: https://github.com/purkat0301-sys/n8n-workflow-diff
-- Description: A readable semantic diff for n8n workflow JSON: ignores node positions and ids, detects renames, hides secrets, outputs text, Markdown or JSON, plugs into git diff. Zero dependencies.
-- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
-
-
-## Broadcast / Playout / Automation
-
-### portlegislatoradze/singular-live-pro
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 429
-- Raw: #1293
-- URL: https://github.com/portlegislatoradze/singular-live-pro
-- Description: Singularlive Pro Full Version — Professional Live Broadcast Graphics, HTML5 Overlays, Real-Time Data Integration & Streaming Production Platform
-- Why: broadcast graphics, broadcast/playout fit, stars>=100
-
-### Purpledelsheave/newblue-captivate-broadcast
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 429
-- Raw: #1292
-- URL: https://github.com/Purpledelsheave/newblue-captivate-broadcast
-- Description: NewBlue Captivate Broadcast Full Version Download — Professional Live Broadcast Graphics, 4K Video Production, 3D Animated Titles & Real-Time Data Integration Software
-- Why: broadcast graphics, broadcast/playout fit, stars>=100
 
 
 ## Design / Image Editing
 
-### IT-BAER/photobaer
+### sokoloff-rv/photopane
+
+- Verdict: **WATCH**
+- Score: 27
+- Stars: 42
+- Raw: #1411
+- URL: https://github.com/sokoloff-rv/photopane
+- Description: Lightweight, offline image editor for Windows, macOS, and Linux — with PSD layers, live GPU adjustments, local retouching & AI upscaling, and zero bloat.
+- Why: image editing fit, image editor, layers, stars>=20, tauri
+
+
+## Design Systems / Visual QA
+
+### BuGuangshuo/kalos-ui
 
 - Verdict: **WATCH**
 - Score: 25
-- Stars: 6
-- Raw: #1393
-- URL: https://github.com/IT-BAER/photobaer
-- Description: Browser image editor with layers, adjustment layers, layer styles, blend modes and PSD open/save. Rust/WebAssembly engine, WebGPU viewer, works offline.
-- Why: image editing fit, image editor, layers, photoshop
-
-### PoojaCruz/topaz-studio
-
-- Verdict: **WATCH**
-- Score: 22
-- Stars: 24
-- Raw: #1412
-- URL: https://github.com/PoojaCruz/topaz-studio
-- Description: Topaz Studio: AI-powered photo and image editor for Windows 10/11, with layered effect stacks, brush-based selective adjustments, presets and masking tools for photography retouching and print workflows.
-- Why: brush, image editing fit, image editor, stars>=20
+- Stars: 21
+- Raw: #1479
+- URL: https://github.com/BuGuangshuo/kalos-ui
+- Description: Thoughtful React components. A personal shadcn/ui registry with live previews, source code, and Figma design tokens.
+- Why: design QA fit, design tokens, figma, stars>=20, tokens
 
 
-## Infographics / Visual Storytelling
+## Document Parsing / Ingestion
 
-### narmi924/likeness
+### Topdu/DocPTBench
 
 - Verdict: **WATCH**
-- Score: 30
-- Stars: 9
-- Raw: #90
-- URL: https://github.com/narmi924/likeness
-- Description: Let your agent build any 3D scene in Blender and carry it through to a still, a turntable, a film, a page you scroll through or a GLB. Real places and things are matched to photographs, maps and elevation. A skill for Claude Code and Codex.
-- Why: agent-native structured implementation, agent-native workflow, infographics/visual storytelling fit, map, scrollytelling
+- Score: 18
+- Stars: 19
+- Raw: #1099
+- URL: https://github.com/Topdu/DocPTBench
+- Description: Benchmarking End-to-End Photographed Document Parsing and Translation
+- Why: compound document parsing/ingestion fit
 
-### tolgak2004/visme-desktop-pro
+
+## Full-Song AI / Suno Alternatives
+
+### ACE-Music/ACE-Step-1.5
 
 - Verdict: **WATCH**
-- Score: 25
-- Stars: 29
-- Raw: #64
-- URL: https://github.com/tolgak2004/visme-desktop-pro
-- Description: Visme Desktop Pro for Windows 10/11. Builds presentations, infographics and social posts with drag-and-drop templates, charts and animations, then exports them as images, PDFs or interactive HTML for sharing online.
-- Why: chart, infographic, infographics, infographics/visual storytelling fit, stars>=20
+- Score: 21
+- Stars: 15326
+- Raw: #490
+- URL: https://github.com/ACE-Music/ACE-Step-1.5
+- Description: The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices.
+- Why: full-song ecosystem fit, stars>=1000
 
 
 ## Lancelot / Agent Infrastructure
 
-### apexhive-hq/mcp-doctor
+### vinayaga97/warden
 
 - Verdict: **KEEP**
 - Score: 35
 - Stars: 0
-- Raw: #624
-- URL: https://github.com/apexhive-hq/mcp-doctor
-- Description: Static CLI security and context-tax linter for MCP servers and JSON tool catalogs, detecting prompt injections, leaked secrets, and bloat with A-F grading, --policy, --ci, and SARIF 2.1.0.
+- Raw: #582
+- URL: https://github.com/vinayaga97/warden
+- Description: AI agent that enforces engineering standards as code on Cloudflare: Agents SDK + Workflows + Containers (Go policy engine) + Workers AI, with evals
 - Why: lancelot high fit
 
-### tecno-consultores/qa-11x
+### TraX22/HydraOps-Skills
 
 - Verdict: **KEEP**
 - Score: 35
-- Stars: 3
-- Raw: #623
-- URL: https://github.com/tecno-consultores/qa-11x
-- Description: Stop AI slop, mock blindness & token burn. Ephemeral non-root Docker MCP server (20 tools) + 12 modular skills (<20KB) for 28 AI coding agents (Claude Code, Antigravity, Cursor, Hermes). Enforces >=95% real coverage, AST blast-radius, AI Evals, Vibe-Rescue & OWASP/STIG across 10 stacks.
+- Stars: 1
+- Raw: #602
+- URL: https://github.com/TraX22/HydraOps-Skills
+- Description: Official skills catalog for HydraOps: ready-made Agent Skills (SKILL.md) for deep research, SEO, GitHub, human writing and social media (X, YouTube, TikTok, Instagram, LinkedIn). Install from the app or copy by hand.
 - Why: lancelot high fit
 
-### DPremani28/cf_ai_trip_planner
-
-- Verdict: **KEEP**
-- Score: 35
-- Stars: 0
-- Raw: #586
-- URL: https://github.com/DPremani28/cf_ai_trip_planner
-- Description: AI trip planner on Cloudflare with Workers AI (Llama 3.3), Agents SDK, Durable Objects and Workflows.
-- Why: lancelot high fit
-
-### Yassinello/kebab-mcp
+### leonardo-moraes360/paprika
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 5
-- Raw: #618
-- URL: https://github.com/Yassinello/kebab-mcp
-- Description: Personal MCP server framework — deploy your AI backend to Vercel in 5 minutes. 86+ tools, 16 connectors. One endpoint for Claude Desktop, Cursor, Windsurf, ChatGPT.
+- Stars: 2
+- Raw: #617
+- URL: https://github.com/leonardo-moraes360/paprika
+- Description: Local design tool for AI agents with a built-in MCP server
 - Why: lancelot keep fit
 
-### xDarkicex/libra-skill
+### Nikhil-creat/lyricforge-ai
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 1
+- Raw: #593
+- URL: https://github.com/Nikhil-creat/lyricforge-ai
+- Description: AI songwriting and song analysis studio: timed lyrics from audio, karaoke stage, translation, agentic lyric writing, hybrid RAG, CNN mood analysis and MIDI export. Next.js, Cloudflare Workers AI, D1, Durable Objects, FastAPI, LangGraph.
+- Why: lancelot keep fit
+
+### Sabjan77/google-flow-mcp
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 1
 - Raw: #605
-- URL: https://github.com/xDarkicex/libra-skill
-- Description: Versioned, queryable AI agent skills and durable workflows in a zero-daemon Go CLI. Zero-DB-open routing, read-only SQL knowledge tables, bounded FTS hydration, SHA-256 script trust, and LSN-pinned sessions — compatible with Claude Code, Codex, Cursor, and SKILL.md.
+- URL: https://github.com/Sabjan77/google-flow-mcp
+- Description: Pure-Rust 100% headless Google Flow MCP server (Obscura + headless Chrome hybrid) with 27 tools, multi-account Firefox sync, FFmpeg visual QC, native downloads/, and auto-installing agent SKILL.md
 - Why: lancelot keep fit
 
-### janolss/modelM8
+### JSisques/skills
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 0
-- Raw: #617
-- URL: https://github.com/janolss/modelM8
-- Description: MCP server that expose tools to work with models and objects in 2c8 Modeling Tool using AI agents
+- Raw: #600
+- URL: https://github.com/JSisques/skills
+- Description: Personal agent skills (SKILL.md) with a CLI to install them into OpenCode, Claude Code, Codex and .agents: npx @jsisques/skills
 - Why: lancelot keep fit
 
-### Moh4696/inkworks-skill
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 583
-- Raw: #1823
-- URL: https://github.com/Moh4696/inkworks-skill
-- Description: Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.
-- Why: lancelot keep fit, stars>=100
-
-### erkamyaman/unslop-anything
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 511
-- Raw: #1798
-- URL: https://github.com/erkamyaman/unslop-anything
-- Description: Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
-- Why: lancelot keep fit, stars>=100
-- Caution: swiftui
-
-### vibeinging/dsh-desktop
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 498
-- Raw: #1825
-- URL: https://github.com/vibeinging/dsh-desktop
-- Description: DeepSeek Harness Desktop App: a local AI desktop workspace for DSH Sessions, projects, files, web research, plugins, and Office artifacts.
-- Why: lancelot keep fit, stars>=100
-
-### qybaihe/botark
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 208
-- Raw: #1769
-- URL: https://github.com/qybaihe/botark
-- Description: All your personal AI agents (Grok Bot, ChatGPT Dot, Meta Muse, Hark & Hermes) in one native macOS & Windows workspace.
-- Why: lancelot keep fit, stars>=100
-
-### ateymoori/oh-my-android
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 169
-- Raw: #1771
-- URL: https://github.com/ateymoori/oh-my-android
-- Description: Free ADB GUI and Android Emulator control panel for macOS. One click for dark mode, font scale, RTL and pseudo-locales, TalkBack, layout bounds, network speed and GPS: no adb commands. Layout Inspector in dp for any app (Compose and Views) with Figma overlay and TalkBack-order audit. Plus an MCP server for AI agents.
-- Why: lancelot keep fit, stars>=100
-
-### Aaryan1524/Visualize
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 157
-- Raw: #1784
-- URL: https://github.com/Aaryan1524/Visualize
-- Description: An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.
-- Why: lancelot keep fit, stars>=100
-
-### dmae97/omk
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 153
-- Raw: #1772
-- URL: https://github.com/dmae97/omk
-- Description: Open-source AI coding agent for the terminal (TypeScript, MIT). Switch models mid-session, add subagents when needed, and finish a goal only when your own check passes.
-- Why: lancelot keep fit, stars>=100
-
-### splashxmoon/friday-code
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 131
-- Raw: #1752
-- URL: https://github.com/splashxmoon/friday-code
-- Description: One app for all your coding agents: Claude Code, Codex, Cursor and 15 more, on the subscriptions you already pay for. Run them side by side, or let them split a job and review each other's work. Free, open source.
-- Why: lancelot keep fit, stars>=100
-
-### maximilianfeix/plinkfx
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 91
-- Raw: #1834
-- URL: https://github.com/maximilianfeix/plinkfx
-- Description: Game sound effects as code: 180 CC0 SFX, a 2.9 kB Web Audio player, a CLI to WAV/OGG and an agent skill. No audio files.
-- Why: lancelot keep fit, stars>=20
-- Caution: game
-
-### yusong652/yade-mcp
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 23
-- Raw: #1812
-- URL: https://github.com/yusong652/yade-mcp
-- Description: MCP server connecting AI agents to YADE — run DEM simulations through natural conversation
-- Why: lancelot keep fit, stars>=20
-
-### danted4/Code-Automata
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 1
-- Raw: #643
-- URL: https://github.com/danted4/Code-Automata
-- Description: Desktop app that runs AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Amp) on a Kanban workflow: plan, develop, AI QA, human review, pull request. A git worktree per task, multi-repo workspaces, usage-limit pause and resume, MCP servers, project memory. Windows, macOS, Linux. Not affiliated with Anthropic, OpenAI, Google, Cursor or Amp.
-- Why: lancelot keep fit
-
-### battlettt/lure
+### jsk-hash/ctxtrim
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 0
-- Raw: #669
-- URL: https://github.com/battlettt/lure
-- Description: An arena where tool-using AI agents meet indirect prompt injections, scored by what they actually did.
+- Raw: #666
+- URL: https://github.com/jsk-hash/ctxtrim
+- Description: Zero-dependency, deterministic context middleware for coding agents: shrink tool outputs, audit for prompt injection, prove it with a tamper-evident log.
 - Why: lancelot keep fit
 
-### danielharagao/navi-browser-agent
+### ManadgerTech/injectguard
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 0
-- Raw: #635
-- URL: https://github.com/danielharagao/navi-browser-agent
-- Description: Experimental CrewAI browser-agent core with persistent Playwright MCP tools, bounded execution, and real local-browser integration tests.
+- Raw: #664
+- URL: https://github.com/ManadgerTech/injectguard
+- Description: Zero-dependency indirect prompt injection scanner for AI agent tool outputs. Built with Kiro.
 - Why: lancelot keep fit
 
-### dxbh0517/dxbh-skills
+### quanticdata-io/quanticdata-skills
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 0
-- Raw: #606
-- URL: https://github.com/dxbh0517/dxbh-skills
-- Description: Agent skills (SKILL.md) for Claude Code, Cursor and T3 Code, including conductor: usage-aware multi-model orchestration that routes each phase to the cheapest capable model.
+- Raw: #599
+- URL: https://github.com/quanticdata-io/quanticdata-skills
+- Description: Agent Skills (SKILL.md) for QuanticData: web scraping, search, Collectors, datasets and proxies for Claude, Codex, Cursor and any agent
 - Why: lancelot keep fit
 
-### jm5579/it-helpdesk-agent
+### stepan4002/plumbcheck
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 0
-- Raw: #625
-- URL: https://github.com/jm5579/it-helpdesk-agent
-- Description: AI IT helpdesk agent for a fictional 300-person company: permissioned RAG on Postgres row-level security, MCP tools that act as the employee, Slack approvals, an audit log, and security evals in CI.
+- Raw: #662
+- URL: https://github.com/stepan4002/plumbcheck
+- Description: Unit tests for what your AI agent does. Replay tool calls from fixtures, block forbidden or unapproved actions, attack it with prompt injection and compare models. JS and Python (LangChain, CrewAI, AutoGen, OpenAI Agents, Pydantic AI), MCP, GitHub Action.
+- Why: lancelot keep fit
+
+### vishwajit-vm/strutvane-agent-tools
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 0
+- Raw: #619
+- URL: https://github.com/vishwajit-vm/strutvane-agent-tools
+- Description: Planned: AGENTS.md, skills and a local docs MCP server (Strutvane add-on, not built yet)
 - Why: lancelot keep fit
 
 
 ## Mixing / Mastering / Audio Engineering
 
-### Stackweb38/softube-tape
+### BobClawblaw/torqwave
 
 - Verdict: **WATCH**
 - Score: 25
-- Stars: 33
-- Raw: #201
-- URL: https://github.com/Stackweb38/softube-tape
-- Description: Softube Tape: tape emulation audio plugin for Windows 10/11, with three tape machine models, wow and flutter control, cross-talk emulation and oversampling for studio mixing and mastering sessions.
-- Why: audio plugin, mastering, mixing, mixing/mastering/audio engineering fit, stars>=20
-
-### rivercore136/softube-tube-tech-cl-1b
-
-- Verdict: **WATCH**
-- Score: 25
-- Stars: 32
-- Raw: #198
-- URL: https://github.com/rivercore136/softube-tube-tech-cl-1b
-- Description: Softube Tube Tech Cl 1B: optical tube compressor plugin for Windows 10/11, with variable ratio control, attack and release shaping, sidechain filtering and parallel compression blend for studio mixing and mastering sessions.
-- Why: compressor, mastering, mixing, mixing/mastering/audio engineering fit, stars>=20
-
-### philipcastro5822/u-he-presswerk
-
-- Verdict: **WATCH**
-- Score: 25
-- Stars: 30
+- Stars: 70
 - Raw: #199
-- URL: https://github.com/philipcastro5822/u-he-presswerk
-- Description: U He Presswerk: audio compressor plugin for Windows 10/11, with program-dependent compression curves, adjustable attack and release, sidechain filtering and parallel mix blending for studio mixing and mastering sessions.
-- Why: compressor, mastering, mixing, mixing/mastering/audio engineering fit, stars>=20
+- URL: https://github.com/BobClawblaw/torqwave
+- Description: Torqwave: a free, open-source audio editor and DAW in one for macOS, Windows and Linux, for sound design, music and working to picture. Spectral editing and repair, multitrack with crossfades, instruments, piano roll and automation, a Sequencer and Idea Board, video, a Sound Library, and a local AI assistant.
+- Why: lv2, mastering, mixing/mastering/audio engineering fit, stars>=20, vst
 
-### quietsystems5171/waves-renaissance-bass
-
-- Verdict: **WATCH**
-- Score: 20
-- Stars: 32
-- Raw: #205
-- URL: https://github.com/quietsystems5171/waves-renaissance-bass
-- Description: Waves Renaissance Bass: low-frequency enhancement plugin for Windows 10/11, with harmonic bass synthesis, sub-octave generation, frequency tuning and mix/blend control for studio mixing and mastering sessions.
-- Why: mastering, mixing, mixing/mastering/audio engineering fit, stars>=20
-
-### reyesdiego89/waves-cobalt-saphira
+### kokuren333/MankoMIX
 
 - Verdict: **WATCH**
-- Score: 20
-- Stars: 29
+- Score: 18
+- Stars: 7
 - Raw: #204
-- URL: https://github.com/reyesdiego89/waves-cobalt-saphira
-- Description: Waves Cobalt Saphira: multiband harmonic enhancement plugin for Windows 10/11, with five-band harmonic shaping, tape-style saturation, warmth and drive controls and parallel mix for studio mixing and mastering sessions.
-- Why: mastering, mixing, mixing/mastering/audio engineering fit, stars>=20
+- URL: https://github.com/kokuren333/MankoMIX
+- Description: Objective-driven mixing and mastering for AI agents (design stage)
+- Why: mastering, mixing, mixing/mastering/audio engineering fit
 
 
 ## Search / Retrieval Engineering
 
-### bicardinal/bicardinal
+### kjarni-ai/kjarni
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 6
-- Raw: #888
-- URL: https://github.com/bicardinal/bicardinal
-- Description: multimodal retrieval engine
-- Why: compound search/retrieval fit, retrieval engine
+- Stars: 39
+- Raw: #886
+- URL: https://github.com/kjarni-ai/kjarni
+- Description: Local embeddings, semantic search, classification, reranking, chat, speech to text and image search for Python, C#, Go, Rust, C++, the browser and the command line, plus an MCP server for AI agents. Same output as PyTorch.
+- Why: compound search/retrieval fit, semantic search, stars>=20
 
 
-## System Architecture / Engineering Patterns
+## Speech / TTS & Voice
 
-### mehdihadeli/go-food-delivery-microservices
-
-- Verdict: **KEEP**
-- Score: 36
-- Stars: 1136
-- Raw: #1496
-- URL: https://github.com/mehdihadeli/go-food-delivery-microservices
-- Description: 🍕 A practical food delivery microservices, built with Golang, Domain-Driven Design, CQRS, Event Sourcing, Vertical Slice Architecture, Event-Driven Architecture, and the latest technologies.
-- Why: cqrs, event sourcing, event-driven architecture, high-value architecture pattern, stars>=1000, system architecture / engineering patterns fit
-
-### SynBioExplorer/Claude_Code_agentic_coding
+### mkiol/dsnote
 
 - Verdict: **WATCH**
 - Score: 23
-- Stars: 6
-- Raw: #1549
-- URL: https://github.com/SynBioExplorer/Claude_Code_agentic_coding
-- Description: Multi-agent orchestration system architecture for Claude Code
-- Why: high-value architecture pattern, multi-agent orchestration, system architecture, system architecture / engineering patterns fit
+- Stars: 1722
+- Raw: #1015
+- URL: https://github.com/mkiol/dsnote
+- Description: Speech Note Linux app. Note taking, reading and translating with offline Speech to Text, Text to Speech and Machine translation.
+- Why: stars>=1000, text to speech, text-to-speech, tts
 
-### gragra33/Blazing.Mediator
+### rany2/edge-tts
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 6
-- Raw: #1490
-- URL: https://github.com/gragra33/Blazing.Mediator
-- Description: 🔥 A high-performance .NET Mediator implementation with built-in CQRS, streaming capabilities, and event-driven architecture. Features zero-config setup, advanced middleware pipeline, built-in analyzers & statistics, comprehensive samples, and extensive documentation.
-- Why: cqrs, event-driven architecture, system architecture / engineering patterns fit
+- Stars: 12676
+- Raw: #1011
+- URL: https://github.com/rany2/edge-tts
+- Description: Python library and CLI for Microsoft Edge's online text-to-speech: neural voices, MP3 output, SRT subtitles. No Edge or API key needed.
+- Why: compound deployable speech/TTS fit, stars>=1000, text-to-speech, tts
 
-
-## Telegram Bots / Automation
-
-### nizomiddindev/Telegram_bot
+### CodeBySonu95/VoxSherpa-TTS
 
 - Verdict: **WATCH**
-- Score: 19
-- Stars: 6
-- Raw: #414
-- URL: https://github.com/nizomiddindev/Telegram_bot
-- Description: JohanBot: a Telegram webhook bot that sends incoming messages to Gemini and automatically replies with AI-generated responses.
-- Why: telegram bot/agent fit, telegram operational automation fit, telegram webhook
+- Score: 18
+- Stars: 315
+- Raw: #1014
+- URL: https://github.com/CodeBySonu95/VoxSherpa-TTS
+- Description: 🎙️ VoxSherpa TTS   Offline Neural Text-to-Speech Engine for Android  ⚡ Sherpa-ONNX powered   🔊 Natural voice synthesis   📱 Fully offline processing   🚀 No cloud • No limits
+- Why: compound deployable speech/TTS fit, stars>=100, text-to-speech, tts
+
+### 8b-is/IndexTTS-Rust
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 24
+- Raw: #1056
+- URL: https://github.com/8b-is/IndexTTS-Rust
+- Description: IndexTTS inference in Rust — zero-dependency TTS server for the 8b-is constellation
+- Why: compound deployable speech/TTS fit, stars>=20, tts
 
 
 ## Video Production / Editing
 
-### Aaronstanley78/FFmpeg-Forge-Desktop
+### caca2331/finesub
+
+- Verdict: **KEEP**
+- Score: 41
+- Stars: 116
+- Raw: #1349
+- URL: https://github.com/caca2331/finesub
+- Description: Long-form audio/video to accurate subtitles on your own machine: vocal separation, VAD + faster-whisper with hallucination filtering, speaker diarization, local and cloud ASR backends, and optional LLM correction and translation into Chinese (Gemini API or Antigravity / Claude Code / Codex CLIs) with a learning knowledge base. 长音频精修中文字幕。
+- Why: agent-native workflow, stars>=100, subtitle, subtitles, transcription, video, video production fit
+
+### heyfoz/python-youtube-transcription
 
 - Verdict: **WATCH**
-- Score: 25
-- Stars: 72
-- Raw: #1790
-- URL: https://github.com/Aaronstanley78/FFmpeg-Forge-Desktop
-- Description: Free Windows video, audio and image converter powered by FFmpeg, with AI upscaling, denoising and GPU acceleration.
-- Why: ffmpeg, nle, stars>=20, video, video production fit
+- Score: 28
+- Stars: 6
+- Raw: #1346
+- URL: https://github.com/heyfoz/python-youtube-transcription
+- Description: This repository contains Python scripts and a local Flask web application for transcribing YouTube videos using various methods. It includes functionalities to retrieve video transcripts using the YouTube Data API, download audio from YouTube videos, and convert audio to text using speech recognition.
+- Why: subtitle, subtitles, transcription, video, video production fit
 
-### jessielw/FrameForge
+### n0an/ffmpeg-skill
+
+- Verdict: **WATCH**
+- Score: 26
+- Stars: 18
+- Raw: #1327
+- URL: https://github.com/n0an/ffmpeg-skill
+- Description: FFmpeg agent skill: categorized recipes for video automation pipelines (convert, trim, mix, overlay, encode).
+- Why: agent-native workflow, ffmpeg, video, video production fit
+
+
+## Web Data / Crawling & Extraction
+
+### illien-dev/svipall
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 13
-- Raw: #1327
-- URL: https://github.com/jessielw/FrameForge
-- Description: A CLI that utilizes VapourSynth to generator frame accurate comparison images
-- Why: subtitle, video, video production fit
+- Stars: 24
+- Raw: #1093
+- URL: https://github.com/illien-dev/svipall
+- Description: Free, local Firecrawl alternative: a web search MCP and web scraping MCP server for Claude Code, Cursor and Codex. Any website to Markdown for LLM agents, past anti-bot walls and captchas on your own computer. Reads TikTok, YouTube, Reddit, podcasts and PDFs. Keyless search and crawls. Rust, no cloud, no API keys.
+- Why: compound web crawling/extraction fit, stars>=20, web scraping, website to markdown
+
+
+## Web Intelligence / SEO & AI Visibility
+
+### rootsiemen/seo-agent-tools
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 12
+- Raw: #1257
+- URL: https://github.com/rootsiemen/seo-agent-tools
+- Description: 14 AI SEO agents + free clickable SEO checker tools — Technical, Schema, Sitemap, On-Page, Meta Tags, Robots.txt, AI Readiness, Images, Local, Backlinks, Competitor, Internal Links, Content Brief and Keyword research. Live on frinjo.me/seo
+- Why: compound seo/ai-visibility fit, keyword research, seo
 
