@@ -1,6 +1,6 @@
 # GitRadar / Creative Radar — operational brain
 
-Last verified: 2026-09-03 21:39 Europe/Kyiv
+Operations last verified: 2026-11-30 (daily), 2026-09-03 21:39 Europe/Kyiv (card-only procedure). Architecture audit: 2026-12-01.
 
 This file is the operational memory for GitRadar. **Do not rediscover the update procedure from scratch.**
 
@@ -250,9 +250,13 @@ Full daily pipeline implemented in `/home/deisign/bin/creative-radar-daily`:
 
 ```text
 creative-radar-raw
+→ creative-radar-starwire RUN_DATE
 → creative-radar-validate-raw RUN_DATE
 → creative-radar-score RUN_DATE
 → creative-radar-seen-ledger
+→ creative-radar-first-seen-snapshot RUN_DATE
+→ creative-radar-new-today RUN_DATE
+→ creative-radar-bucket-health --date RUN_DATE --days 7 --write-state
 → creative-radar-shortlist RUN_DATE
 → build-creative-radar-site
 → build-creative-radar-llm
@@ -389,3 +393,20 @@ When asked to work with GitRadar:
 `brain.md` is operational documentation and must persist in `deisign/gitradar-feed` across publisher runs.
 
 The publisher regenerates the feed snapshot and may rewrite generated/support files such as README content. Do not rely on README as the only pointer to this runbook. The runbook itself must remain preserved in the repository.
+
+
+## 10. Инцидент RAW 2026-11-30 — закрыт
+
+- Сбой на запросе №99 `ACE-Step-1.5 in:name user:ace-step`: HTTP 422, `Search.q=invalid`, remaining=28, без Retry-After. Старый сборщик считал ошибку фатальной. API вернул 404 для старого владельца и подтвердил перенос в `ACE-Music/ACE-Step-1.5`. Точный запрос `ACE-Step-1.5 in:name repo:ACE-Music/ACE-Step-1.5` вернул один полный результат.
+- Сборщик различает COMPLETE=0, PARTIAL=2 и FAILED=1. Невалидный запрос сохраняется в диагностике, остальные запросы продолжаются. Rate limit и временные сбои обслуживаются ограниченными retry. При PARTIAL/FAILED early exit до Starwire; диагностические файлы исключены из истории валидатора, seen-ledger и Starwire. Запись RAW атомарна. Выборочный `--bucket` требует отдельный `--output`.
+- Production 30 ноября: 352/352 запроса, 32 активных бакета, 1 759 уникальных RAW, RAW gate PASS, 10 746 ledger, 1 151 карточка, 106 first-seen, 46 shortlist KEEP/WATCH. Starwire добавил 0. GitHub publication PASS на [8fca45c](https://github.com/deisign/gitradar-feed/commit/8fca45cd24c3f1f6de9b4bfe6fa22e78986bae9d).
+- Повторный офлайн baseline 1 декабря: 20 RAW/consumer tests, 7 score regressions, 4 Starwire self-tests; отдельно read-only RAW gate и inline JS validator PASS. Дополнительный daily для аудита не запускался.
+- Локальные доказательства Circus: `~/Exchange/notes/90-radars/creative-radar/logs/2026-11-30.log`, `state/first-seen/2026-11-30.json` относительно Creative Radar, `~/creative-radar-raw-report-20261130.6b6w8p/`. Резервные копии исходного патча: `~/creative-radar-raw-backup-20261130.JXHCJY/`.
+
+## 11. GitRadar Evolution — архитектурное предложение 2026-12-01
+
+Статус: **ожидает согласования**. Creative Radar остаётся production Tools. Skill Radar — discovery для Skill Fabrique. ComputeRadar — Infrastructure & Compute для Civitas Solis. Общие слой происхождения, Entity ID/aliases, наблюдения/история, cache, manifest и публикация; специализированные источники, критерии покрытия, расписания и оценки. Markdown и legacy feeds сохраняются. Новую схему проверить sidecar и shadow до любых изменений production. GitHub numeric ID проверять с историей alias без миграции; Provider/Product/Offer не требуют репозитория. Бакеты поиска и редакционные фасеты разделить: исторический срез 32 active (19 OK / 10 STALE / 3 THIN) и 68 UNWIRED с 89 карточками.
+
+Отдельные manifest и бюджеты, обязательные и optional источники, отказ специализированного направления не блокирует Creative. Skill Fabrique получает версионированный NEW/UPDATED export без прямой записи в его SQLite или в Skillsync. Compute хранит версии условий, официальные proof и отдельный Compute Score с полнотой. Read-only scan вне канона; ни один ресурс не приобретён. Будущие обсуждения: место source tree, граница COMPLETE, публичность proofs, taxonomy mapping и migration/rollback.
+
+Пять локальных документов Circus в `~/Documents/`: GitRadar-Evolution-Architecture.md, GitRadar-SkillRadar-Architecture.md, GitRadar-ComputeRadar-Architecture.md, GitRadar-ComputeRadar-First-Scan.md и GitRadar-Evolution-Implementation-Plan.md. Предложения из этих документов не являются рабочими production-командами. Следующий допуск — архитектурное согласование перед изолированной Phase 2.
