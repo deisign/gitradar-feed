@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-07T08:29:10
+Generated: 2026-12-07T12:21:36
 Date: 2026-12-07
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,7 +8,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1208
+- Total curated cards: 1285
 - Buckets: 100
 
 ## Bucket summary
@@ -18,16 +18,16 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Agent Infrastructure / Communications: 3
 - Agent Infrastructure / Credentials: 2
 - Agent Infrastructure / Personal AI: 2
-- Agent Memory / Context: 96
-- Agent Reliability / Evals & Production: 40
-- Agent Security / Governance: 78
+- Agent Memory / Context: 102
+- Agent Reliability / Evals & Production: 42
+- Agent Security / Governance: 87
 - AI Agents / Local-first: 2
 - AI Infrastructure / Identity & Access: 1
 - AI Infrastructure / Local Inference: 2
 - Audio / Music Intelligence: 1
 - Audio / Music Tools: 3
 - Audio / Speech Processing: 1
-- Automation / Event Workflows: 39
+- Automation / Event Workflows: 53
 - Broadcast / Playout / Automation: 7
 - Creative / Documentation: 1
 - Creative / Game Development: 1
@@ -36,28 +36,28 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Creative / Video Editing: 3
 - CRM / Relationship Intelligence: 1
 - Design / Agent QA: 1
-- Design / Image Editing: 19
-- Design Systems / Visual QA: 46
+- Design / Image Editing: 20
+- Design Systems / Visual QA: 47
 - Development / Architecture QA: 1
 - Development / Design Review: 1
 - Development / Performance Engineering: 1
 - Development / Release QA: 1
 - Development / Skill Management: 3
 - Development / Verification: 1
-- Device Control / Capture: 10
+- Device Control / Capture: 11
 - Device Integration / Local-First Systems: 1
-- Document Parsing / Ingestion: 24
+- Document Parsing / Ingestion: 25
 - Editorial / Writing QA: 1
 - Font Creation / Typography Tools: 20
 - Full-Song AI / Suno Alternatives: 15
-- Infographics / Visual Storytelling: 51
+- Infographics / Visual Storytelling: 53
 - Infrastructure / Networking: 1
 - Infrastructure / Remote Workstation: 2
 - Infrastructure / Server Management: 3
 - Infrastructure / Software Distribution: 1
 - Interactive Reports / Data Apps: 12
 - Knowledge / Mind Mapping: 1
-- Lancelot / Agent Infrastructure: 203
+- Lancelot / Agent Infrastructure: 224
 - Learning / Agent Harness: 1
 - LLM Engineering / RAG & Retrieval: 1
 - LLM Engineering / Reasoning & Evals: 3
@@ -70,7 +70,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Media Kits / Brand Automation: 3
 - Media Relations / Outreach Automation: 2
 - Media Tools / Mobile Image Workbench: 1
-- Mixing / Mastering / Audio Engineering: 13
+- Mixing / Mastering / Audio Engineering: 15
 - Monitoring / Change Intelligence: 3
 - Music Generation / AI Music: 9
 - Newsroom / Data Journalism: 20
@@ -81,7 +81,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - OSINT / Collection & Crawling: 1
 - OSINT / Field Tooling: 2
 - OSINT / GEOINT & Image Forensics: 1
-- OSINT / Investigations: 38
+- OSINT / Investigations: 39
 - Personal Analytics / Local-first: 1
 - Personal Knowledge / Capture: 1
 - Personal Knowledge / Reading: 1
@@ -95,22 +95,22 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Research / Source Adapters: 1
 - Research / Transcription: 1
 - Research Infrastructure / Search: 1
-- Reverse Engineering / Binary Analysis: 25
-- Search / Retrieval Engineering: 43
+- Reverse Engineering / Binary Analysis: 27
+- Search / Retrieval Engineering: 45
 - Security / AI Evaluation: 3
 - Security / Learning: 1
 - Security / Learning & Discovery Sources: 2
 - Social Media / Content Ops: 5
 - Software Architecture / Design References: 2
-- Speech / TTS & Voice: 41
-- System Architecture / Engineering Patterns: 41
+- Speech / TTS & Voice: 46
+- System Architecture / Engineering Patterns: 42
 - Telegram Bots / Automation: 3
-- Video Production / Editing: 110
+- Video Production / Editing: 115
 - Video Production / Enhancement: 1
 - Video Production / Rendering: 2
 - Visual Systems / Data Storytelling: 1
 - Visual Systems / Media Factory: 3
-- Web Data / Crawling & Extraction: 14
+- Web Data / Crawling & Extraction: 15
 - Web Data / Platform Discovery: 1
 - Web Intelligence / SEO & AI Visibility: 17
 
@@ -376,7 +376,7 @@ Compare one existing Lancelot task against the trace schema and local engine abs
 
 ## BUCKET: Agent Memory / Context
 
-Cards: 96
+Cards: 102
 
 ### 23skdu/longbow
 
@@ -480,6 +480,27 @@ Lancelot / Noosphere memory.
 
 NEXT:
 **TRY + SOURCE** — сравнить с ближайшими существующими карточками и брать в работу только при явном выигрыше по нашему сценарию.
+
+---
+
+### antiv/mate
+
+URL: https://github.com/antiv/mate
+VERDICT: KEEP
+SCORE: —
+STARS: 113
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -657,6 +678,27 @@ NEXT:
 
 ---
 
+### darrenarauz21/claupet
+
+URL: https://github.com/darrenarauz21/claupet
+VERDICT: KEEP
+SCORE: —
+STARS: 8
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### dat999zx/knowl
 
 URL: https://github.com/dat999zx/knowl
@@ -761,6 +803,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### eryucheng/suzu-memory
+
+URL: https://github.com/eryucheng/suzu-memory
+VERDICT: KEEP
+SCORE: —
+STARS: 9
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -950,6 +1013,27 @@ PROJECT:
 
 NEXT:
 Use as a SOURCE index. Pull only memory systems with a distinct architectural role into separate cards and benchmarks.
+
+---
+
+### Goldentrii/AgentRecall-X
+
+URL: https://github.com/Goldentrii/AgentRecall-X
+VERDICT: KEEP
+SCORE: —
+STARS: 378
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -1995,6 +2079,27 @@ Study the training and inference contract and reproduce only the memory-layer id
 
 ---
 
+### SourceAstra/mica
+
+URL: https://github.com/SourceAstra/mica
+VERDICT: KEEP
+SCORE: —
+STARS: 8
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### substrate-systems/evermatter
 
 URL: https://github.com/substrate-systems/evermatter
@@ -2527,6 +2632,27 @@ NEXT:
 
 ---
 
+### Zer0Qing/Muse
+
+URL: https://github.com/Zer0Qing/Muse
+VERDICT: KEEP
+SCORE: —
+STARS: 108
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### austingregoryus/smem-agent-memory
 
 URL: https://github.com/austingregoryus/smem-agent-memory
@@ -2578,7 +2704,7 @@ DEEP STUDY архитектуры; lab только после понимани�
 
 ## BUCKET: Agent Reliability / Evals & Production
 
-Cards: 40
+Cards: 42
 
 ### Adi15Jain/cf_ai_next_doctor
 
@@ -2924,6 +3050,27 @@ NEXT:
 
 ---
 
+### langfuse/langfuse-lite
+
+URL: https://github.com/langfuse/langfuse-lite
+VERDICT: KEEP
+SCORE: —
+STARS: 6
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### langwatch/scenario
 
 URL: https://github.com/langwatch/scenario
@@ -3180,6 +3327,27 @@ Lancelot evaluation and observability.
 
 NEXT:
 **COMPARE** — сравнить с ближайшими существующими карточками и брать в работу только при явном выигрыше по нашему сценарию.
+
+---
+
+### shahvatsalofficial/evalsutra
+
+URL: https://github.com/shahvatsalofficial/evalsutra
+VERDICT: KEEP
+SCORE: —
+STARS: 7
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -3442,7 +3610,7 @@ NEXT:
 
 ## BUCKET: Agent Security / Governance
 
-Cards: 78
+Cards: 87
 
 ### 0xNyk/agent-security
 
@@ -4357,6 +4525,27 @@ before wrapping a real coding agent.
 
 ---
 
+### disler/inkwell-agent-sandboxes-and-software-factory
+
+URL: https://github.com/disler/inkwell-agent-sandboxes-and-software-factory
+VERDICT: KEEP
+SCORE: —
+STARS: 180
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### dunkleschitz/agentsec
 
 URL: https://github.com/dunkleschitz/agentsec
@@ -4397,6 +4586,27 @@ PROJECT:
 
 NEXT:
 DEEP STUDY; использовать его сценарную модель при создании собственных agent security evals.
+
+---
+
+### FiloSottile/age
+
+URL: https://github.com/FiloSottile/age
+VERDICT: KEEP
+SCORE: —
+STARS: 24814
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -4598,6 +4808,27 @@ NEXT:
 
 ---
 
+### Greg-Asquith/praxis-agents-os
+
+URL: https://github.com/Greg-Asquith/praxis-agents-os
+VERDICT: KEEP
+SCORE: —
+STARS: 6
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### hatchet-dev/brickie
 
 URL: https://github.com/hatchet-dev/brickie
@@ -4618,6 +4849,27 @@ Lancelot / Infrastructure.
 
 NEXT:
 Изучить контракт snapshot/restore и fork на примере прерванной задачи.
+
+---
+
+### Helixar-AI/mcp-security-checklist
+
+URL: https://github.com/Helixar-AI/mcp-security-checklist
+VERDICT: KEEP
+SCORE: —
+STARS: 22
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -4785,6 +5037,27 @@ NEXT:
 5. hostile child-agent output;
 6. benign quoted attack text;
 7. fail-open/fail-closed behavior.
+
+---
+
+### hyeonsangjeon/Amazon-Bedrock-Guardrails-Toolkit
+
+URL: https://github.com/hyeonsangjeon/Amazon-Bedrock-Guardrails-Toolkit
+VERDICT: KEEP
+SCORE: —
+STARS: 7
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -5979,6 +6252,27 @@ NEXT:
 
 ---
 
+### OISF/suricata
+
+URL: https://github.com/OISF/suricata
+VERDICT: KEEP
+SCORE: —
+STARS: 6996
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### patronus-protect/patronus-security
 
 URL: https://github.com/patronus-protect/patronus-security
@@ -6177,6 +6471,48 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### psygreg/prompt-blocker
+
+URL: https://github.com/psygreg/prompt-blocker
+VERDICT: KEEP
+SCORE: —
+STARS: 11
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
+### pydantic/monty
+
+URL: https://github.com/pydantic/monty
+VERDICT: KEEP
+SCORE: —
+STARS: 9264
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -6397,6 +6733,27 @@ NEXT:
 Отдельно оценить
 локальный self-hosted classifier
 и его стоимость по ресурсам.
+
+---
+
+### secureagentics/Adrian-OSS
+
+URL: https://github.com/secureagentics/Adrian-OSS
+VERDICT: KEEP
+SCORE: —
+STARS: 603
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -7098,7 +7455,7 @@ Compare original -> Whisper, Voice Isolator -> Whisper and Fision -> Whisper on 
 
 ## BUCKET: Automation / Event Workflows
 
-Cards: 39
+Cards: 53
 
 ### 0000F8/n8n-nodes-saltapp
 
@@ -7147,6 +7504,27 @@ NEXT:
 ### aigabutbut/ai-queue-worker
 
 URL: https://github.com/aigabutbut/ai-queue-worker
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
+### AIToolcast/webhook-sequence-fixtures
+
+URL: https://github.com/AIToolcast/webhook-sequence-fixtures
 VERDICT: KEEP
 SCORE: —
 STARS: 0
@@ -7420,6 +7798,27 @@ NEXT:
 
 ---
 
+### elenasorrentino10/orbit
+
+URL: https://github.com/elenasorrentino10/orbit
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### ellmos-ai/n8n-workflow-manager
 
 URL: https://github.com/ellmos-ai/n8n-workflow-manager
@@ -7443,6 +7842,27 @@ PROJECT:
 NEXT:
 Inspect its diff/history/decision model against one exported workflow
 before connecting any live n8n server.
+
+---
+
+### felpsdomingues/customer-service-automation
+
+URL: https://github.com/felpsdomingues/customer-service-automation
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -7509,9 +7929,72 @@ NEXT:
 
 ---
 
+### imadeddinedz/ops-automation-patterns
+
+URL: https://github.com/imadeddinedz/ops-automation-patterns
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### jb-n8n/n8n-nodes-rpa
 
 URL: https://github.com/jb-n8n/n8n-nodes-rpa
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
+### jose-alejandro-loaiza-lopez/image-classifier-n8n
+
+URL: https://github.com/jose-alejandro-loaiza-lopez/image-classifier-n8n
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
+### kaarthi1188/Smart-File-Sharing-Automated-File-Routing
+
+URL: https://github.com/kaarthi1188/Smart-File-Sharing-Automated-File-Routing
 VERDICT: KEEP
 SCORE: —
 STARS: 0
@@ -7551,6 +8034,27 @@ Start with a staging instance and restricted token; inspect executions and healt
 
 ---
 
+### kibakuryuuzaki/mcp-stdio-kit
+
+URL: https://github.com/kibakuryuuzaki/mcp-stdio-kit
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### Manveen07/n8n-workflow-tests
 
 URL: https://github.com/Manveen07/n8n-workflow-tests
@@ -7569,6 +8073,27 @@ PROJECT:
 
 NEXT:
 SOURCE the four-layer test structure and adapt it to one of our own n8n workflows.
+
+---
+
+### MartinDev-ops/RAG
+
+URL: https://github.com/MartinDev-ops/RAG
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -7761,6 +8286,27 @@ NEXT:
 
 ---
 
+### postfalcon/n8n-nodes-postfalcon
+
+URL: https://github.com/postfalcon/n8n-nodes-postfalcon
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### purkat0301-sys/n8n-workflow-diff
 
 URL: https://github.com/purkat0301-sys/n8n-workflow-diff
@@ -7781,6 +8327,27 @@ Duke / Skill Fabrique.
 
 NEXT:
 Сравнить два синтетических workflow с перестановкой nodes и изменением параметра; проверить скрытие тестового секрета.
+
+---
+
+### R-ACU/lendloop
+
+URL: https://github.com/R-ACU/lendloop
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -7825,6 +8392,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### spleyapp/n8n-hardened-railway
+
+URL: https://github.com/spleyapp/n8n-hardened-railway
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -7920,6 +8508,48 @@ USE FOR LANCELOT:
 
 ---
 
+### tusharg007/northstar-workload-optimizer
+
+URL: https://github.com/tusharg007/northstar-workload-optimizer
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
+### verzth/mcp-n8n
+
+URL: https://github.com/verzth/mcp-n8n
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### Viktornovakuae/youtube-transcript-rag-chunker
 
 URL: https://github.com/Viktornovakuae/youtube-transcript-rag-chunker
@@ -7959,6 +8589,27 @@ Noosphere; Duke; OSINT workers; scheduled analysis; service automation; agent-tr
 
 NEXT:
 Deploy a sandbox and port two representative workflows: one simple scheduled collector and one code-heavy multi-step job. Test Git sync, secrets boundary, worker isolation, API triggering, logs/retries and review-before-deploy.
+
+---
+
+### zernio-dev/n8n-nodes-zernio
+
+URL: https://github.com/zernio-dev/n8n-nodes-zernio
+VERDICT: KEEP
+SCORE: —
+STARS: 8
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -8453,7 +9104,7 @@ Run read-only critique against existing screens; compare proposed edits to our d
 
 ## BUCKET: Design / Image Editing
 
-Cards: 19
+Cards: 20
 
 ### amigo-labs/amigo-pincel
 
@@ -8758,6 +9409,27 @@ TRY один-два эффекта в изолированной визуаль�
 
 ---
 
+### sokoloff-rv/photopane
+
+URL: https://github.com/sokoloff-rv/photopane
+VERDICT: KEEP
+SCORE: —
+STARS: 67
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### storytold/lightcraft
 
 URL: https://github.com/storytold/lightcraft
@@ -8867,7 +9539,7 @@ WATCH и сравнение с более зрелым PhotoCraft по memory mo
 
 ## BUCKET: Design Systems / Visual QA
 
-Cards: 46
+Cards: 47
 
 ### 0design/ai-native-design-framework
 
@@ -9037,6 +9709,27 @@ PROJECT:
 
 NEXT:
 SOURCE the shared-context pattern and compare it with our media-relations and project-specific skill architecture.
+
+---
+
+### BuGuangshuo/kalos-ui
+
+URL: https://github.com/BuGuangshuo/kalos-ui
+VERDICT: KEEP
+SCORE: —
+STARS: 39
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -11280,7 +11973,7 @@ NEXT:
 
 ## BUCKET: Device Control / Capture
 
-Cards: 10
+Cards: 11
 
 ### bk138/droidVNC-NG
 
@@ -11348,6 +12041,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### hihumanzone/opendroid_remote
+
+URL: https://github.com/hihumanzone/opendroid_remote
+VERDICT: KEEP
+SCORE: —
+STARS: 6
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -11525,7 +12239,7 @@ Trial between one Android device and Circus/Camelot. Test pairing, capability pe
 
 ## BUCKET: Document Parsing / Ingestion
 
-Cards: 24
+Cards: 25
 
 ### arpitpatel25/ReadAnyDoc
 
@@ -11979,6 +12693,27 @@ PROJECT:
 
 NEXT:
 Add a representative local corpus and use the same evaluation discipline for candidate ingestion stacks.
+
+---
+
+### Topdu/DocPTBench
+
+URL: https://github.com/Topdu/DocPTBench
+VERDICT: KEEP
+SCORE: —
+STARS: 19
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -13203,7 +13938,7 @@ NEXT:
 
 ## BUCKET: Infographics / Visual Storytelling
 
-Cards: 51
+Cards: 53
 
 ### aizzaku/aiz-infographic
 
@@ -13405,6 +14140,27 @@ PROJECT:
 NEXT:
 Extract the always-playable scene contract and speech-word cue mechanism
 for one of our vertical/video pipelines.
+
+---
+
+### grafana/grafana
+
+URL: https://github.com/grafana/grafana
+VERDICT: KEEP
+SCORE: —
+STARS: 78513
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -14037,6 +14793,27 @@ Draw Beautiful / WSB.
 
 NEXT:
 Изучить методику привязки сцены к открытым референсам на небольшом объекте.
+
+---
+
+### nicobailon/visual-explainer
+
+URL: https://github.com/nicobailon/visual-explainer
+VERDICT: KEEP
+SCORE: —
+STARS: 11588
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -16026,7 +16803,7 @@ NEXT:
 
 ## BUCKET: Lancelot / Agent Infrastructure
 
-Cards: 203
+Cards: 224
 
 ### 6maple/mcp-for-chatgpt-web-tunnel
 
@@ -16226,6 +17003,27 @@ PROJECT:
 
 NEXT:
 TRY standalone mode with two MCP servers and inspect federation, auth, policy and tracing before considering any deeper integration.
+
+---
+
+### ai-pipes/mcp-registry
+
+URL: https://github.com/ai-pipes/mcp-registry
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -16597,6 +17395,27 @@ Tags: security, mcp, tools, permissions, bridge
 
 USE FOR LANCELOT:
 Reference architecture for a deterministic execution firewall. Возможная цель — собственный узкий policy gate перед опасными capabilities, а не прямое копирование всего продукта.
+
+---
+
+### attaxr/skill-studio
+
+URL: https://github.com/attaxr/skill-studio
+VERDICT: KEEP
+SCORE: —
+STARS: 7
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -18023,6 +18842,27 @@ USE FOR LANCELOT:
 
 ---
 
+### gaia-framework/gaia-framework
+
+URL: https://github.com/gaia-framework/gaia-framework
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### garrytan/gstack
 
 URL: https://github.com/garrytan/gstack
@@ -18469,6 +19309,27 @@ Tags: mcp, security
 
 USE FOR LANCELOT:
 Взять deny/allow/review policy boundary перед MCP, Skills и Camelot Bridge. Добавить проверку prompt/tool injection и сохранять структурированный receipt каждого разрешённого или заблокированного опасного действия.
+
+---
+
+### Hemanth-UF-CS/cf_ai_hostname_agent
+
+URL: https://github.com/Hemanth-UF-CS/cf_ai_hostname_agent
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -18930,6 +19791,27 @@ Expose a curated read-only fixture spec; verify schemas, auth, error handling an
 
 ---
 
+### jayanti-prajapati/agent-observability-lab
+
+URL: https://github.com/jayanti-prajapati/agent-observability-lab
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### JMBargueno/skanvil
 
 URL: https://github.com/JMBargueno/skanvil
@@ -19016,6 +19898,48 @@ PROJECT:
 
 NEXT:
 Extract atomic-claim, heartbeat, reclaim and progressive-tool-disclosure contracts for Lancelot.
+
+---
+
+### JSisques/skills
+
+URL: https://github.com/JSisques/skills
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
+### jsk-hash/ctxtrim
+
+URL: https://github.com/jsk-hash/ctxtrim
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -19140,6 +20064,27 @@ Use as a SOURCE/benchmark on our own authorized test pages and browser sessions 
 
 ---
 
+### leonardo-moraes360/paprika
+
+URL: https://github.com/leonardo-moraes360/paprika
+VERDICT: KEEP
+SCORE: —
+STARS: 2
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### letta-ai/letta-code
 
 URL: https://github.com/letta-ai/letta-code
@@ -19198,6 +20143,27 @@ forced mid-run interruption и recovery.
 
 Если оба gate проходят — рассматривать `celld` как runtime candidate
 для self-hosted Lancelot harness.
+
+---
+
+### lostxiaoq/skill-vet
+
+URL: https://github.com/lostxiaoq/skill-vet
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -19293,6 +20259,27 @@ Map these patterns onto journalist research, pitch drafting, follow-up and inter
 
 ---
 
+### ManadgerTech/injectguard
+
+URL: https://github.com/ManadgerTech/injectguard
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### manuelgscom/rumor-village
 
 URL: https://github.com/manuelgscom/rumor-village
@@ -19313,6 +20300,27 @@ Noosphere / UZ Simulator.
 
 NEXT:
 На Camelot сравнить rules-only и локальный inference; измерить VRAM и скорость батчей.
+
+---
+
+### mariochasco78557/telegram-agent-human-approval
+
+URL: https://github.com/mariochasco78557/telegram-agent-human-approval
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -19713,6 +20721,27 @@ NEXT:
 
 ---
 
+### Nikhil-creat/lyricforge-ai
+
+URL: https://github.com/Nikhil-creat/lyricforge-ai
+VERDICT: KEEP
+SCORE: —
+STARS: 4
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### niranjankagri/bounded-testing-agent
 
 URL: https://github.com/niranjankagri/bounded-testing-agent
@@ -19809,6 +20838,27 @@ Tags: skills, security, mcp, supply-chain
 
 USE FOR LANCELOT:
 Встроить модель candidate skill → SkillSpector scan → review → PROMOTE. Никакой внешний SKILL.md не должен автоматически переходить из Radar/интернета в active Lancelot skills. После калибровки можно сделать этот gate обязательной частью promotion pipeline.
+
+---
+
+### olandodeflexy/cloudflare-k8s-incident-assistant
+
+URL: https://github.com/olandodeflexy/cloudflare-k8s-incident-assistant
+VERDICT: KEEP
+SCORE: —
+STARS: 1
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -20279,6 +21329,69 @@ Review visibility predicate, invocation gate and result guard with synthetic cal
 
 ---
 
+### PatchBowl/mcp-server-template
+
+URL: https://github.com/PatchBowl/mcp-server-template
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
+### pearjelly/skill2workflow
+
+URL: https://github.com/pearjelly/skill2workflow
+VERDICT: KEEP
+SCORE: —
+STARS: 2
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
+### plumbnote/plumbcheck
+
+URL: https://github.com/plumbnote/plumbcheck
+VERDICT: KEEP
+SCORE: —
+STARS: 2
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### PremSaraswat/workgraph
 
 URL: https://github.com/PremSaraswat/workgraph
@@ -20611,6 +21724,27 @@ COMPARE its run ledger and human-gate model with our teacher/worker experiment s
 
 ---
 
+### Sabjan77/google-flow-mcp
+
+URL: https://github.com/Sabjan77/google-flow-mcp
+VERDICT: KEEP
+SCORE: —
+STARS: 1
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### sakurachris0-max/open-browser-agent
 
 URL: https://github.com/sakurachris0-max/open-browser-agent
@@ -20696,6 +21830,27 @@ PROJECT:
 
 NEXT:
 Использовать как source/reference contour; карточка нужна для фиксации donor value, но не как adoption target.
+
+---
+
+### sid0913/optimized-learning
+
+URL: https://github.com/sid0913/optimized-learning
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -21004,6 +22159,27 @@ REFERENCE its context-packet, action-allowlist and approval-response patterns fo
 
 ---
 
+### the-robot-lives-skills/agents-sdk
+
+URL: https://github.com/the-robot-lives-skills/agents-sdk
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### thesysdev/openui
 
 URL: https://github.com/thesysdev/openui
@@ -21158,6 +22334,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### TraX22/HydraOps-Skills
+
+URL: https://github.com/TraX22/HydraOps-Skills
+VERDICT: KEEP
+SCORE: —
+STARS: 1
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -21456,6 +22653,27 @@ Keep ACTIVE as the baseline CLI for portable skills, with telemetry policy docum
 ### victor-velazquez-ai/multi-agent-observability-course
 
 URL: https://github.com/victor-velazquez-ai/multi-agent-observability-course
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
+### vinayaga97/warden
+
+URL: https://github.com/vinayaga97/warden
 VERDICT: KEEP
 SCORE: —
 STARS: 0
@@ -23081,7 +24299,28 @@ TRY FOSS build на Android: Telegram screenshot, EXIF original, scan, HEIC/JXL,
 
 ## BUCKET: Mixing / Mastering / Audio Engineering
 
-Cards: 13
+Cards: 15
+
+### BobClawblaw/torqwave
+
+URL: https://github.com/BobClawblaw/torqwave
+VERDICT: KEEP
+SCORE: —
+STARS: 79
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
 
 ### Bodila51/opus-sound-layer
 
@@ -23206,6 +24445,27 @@ Mixing / Mastering / Audio Engineering
 
 NEXT:
 проверить README, лицензию, активность и сделать smoke-test
+
+---
+
+### kokuren333/MankoMIX
+
+URL: https://github.com/kokuren333/MankoMIX
+VERDICT: KEEP
+SCORE: —
+STARS: 7
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -24450,7 +25710,7 @@ TRY на фото с известной скрытой точкой: 3–4 landm
 
 ## BUCKET: OSINT / Investigations
 
-Cards: 38
+Cards: 39
 
 ### aixisstudio/Wiretap
 
@@ -24895,6 +26155,27 @@ PROJECT:
 
 NEXT:
 Вынести из GateKeepr контракт evidence review для собственного pipeline: source pointer + quote span + criterion/version hash + model decision + deterministic downgrade + human final decision. Сравнить этот контракт с текущим review публикаций в media-monitoring.
+
+---
+
+### gravemyprade/osint-handbook
+
+URL: https://github.com/gravemyprade/osint-handbook
+VERDICT: KEEP
+SCORE: —
+STARS: 6
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -27428,7 +28709,7 @@ Start on Circus, enable JSON, benchmark known public-source queries, then compar
 
 ## BUCKET: Reverse Engineering / Binary Analysis
 
-Cards: 25
+Cards: 27
 
 ### AgeloVito/jd-mcp-duo
 
@@ -27617,6 +28898,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### GaloisInc/macaw
+
+URL: https://github.com/GaloisInc/macaw
+VERDICT: KEEP
+SCORE: —
+STARS: 260
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -27886,6 +29188,27 @@ NEXT:
 
 ---
 
+### Und3rf10w/ai-ghidra-tools
+
+URL: https://github.com/Und3rf10w/ai-ghidra-tools
+VERDICT: KEEP
+SCORE: —
+STARS: 7
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### valeria-org/bitwright
 
 URL: https://github.com/valeria-org/bitwright
@@ -27972,7 +29295,7 @@ NEXT:
 
 ## BUCKET: Search / Retrieval Engineering
 
-Cards: 43
+Cards: 45
 
 ### ai3inc/opentoolsearch
 
@@ -28343,6 +29666,27 @@ NEXT:
 
 ---
 
+### kjarni-ai/kjarni
+
+URL: https://github.com/kjarni-ai/kjarni
+VERDICT: KEEP
+SCORE: —
+STARS: 44
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### L-Defraiteur/lucivy
 
 URL: https://github.com/L-Defraiteur/lucivy
@@ -28509,6 +29853,27 @@ PROJECT:
 
 NEXT:
 Использовать вместе с MDKeyChunker/eval harness: baseline → controlled experiment → measured adoption.
+
+---
+
+### nmdra/notebrain-cli
+
+URL: https://github.com/nmdra/notebrain-cli
+VERDICT: KEEP
+SCORE: —
+STARS: 28
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -29211,7 +30576,7 @@ NEXT:
 
 ## BUCKET: Speech / TTS & Voice
 
-Cards: 41
+Cards: 46
 
 ### 5uck1ess/tts-bench
 
@@ -29281,6 +30646,27 @@ NEXT:
 
 ---
 
+### Aivis-Project/AivisSpeech-Engine
+
+URL: https://github.com/Aivis-Project/AivisSpeech-Engine
+VERDICT: KEEP
+SCORE: —
+STARS: 204
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### bdim404/Qwen3-TTS-WebUI
 
 URL: https://github.com/bdim404/Qwen3-TTS-WebUI
@@ -29320,6 +30706,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### CodeBySonu95/VoxSherpa-TTS
+
+URL: https://github.com/CodeBySonu95/VoxSherpa-TTS
+VERDICT: KEEP
+SCORE: —
+STARS: 323
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -29601,6 +31008,27 @@ TRY a small English/Russian/Ukrainian evaluation where supported and measure int
 
 ---
 
+### mkiol/dsnote
+
+URL: https://github.com/mkiol/dsnote
+VERDICT: KEEP
+SCORE: —
+STARS: 1734
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### Nanboy-Ronan/RVCBench
 
 URL: https://github.com/Nanboy-Ronan/RVCBench
@@ -29729,6 +31157,27 @@ NEXT:
 
 ---
 
+### OrbiqLabs/orbiq-engine
+
+URL: https://github.com/OrbiqLabs/orbiq-engine
+VERDICT: KEEP
+SCORE: —
+STARS: 17
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### ozguradmin/ahenk-turkish-tts
 
 URL: https://github.com/ozguradmin/ahenk-turkish-tts
@@ -29810,6 +31259,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только при сохранении отдельной архитектурной роли.
+
+---
+
+### rany2/edge-tts
+
+URL: https://github.com/rany2/edge-tts
+VERDICT: KEEP
+SCORE: —
+STARS: 12739
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -30090,7 +31560,7 @@ NEXT:
 
 ## BUCKET: System Architecture / Engineering Patterns
 
-Cards: 41
+Cards: 42
 
 ### a2ui-project/a2ui
 
@@ -30111,6 +31581,27 @@ PROJECT:
 
 NEXT:
 CARD as foundational protocol; сопоставить с нашим design-system contract и одним data-app prototype.
+
+---
+
+### ademboukabes/natsbox
+
+URL: https://github.com/ademboukabes/natsbox
+VERDICT: KEEP
+SCORE: —
+STARS: 30
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -31738,7 +33229,7 @@ TRY WHEN NEEDED: следующий бот на 5–10 команд сначал
 
 ## BUCKET: Video Production / Editing
 
-Cards: 110
+Cards: 115
 
 ### 0xS4N4TG/papercut-explainer
 
@@ -32314,6 +33805,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только при сохранении отдельной архитектурной роли.
+
+---
+
+### caca2331/finesub
+
+URL: https://github.com/caca2331/finesub
+VERDICT: KEEP
+SCORE: —
+STARS: 125
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -33030,6 +34542,27 @@ NEXT:
 
 ---
 
+### heyfoz/python-youtube-transcription
+
+URL: https://github.com/heyfoz/python-youtube-transcription
+VERDICT: KEEP
+SCORE: —
+STARS: 6
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### heygen-com/hyperframes
 
 URL: https://github.com/heygen-com/hyperframes
@@ -33584,6 +35117,27 @@ NEXT:
 
 ---
 
+### n0an/ffmpeg-skill
+
+URL: https://github.com/n0an/ffmpeg-skill
+VERDICT: KEEP
+SCORE: —
+STARS: 20
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
+
+---
+
 ### nateherkai/hyperframes-student-kit
 
 URL: https://github.com/nateherkai/hyperframes-student-kit
@@ -33757,6 +35311,27 @@ Tags: mcp, automation, scheduler
 
 USE FOR LANCELOT:
 Изучить модель workflow-as-tool: server-side DAG с retries, schedules и webhooks публикуется как MCP/API surface. Это полезный pattern для длинных автоматизаций, но не runtime ядро.
+
+---
+
+### nodemode-dev/formcut
+
+URL: https://github.com/nodemode-dev/formcut
+VERDICT: KEEP
+SCORE: —
+STARS: 11
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -34179,6 +35754,27 @@ PROJECT:
 
 NEXT:
 TRY with one 30–60 second WSB-style explainer and one coma.fm visual. Compare editability, render determinism, typography, audio handling and reuse against our current ffmpeg/Remotion-style workflows.
+
+---
+
+### shiz81463/your-best-AIGC-end-to-end-Director
+
+URL: https://github.com/shiz81463/your-best-AIGC-end-to-end-Director
+VERDICT: KEEP
+SCORE: —
+STARS: 220
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
@@ -35357,7 +36953,7 @@ TRY одного утверждённого шаблона и batch на тес�
 
 ## BUCKET: Web Data / Crawling & Extraction
 
-Cards: 14
+Cards: 15
 
 ### BrikerMan/skilless.ai
 
@@ -35473,6 +37069,27 @@ PROJECT:
 
 NEXT:
 LAB на публичном read-only раздражающем сайте без логина; стартовать с --no-share.
+
+---
+
+### illien-dev/svipall
+
+URL: https://github.com/illien-dev/svipall
+VERDICT: KEEP
+SCORE: —
+STARS: 24
+
+WHAT:
+—
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+—
 
 ---
 
