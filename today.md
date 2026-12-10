@@ -1,6 +1,6 @@
 ---
-title: Creative Radar Shortlist 2026-12-09
-date: 2026-12-09
+title: Creative Radar Shortlist 2026-12-10
+date: 2026-12-10
 status: shortlist
 tags:
   - radar
@@ -8,372 +8,571 @@ tags:
   - shortlist
 ---
 
-# Creative Radar Shortlist — 2026-12-09
+# Creative Radar Shortlist — 2026-12-10
 
-Source: [[../scored/2026-12-09|Scored 2026-12-09]]
+Source: [[../scored/2026-12-10|Scored 2026-12-10]]
 
 ## Навигация
 
-- [Agent Memory / Context](#agent-memory-context) — 5
-- [Agent Security / Governance](#agent-security-governance) — 4
-- [Automation / Event Workflows](#automation-event-workflows) — 8
+- [Agent Memory / Context](#agent-memory-context) — 3
+- [Agent Reliability / Evals & Production](#agent-reliability-evals-&-production) — 1
+- [Agent Security / Governance](#agent-security-governance) — 3
+- [Automation / Event Workflows](#automation-event-workflows) — 13
+- [Design Systems / Visual QA](#design-systems-visual-qa) — 2
+- [Document Parsing / Ingestion](#document-parsing-ingestion) — 1
+- [Font Creation / Typography Tools](#font-creation-typography-tools) — 3
 - [Infographics / Visual Storytelling](#infographics-visual-storytelling) — 1
-- [Lancelot / Agent Infrastructure](#lancelot-agent-infrastructure) — 5
-- [Mixing / Mastering / Audio Engineering](#mixing-mastering-audio-engineering) — 3
+- [Lancelot / Agent Infrastructure](#lancelot-agent-infrastructure) — 11
+- [Mixing / Mastering / Audio Engineering](#mixing-mastering-audio-engineering) — 1
+- [Music Generation / AI Music](#music-generation-ai-music) — 1
 - [Radio / Audio Ops](#radio-audio-ops) — 1
 - [Reverse Engineering / Binary Analysis](#reverse-engineering-binary-analysis) — 1
-- [Search / Retrieval Engineering](#search-retrieval-engineering) — 2
+- [Search / Retrieval Engineering](#search-retrieval-engineering) — 1
 - [Speech / TTS & Voice](#speech-tts-&-voice) — 1
 - [System Architecture / Engineering Patterns](#system-architecture-engineering-patterns) — 1
+- [Telegram Bots / Automation](#telegram-bots-automation) — 1
+- [Video Production / Editing](#video-production-editing) — 3
 
 ## Agent Memory / Context
 
-### withabdul/eling
+### raitoxlol/teresis
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 59
-- Raw: #835
-- URL: https://github.com/withabdul/eling
-- Description: Local-first, high-recall long-term memory engine for AI coding agents (Antigravity, Codex CLI, Cursor, OpenCode, and any MCP client) — built in Rust as a single SQLite-backed binary.
-- Why: compound agent memory/context fit, long-term memory, stars>=20
+- Stars: 9
+- Raw: #825
+- URL: https://github.com/raitoxlol/teresis
+- Description: Local, zero-dependency long-term memory for AI agents: one SQLite file shared by Hermes, Claude Code, Codex and any MCP client. Zero LLM calls on write.
+- Why: compound agent memory/context fit, long-term memory
 
-### QuoteMem/QuoteMem
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 31
-- Raw: #832
-- URL: https://github.com/QuoteMem/QuoteMem
-- Description: QuoteMem: open-source long-term memory for AI agents, as a local MCP server. Every memory keeps the exact quote it came from, updates keep the old version, and a forget stays forgotten. Works with Claude Code, Codex CLI, Cursor, Gemini CLI, OpenCode, Cline, goose, OpenClaw, DSH and any MCP client. MIT.
-- Why: compound agent memory/context fit, long-term memory, stars>=20
-
-### swarmclawai/swarmvault
+### ZenSystemAI/Zengram
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 742
-- Raw: #877
-- URL: https://github.com/swarmclawai/swarmvault
-- Description: The local-first LLM Wiki: open-source knowledge graph builder, RAG knowledge base, and agent memory store. Built on Andrej Karpathy's pattern. An Obsidian alternative for personal knowledge management, AI second brain, and durable Claude Code / Codex / OpenClaw memory.
-- Why: agent memory, compound agent memory/context fit, second brain, stars>=100
-
-### CoMemor/CoMemor
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 85
-- Raw: #841
-- URL: https://github.com/CoMemor/CoMemor
-- Description: Stop debugging the same errors twice. CoMemor equips your AI coding agents with repository-scoped persistent memory, turning past command failures and fixes into instant solutions. Whether you're building a personal side project or scaling complex enterprise codebases, give CoMemor a try today and experience seamless, self-learning AI workflows!
-- Why: compound agent memory/context fit, persistent memory, stars>=20
-
-### jasonatgit/echomind_memory.skill
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 50
-- Raw: #828
-- URL: https://github.com/jasonatgit/echomind_memory.skill
-- Description: An AI Multi-Agent memory system that remembers your code style, fixes, and preferences — for Hermes-Agent.OpenClaw,Opencode,Claude Code, etc.
+- Stars: 64
+- Raw: #819
+- URL: https://github.com/ZenSystemAI/Zengram
+- Description: A Multi Agent Memory MCP That Connect Agents Across Systems and Machines
 - Why: agent memory, compound agent memory/context fit, stars>=20
+
+### francisdu53/exia-seed
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 6
+- Raw: #826
+- URL: https://github.com/francisdu53/exia-seed
+- Description: Long-term memory for AI agents: Karpathy's LLM Wiki indexed by a fuzzy cognitive map instead of vector search. Auditable, deterministic, 11 ms, 123 MB.
+- Why: compound agent memory/context fit, long-term memory
+
+
+## Agent Reliability / Evals & Production
+
+### klimPaskov/HOI4-Live-Tools
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 8
+- Raw: #974
+- URL: https://github.com/klimPaskov/HOI4-Live-Tools
+- Description: MCP server that lets coding agents test mods and play Hearts of Iron IV: stable Windows release, plus a fast native Rust runtime in Linux preview
+- Why: compound agent reliability/evals fit
 
 
 ## Agent Security / Governance
 
-### epinethrone/icloud-mcp
+### maximhq/bifrost
 
 - Verdict: **WATCH**
-- Score: 30
-- Stars: 12
-- Raw: #517
-- URL: https://github.com/epinethrone/icloud-mcp
-- Description: Self-hosted MCP server that connects any agent (Claude/Codex, etc.) to Apple iCloud: Mail, Calendar, Contacts, Reminders, Notes, iCloud Drive, Maps, Messages, Health and Photos. Single-owner OAuth, approval-first, built for prompt-injection safety.
-- Why: agent control-plane security fit, agent security/governance fit, strong agent-security signal
+- Score: 32
+- Stars: 10327
+- Raw: #1798
+- URL: https://github.com/maximhq/bifrost
+- Description: Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.
+- Why: agent control-plane security fit, agent security/governance fit, stars>=1000, strong agent-security signal
 
-### provon/provon
-
-- Verdict: **WATCH**
-- Score: 24
-- Stars: 11
-- Raw: #499
-- URL: https://github.com/provon/provon
-- Description: Open-source Agent Security Gateway: enforce your policies on every model call and MCP tool action, stop injection and data loss, and turn trace evidence into verified Findings.
-- Why: agent control-plane security fit, agent security/governance fit, strong agent-security signal
-
-### hermes-labs-ai/little-canary
-
-- Verdict: **WATCH**
-- Score: 24
-- Stars: 46
-- Raw: #522
-- URL: https://github.com/hermes-labs-ai/little-canary
-- Description: Preflight screening for suspected prompt injection in AI agent inputs. Reports a verdict and shows which checks ran, failed, or were skipped.
-- Why: agent security/governance fit, stars>=20, strong agent-security signal
-
-### cskwork/scopeweaver
+### beemdevelopment/Aegis
 
 - Verdict: **WATCH**
 - Score: 22
-- Stars: 1260
-- Raw: #505
-- URL: https://github.com/cskwork/scopeweaver
-- Description: Self-hosted multi-agent security exploration console (Go, embedded Next.js, PostgreSQL, 6 locales, AGPL-3.0).
+- Stars: 13775
+- Raw: #1793
+- URL: https://github.com/beemdevelopment/Aegis
+- Description: A free, secure and open source app for Android to manage your 2-step verification tokens.
+- Why: agent security/governance fit, stars>=1000, strong agent-security signal
+
+### warp-tech/warpgate
+
+- Verdict: **WATCH**
+- Score: 22
+- Stars: 8469
+- Raw: #1830
+- URL: https://github.com/warp-tech/warpgate
+- Description: Fully transparent SSH, HTTPS, Kubernetes, database and RDP/VNC bastion/PAM that doesn't need additional client-side software
 - Why: agent security/governance fit, stars>=1000, strong agent-security signal
 
 
 ## Automation / Event Workflows
 
-### stqnbapxao-source/n8n-nodes-structmint
+### karma-domains/karma-domains-n8n-node
 
 - Verdict: **WATCH**
-- Score: 30
+- Score: 31
 - Stars: 0
 - Raw: #694
-- URL: https://github.com/stqnbapxao-source/n8n-nodes-structmint
-- Description: Official MIT n8n community node (AI Agent tool ready) for StructMint Apify Actors: Bulk Media WebP/R2/S3, 10k CSV/Excel Dedupe, Whisper Podcast RAG & PDF Table Diffs.
-- Why: automation AI/MCP fit, automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
+- URL: https://github.com/karma-domains/karma-domains-n8n-node
+- Description: n8n community node for the Karma.Domains Public API — report search, live SEO checkers, tasks, webhooks (npm: n8n-nodes-karma-domains)
+- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit, webhook, workflow/event integration fit
 
-### badisimo99/clearstream-apify-mcp-templates
-
-- Verdict: **WATCH**
-- Score: 27
-- Stars: 0
-- Raw: #699
-- URL: https://github.com/badisimo99/clearstream-apify-mcp-templates
-- Description: 20 pure-HTTP (256 MB, cookie-free, Standby /mcp) Apify Data APIs + clearstream-mcp server + n8n Community Node + 8 workflow templates & live benchmarks.
-- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
-
-### BeatAPI/n8n-nodes-nano-banana-3
+### clearstream-api/n8n-nodes-clearstream
 
 - Verdict: **WATCH**
 - Score: 26
 - Stars: 0
-- Raw: #703
-- URL: https://github.com/BeatAPI/n8n-nodes-nano-banana-3
-- Description: Live n8n community node & native workflow for Nano Banana 3 (nano-banana-3-beta) on BeatAPI: 1K-8K from $0.025/img (85% off 8K), transparent PNG, upscale, layers.
+- Raw: #686
+- URL: https://github.com/clearstream-api/n8n-nodes-clearstream
+- Description: Official n8n Community Node for 20 Clearstream pure-HTTP (256 MB, cookie-free) Apify Data APIs
 - Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
 
-### BeatAPI/n8n-nodes-neon-banana
+### urlbox/n8n-nodes-urlbox
 
 - Verdict: **WATCH**
 - Score: 26
 - Stars: 0
-- Raw: #702
-- URL: https://github.com/BeatAPI/n8n-nodes-neon-banana
-- Description: Live n8n community node & native workflow for Neon Banana (nano-banana-3-beta) on BeatAPI: 1K-8K from $0.025/img (85% off 8K), transparent PNG, upscale, layers.
+- Raw: #723
+- URL: https://github.com/urlbox/n8n-nodes-urlbox
+- Description: The official n8n Integration for Urlbox
 - Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
 
-### walidboulanouar/tierlistmaps
+### abderrahmane-staili/ABDERRAHMANE-STAILI
+
+- Verdict: **WATCH**
+- Score: 24
+- Stars: 0
+- Raw: #742
+- URL: https://github.com/abderrahmane-staili/ABDERRAHMANE-STAILI
+- Description: Automation & AI Agent Development, specializing in n8n, AI agents, RAG systems, API integrations, and workflow automation.
+- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow automation, workflow/event integration fit
+
+### affiliateo/n8n-nodes-affiliateo
+
+- Verdict: **WATCH**
+- Score: 24
+- Stars: 0
+- Raw: #693
+- URL: https://github.com/affiliateo/n8n-nodes-affiliateo
+- Description: n8n community node for Affiliateo: affiliates, sales, invoices, leads, support and a trigger for 16 events
+- Why: n8n, n8n identity fit, n8n node/plugin fit, trigger, workflow/event integration fit
+
+### featherstar-app/n8n-nodes-featherstar
+
+- Verdict: **WATCH**
+- Score: 24
+- Stars: 0
+- Raw: #688
+- URL: https://github.com/featherstar-app/n8n-nodes-featherstar
+- Description: n8n community nodes for Featherstar: Google review links, review request messages, reviews and a new-review trigger
+- Why: n8n, n8n identity fit, n8n node/plugin fit, trigger, workflow/event integration fit
+
+### phnx-labs/n8n-nodes-rush
+
+- Verdict: **WATCH**
+- Score: 24
+- Stars: 0
+- Raw: #697
+- URL: https://github.com/phnx-labs/n8n-nodes-rush
+- Description: n8n community node for Rush: start agent runs, wait for their results, and trigger workflows when runs finish
+- Why: n8n, n8n identity fit, n8n node/plugin fit, trigger, workflow/event integration fit
+
+### clearstream-api/clearstream-apify-mcp-templates
 
 - Verdict: **WATCH**
 - Score: 23
 - Stars: 0
-- Raw: #731
-- URL: https://github.com/walidboulanouar/tierlistmaps
-- Description: Official free clients for tierlistmaps.com: npx tierlistmaps CLI, JavaScript and Python SDKs, VS Code, Raycast and n8n integrations, webhook recipes. No API key.
-- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, webhook, workflow/event integration fit
+- Raw: #714
+- URL: https://github.com/clearstream-api/clearstream-apify-mcp-templates
+- Description: Production MCP configs, n8n workflows, community node & benchmarks for 20 pure-HTTP 256MB Apify Data APIs ($0.09-$4.90/1k, 100x faster): YouTube, LinkedIn, Ads, Reddit, Shopify, SEC EDGAR.
+- Why: automation ops/tooling fit, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
 
-### Rajahnah/flowpilot-revenue-intelligence-os
+### nstdata-ai/n8n-nodes-nstdata
+
+- Verdict: **WATCH**
+- Score: 23
+- Stars: 0
+- Raw: #692
+- URL: https://github.com/nstdata-ai/n8n-nodes-nstdata
+- Description: Nstdata Crawl community node for n8n. Scrape web pages into Markdown, HTML, or links in self-hosted workflows.
+- Why: automation ops/tooling fit, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
+
+### Wareeday/n8n-workflow-automation
 
 - Verdict: **WATCH**
 - Score: 20
 - Stars: 0
-- Raw: #684
-- URL: https://github.com/Rajahnah/flowpilot-revenue-intelligence-os
-- Description: AI-enabled revenue intelligence system combining workflow automation, deterministic lead scoring, business rules, AI governance, and automated QA to support go-to-market operations.
+- Raw: #711
+- URL: https://github.com/Wareeday/n8n-workflow-automation
+- Description: n8n Workflow Automation, email triage, form and API sync, error handling with retries and dead-letter alerts. Tested locally with mocks
 - Why: automation ops/tooling fit, n8n, n8n identity fit, workflow automation, workflow/event integration fit
 
-### furkanorbeyi/mcp-apify-n8n-hub
-
-- Verdict: **WATCH**
-- Score: 19
-- Stars: 0
-- Raw: #726
-- URL: https://github.com/furkanorbeyi/mcp-apify-n8n-hub
-- Description: 30+ Zero-Browser Apify Actors, Claude MCP Servers & Free n8n Workflow Templates (Shopify, B2B Enricher, YC Leads, Remote Jobs)
-- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
-
-### AbdulRehmanRattu/n8n-recurring-billing-automation
+### Solvemoor/solvemoor-playwright-examples
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 0
-- Raw: #718
-- URL: https://github.com/AbdulRehmanRattu/n8n-recurring-billing-automation
-- Description: n8n workflows for fortnightly invoicing in Xero: validated draft invoices, double billing protection and excess weight charges reconciled from a supplier's daily report. JavaScript, Supabase, Mailgun.
+- Raw: #722
+- URL: https://github.com/Solvemoor/solvemoor-playwright-examples
+- Description: Runnable Playwright (TypeScript/Python), Camoufox, and n8n integration examples for the Solvemoor PopularCaptcha solving API.
 - Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
+
+### tikzyre8-cmyk/us-building-permits-leads
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 0
+- Raw: #736
+- URL: https://github.com/tikzyre8-cmyk/us-building-permits-leads
+- Description: US building permits scraper & construction leads API (Shovels/BuildZoom alternative) querying 12 live Socrata & ArcGIS portals in 128 MB RAM with n8n & MCP.
+- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
+
+### guoy0701/n8n-upgrade-check
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 0
+- Raw: #682
+- URL: https://github.com/guoy0701/n8n-upgrade-check
+- Description: 自托管 n8n 升级前离线自查（1.x 支持 2027-01-31 结束）：读 docker-compose/.env/Dockerfile/systemd/k8s 配置和导出的工作流，挑出浮动标签、MySQL 和写错的 DB_TYPE、apk add、binaryData 挂载、已删节点与环境变量，按 1.x→2.x→3.x 排好中文清单
+- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
+
+
+## Design Systems / Visual QA
+
+### pycodebr/hedesign
+
+- Verdict: **WATCH**
+- Score: 33
+- Stars: 24
+- Raw: #1472
+- URL: https://github.com/pycodebr/hedesign
+- Description: Design system de CSS e JavaScript puros para sistemas web com IA presente: estúdio calmo, seis tons que dizem o estado, tema claro e escuro, com DESIGN.md e skills para agentes de IA.
+- Why: agent-native workflow, design QA fit, design system, design-system, stars>=20, tokens
+
+### bunind/gtc-tokens
+
+- Verdict: **WATCH**
+- Score: 28
+- Stars: 21
+- Raw: #1431
+- URL: https://github.com/bunind/gtc-tokens
+- Description: Claude Code skill and starter template for the GTC design token model.
+- Why: agent-native workflow, design QA fit, design-system, stars>=20, tokens
+
+
+## Document Parsing / Ingestion
+
+### LeDat98/NexusRAG
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 538
+- Raw: #1103
+- URL: https://github.com/LeDat98/NexusRAG
+- Description: Hybrid RAG system combining vector search, knowledge graph (LightRAG), and cross-encoder reranking — with Docling document parsing, visual intelligence (image/table captioning), agentic streaming chat, and inline citations. Powered by Gemini or local Ollama models.
+- Why: compound document parsing/ingestion fit, stars>=100
+
+
+## Font Creation / Typography Tools
+
+### kwy404/fontsketch
+
+- Verdict: **WATCH**
+- Score: 28
+- Stars: 6
+- Raw: #19
+- URL: https://github.com/kwy404/fontsketch
+- Description: Create your own font in the browser or Node: draw or scan handwriting, then export TTF, OTF, WOFF and WOFF2 with kerning, accents, autohinting and variable weight. Font editor, compiler and parser in plain JavaScript.
+- Why: font editor, font/typography tooling fit, fonts, opentype, typography
+
+### HiToysMaker/fontplayer
+
+- Verdict: **WATCH**
+- Score: 25
+- Stars: 97
+- Raw: #25
+- URL: https://github.com/HiToysMaker/fontplayer
+- Description: A creative font design tool to design your own font library
+- Why: font, font/typography tooling fit, fonts, opentype, stars>=20
+
+### u21d4e/Mengshen-pinyin-font
+
+- Verdict: **WATCH**
+- Score: 20
+- Stars: 286
+- Raw: #24
+- URL: https://github.com/u21d4e/Mengshen-pinyin-font
+- Description: OpenSource Pinyin Font and that is created tools.
+- Why: font, fonts, opentype, stars>=100
 
 
 ## Infographics / Visual Storytelling
 
-### oh-da/dataink
+### AtlasCloudAI/awesome-seedream-5-pro-prompts
 
 - Verdict: **WATCH**
-- Score: 26
+- Score: 18
 - Stars: 6
-- Raw: #117
-- URL: https://github.com/oh-da/dataink
-- Description: DataInk is a Claude Code plugin with AI skills for data communication. Three structured workflows guide Claude through chart design, narrative structure, and infographic creation — based on Tufte, Few, and Knaflic methodologies. Install with /plugin marketplace add oh-da/dataink.
-- Why: agent-native workflow, chart, infographic, infographics/visual storytelling fit
+- Raw: #62
+- URL: https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts
+- Description: Curated Seedream 5.0 Pro image prompts — real previews via Atlas Cloud. Photoreal, portraits, posters, infographics, anime & more.
+- Why: infographic, infographics, infographics/visual storytelling fit
 
 
 ## Lancelot / Agent Infrastructure
 
-### mazze93/github-mcp-gateway
-
-- Verdict: **KEEP**
-- Score: 35
-- Stars: 1
-- Raw: #627
-- URL: https://github.com/mazze93/github-mcp-gateway
-- Description: Self-hosted remote MCP server on Cloudflare Workers — GitHub App OAuth 2.1 gateway (PKCE, DCR, CIMD) exposing 21 repo/issue/PR/contents/search tools to Claude Code, Claude.ai, and any MCP client
-- Why: lancelot high fit
-
-### Bhagyarajbheesetty/ai-network-skills
+### Mingz6/mcp-servers
 
 - Verdict: **KEEP**
 - Score: 35
 - Stars: 0
-- Raw: #611
-- URL: https://github.com/Bhagyarajbheesetty/ai-network-skills
-- Description: A portable, vendor-neutral repository of 64 network and wireless engineering agent skills (networking, RF, PTP/PTMP, Wi-Fi 4–7, automation, diagnostics) with standardized SKILL.md files, agent adapters for 6 platforms, skill discovery/validation tooling, and safety-first authorization rules. Built for any compatible AI agent IDE.
+- Raw: #623
+- URL: https://github.com/Mingz6/mcp-servers
+- Description: 15 MCP servers I maintain so GitHub Copilot and other MCP clients can use my real inboxes and tools: Teams, Outlook, iMessage, WhatsApp, WeChat, Telegram, Discord, LinkedIn, Xiaohongshu, IMAP mail, a Markdown wiki and more
 - Why: lancelot high fit
 
-### ROM4n2/gemini-web-mcp
+### theastraway/mind-cloudflare-agents
 
 - Verdict: **KEEP**
 - Score: 35
 - Stars: 0
-- Raw: #626
-- URL: https://github.com/ROM4n2/gemini-web-mcp
-- Description: Self-hosted remote MCP server for gemini.google.com Connected Apps: 7 tools, OAuth 2.1 + PKCE/DCR, sandboxed exec, single approval gate.
+- Raw: #578
+- URL: https://github.com/theastraway/mind-cloudflare-agents
+- Description: MIND long-term memory for the Cloudflare Agents SDK: remember, recall and context for Durable Object agents, with an outage queue, AI SDK tools and MCP.
 - Why: lancelot high fit
 
-### rohan-fast-code/bankshield-humangate
+### anton-lebodkin/archarena
+
+- Verdict: **KEEP**
+- Score: 35
+- Stars: 0
+- Raw: #586
+- URL: https://github.com/anton-lebodkin/archarena
+- Description: Architecture-review simulator: three AI engineers debate a system design, each blind to a different flaw. Cloudflare Workers, Agents SDK, Workers AI.
+- Why: lancelot high fit
+
+### Phantom-Con-Artist/unparalleled-skillset
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 2
-- Raw: #623
-- URL: https://github.com/rohan-fast-code/bankshield-humangate
-- Description: BankShield HumanGate is an MCP banking agent: an MCP server exposing banking tools with a human proof gate inside every tool call, so AI assistants can only move money after a human proves it with a passkey. One shared gate spec in Python, Go, Rust, Java and TypeScript, verified identically on 8600 shared test cases.
+- Stars: 72
+- Raw: #1844
+- URL: https://github.com/Phantom-Con-Artist/unparalleled-skillset
+- Description: Agent skills for bespoke websites and app UI: product-derived direction, no generic AI templates, and a Playwright screenshot review loop. Installs into Claude Code, Codex, Cursor, Copilot, Gemini and more via npx.
+- Why: lancelot keep fit, stars>=20
+
+### miraclembg/veilium
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 1
+- Raw: #633
+- URL: https://github.com/miraclembg/veilium
+- Description: Safe Rust (#![forbid(unsafe_code)]) stealth Chromium engine for AI browser agents: zero-DOM-mutation Accessibility Tree @eN refs, drop-in serve-cdp proxy for Playwright/Puppeteer/Browser-Use, 18-tool MCP server, BrowserPool, Session Replay debugger, Python/TS SDKs, and C++ FFI core.
 - Why: lancelot keep fit
 
-### geimerman/asana-antigravity-plugin
+### 1nc0gn30/meta-ads-mcp
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 0
-- Raw: #628
-- URL: https://github.com/geimerman/asana-antigravity-plugin
-- Description: Antigravity plugin and TypeScript MCP server for Asana (PAT auth, 22 tools, workflow skill, and rules)
+- Raw: #618
+- URL: https://github.com/1nc0gn30/meta-ads-mcp
+- Description: TypeScript MCP server and Netlify web workbench wrapping 24 Meta Marketing API v22.0 tools for ad campaigns and audits.
+- Why: lancelot keep fit
+
+### arvindrk/us-gov-public-data
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 0
+- Raw: #624
+- URL: https://github.com/arvindrk/us-gov-public-data
+- Description: Free hosted MCP server for 40+ U.S. government data APIs at mcp.us-public-data.org. No install, no keys. 350+ tools for Treasury, FRED, BLS, Census, Congress, FEC, SEC, FDA, CDC and more, plus a typed TypeScript SDK and self-hosting.
+- Why: lancelot keep fit
+
+### wikivectors/wikivectors-js
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 0
+- Raw: #619
+- URL: https://github.com/wikivectors/wikivectors-js
+- Description: Fresh English Wikipedia for AI apps: JS/TS client, LangChain + Vercel AI SDK tools, and an MCP server (npx -y wikivectors)
+- Why: lancelot keep fit
+
+### BytePioneer-AI/codex-host
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 3942
+- Raw: #1810
+- URL: https://github.com/BytePioneer-AI/codex-host
+- Description: Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。
+- Why: lancelot keep fit, stars>=1000
+
+### ethanasm/mcp-budget-governor
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 0
+- Raw: #621
+- URL: https://github.com/ethanasm/mcp-budget-governor
+- Description: Distributed, cost-denominated budget enforcement for MCP servers: per-user quotas, per-tool limits, and a global spend circuit breaker backed by atomic Redis counters.
+- Why: lancelot keep fit
+
+### sakthiharisht/mcp-policy-gateway
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 0
+- Raw: #626
+- URL: https://github.com/sakthiharisht/mcp-policy-gateway
+- Description: Governance proxy for MCP agents: policy-as-code tool permissions, PII/secret redaction, budgets and kill switch, human approvals, and a tamper-evident audit log.
 - Why: lancelot keep fit
 
 
 ## Mixing / Mastering / Audio Engineering
 
-### ValentineChan47/fabfilter-total-bundle-vst3
+### taylorbrook/O-Audio-VST-Development
 
 - Verdict: **WATCH**
-- Score: 25
-- Stars: 42
-- Raw: #203
-- URL: https://github.com/ValentineChan47/fabfilter-total-bundle-vst3
-- Description: FabFilter Total Bundle 2026 Crack (Pro-Q 4, Pro-L 2, Pro-MB VST3)
-- Why: mastering, mixing, mixing/mastering/audio engineering fit, stars>=20, vst
+- Score: 18
+- Stars: 6
+- Raw: #253
+- URL: https://github.com/taylorbrook/O-Audio-VST-Development
+- Description: 0-Audio — open-source audio plugins (VST3/AU) and the system that builds them. https://oaudio.io
+- Why: audio plugin, mixing/mastering/audio engineering fit, vst
 
-### quailwarbler/fabfilter-total-bundle-vst3
 
-- Verdict: **WATCH**
-- Score: 23
-- Stars: 9
-- Raw: #204
-- URL: https://github.com/quailwarbler/fabfilter-total-bundle-vst3
-- Description: FabFilter Total Bundle 2026 Crack (Pro-Q 4, Pro-L 2, Pro-MB VST3)
-- Why: mastering, mixing, mixing/mastering/audio engineering fit, vst
+## Music Generation / AI Music
 
-### arifsoul/voxcpm2-tts-mcp
+### AbrahamPaulJ/nightmare-mobile
 
 - Verdict: **WATCH**
-- Score: 20
-- Stars: 30
-- Raw: #199
-- URL: https://github.com/arifsoul/voxcpm2-tts-mcp
-- Description: Production VoxCPM2 (48kHz) FastAPI & MCP Server with standardized warm audio mastering, Voice Design, Controllable/Ultimate Voice Cloning, and Google Colab launcher.
-- Why: audio mastering, mastering, mixing/mastering/audio engineering fit, stars>=20
+- Score: 18
+- Stars: 410
+- Raw: #152
+- URL: https://github.com/AbrahamPaulJ/nightmare-mobile
+- Description: On-device, ComfyUI-style node graph for image/video/music generation on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU. SD1.5, SDXL, Flux, Z-Image, Anima, Qwen Image 2.1, Krea 2 & MOSS Image. Inpainting, outpainting, ControlNet, LoRA, IP-Adapter, LivePortrait, music models. Fully offline, no server, no account.
+- Why: music generation, music generation fit, stars>=100
 
 
 ## Radio / Audio Ops
 
-### bevelic/lyra
+### toki-plus/netease-downloader
 
 - Verdict: **WATCH**
-- Score: 18
-- Stars: 9
-- Raw: #335
-- URL: https://github.com/bevelic/lyra
-- Description: Self-hosted music library maintenance: lyrics, tags, organizing, duplicate detection. 自托管音乐库歌词、标签与整理工具。
-- Why: music metadata/taxonomy fit, musicbrainz, self-hosted
+- Score: 20
+- Stars: 21
+- Raw: #328
+- URL: https://github.com/toki-plus/netease-downloader
+- Description: Netease Downloader is a Python and PyQt5 demo of NetEase Cloud Music search, playlist handling, download queues, and ID3 tagging. 网易云音乐歌曲及歌单检索、下载队列与 ID3 元数据处理示例。
+- Why: id3 tag, music metadata/taxonomy fit, playlist, stars>=20
 
 
 ## Reverse Engineering / Binary Analysis
 
-### mobile-threat-hunter/dex-analyzer-for-llm
+### seralliser/TLOUDecomp
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 4
-- Raw: #1213
-- URL: https://github.com/mobile-threat-hunter/dex-analyzer-for-llm
-- Description: LLM-facing DEX/APK analyzer — DexKit Core (pybind11) + DAD-aligned C++ Java decompiler, MCP server, FastAPI/SSE backend for Claude tool-use
-- Why: compound reverse engineering fit, decompiler
+- Stars: 42
+- Raw: #1186
+- URL: https://github.com/seralliser/TLOUDecomp
+- Description: A reverse-engineering and source reconstruction project for The Last of Us Remastered (PS4, CUSA00552). Reconstructing the game's original systems through binary analysis and independently written code, with a focus on accuracy, preservation, and understanding the original architecture. Requires users to provide their own game files.
+- Why: binary analysis, compound reverse engineering fit, stars>=20
+- Caution: game
 
 
 ## Search / Retrieval Engineering
 
-### ChrystianSchutz/ThreadShelf
+### Keutonim/Synapse
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 25
-- Raw: #896
-- URL: https://github.com/ChrystianSchutz/ThreadShelf
-- Description: Local-first archive, semantic search, and continuation for AI conversations across ChatGPT, Claude, Gemini, Grok, OpenRouter, LM Studio and Google/Gemini Ai Studio
-- Why: compound search/retrieval fit, semantic search, stars>=20
-
-### andyed/session-cartographer
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 14
-- Raw: #895
-- URL: https://github.com/andyed/session-cartographer
-- Description: Map and search Claude Code, Gemini AGY, & ChatGPT/Codex session history. BM25, semantic search and rank fusion via awk. And faceting. Optionally in RAM.
-- Why: bm25, compound search/retrieval fit, semantic search
+- Stars: 6
+- Raw: #913
+- URL: https://github.com/Keutonim/Synapse
+- Description: Local-first knowledge base that turns JSONL records into a searchable graph, backed by SurrealDB, Ollama embeddings, and Neo4j, with hybrid BM25 and vector search and a read-only MCP server for coding agents. Includes a demo dataset and setup scripts.
+- Why: bm25, compound search/retrieval fit, vector search
 
 
 ## Speech / TTS & Voice
 
-### flymuxdotdev/suno2api-go
+### Vonage/vonage-dotnet-sdk
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 99
-- Raw: #1031
-- URL: https://github.com/flymuxdotdev/suno2api-go
-- Description: Self-hosted multi-account Suno AI API gateway & MCP server in Go & React — session refresh, proxy pool, failover, S3 storage, voice cloning, and New API plugin.
-- Why: compound deployable speech/TTS fit, stars>=20, voice cloning
+- Stars: 118
+- Raw: #1013
+- URL: https://github.com/Vonage/vonage-dotnet-sdk
+- Description: Vonage REST API client for .NET, written in C#. API support for SMS, Voice, Text-to-Speech, Numbers, Verify (2FA) and more.
+- Why: compound deployable speech/TTS fit, stars>=100, text-to-speech
 
 
 ## System Architecture / Engineering Patterns
 
-### heynickc/awesome-ddd
+### thenativeweb/architecturekit-rust
 
 - Verdict: **WATCH**
-- Score: 31
-- Stars: 12437
-- Raw: #1528
-- URL: https://github.com/heynickc/awesome-ddd
-- Description: A curated list of Domain-Driven Design (DDD), Command Query Responsibility Segregation (CQRS), Event Sourcing, and Event Storming resources
-- Why: cqrs, event sourcing, high-value architecture pattern, stars>=1000, system architecture / engineering patterns fit
+- Score: 23
+- Stars: 9
+- Raw: #1524
+- URL: https://github.com/thenativeweb/architecturekit-rust
+- Description: Building blocks for DDD-based applications with CQRS and event sourcing, in Rust, on top of the EventSourcingDB.
+- Why: cqrs, event sourcing, high-value architecture pattern, system architecture / engineering patterns fit
+
+
+## Telegram Bots / Automation
+
+### telegrinder/telegrinder
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 71
+- Raw: #404
+- URL: https://github.com/telegrinder/telegrinder
+- Description: Modern visionary telegram bot framework
+- Why: bot framework, stars>=20, telegram bot, telegram bot/agent fit
+
+
+## Video Production / Editing
+
+### Orkas-AI/Orkas-VideoStudio
+
+- Verdict: **KEEP**
+- Score: 45
+- Stars: 610
+- Raw: #1318
+- URL: https://github.com/Orkas-AI/Orkas-VideoStudio
+- Description: AI video editor for coding agents: Claude Code, Codex or Cursor edits your footage, makes motion graphics, adds narration and captions, and renders a checked MP4. Open-source alternative to Claude Motion, CapCut and Higgsfield. Also built into the Orkas desktop app.
+- Why: agent-native structured implementation, agent-native workflow, motion graphics, stars>=100, subtitle, subtitles, video editor, video production fit
+
+### MichaelStetson/Regas-26
+
+- Verdict: **WATCH**
+- Score: 23
+- Stars: 9
+- Raw: #1319
+- URL: https://github.com/MichaelStetson/Regas-26
+- Description: A free, native Rust nonlinear video editor for Windows, Linux, and macOS
+- Why: nonlinear, video, video editor, video production fit
+
+### KiyoKun01/BitShade
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 14
+- Raw: #1860
+- URL: https://github.com/KiyoKun01/BitShade
+- Description: BITSHADE Terminal Video Player - Every frame. Every shade. In your terminal.
+- Why: ffmpeg, video, video production fit
