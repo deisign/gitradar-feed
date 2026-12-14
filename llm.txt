@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-14T08:30:17
+Generated: 2026-12-14T15:19:29
 Date: 2026-12-14
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,7 +8,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1300
+- Total curated cards: 1315
 - Buckets: 100
 
 ## Bucket summary
@@ -18,10 +18,10 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Agent Infrastructure / Communications: 3
 - Agent Infrastructure / Credentials: 2
 - Agent Infrastructure / Personal AI: 2
-- Agent Memory / Context: 102
+- Agent Memory / Context: 104
 - Agent Reliability / Evals & Production: 42
 - Agent Security / Governance: 87
-- AI Agents / Local-first: 2
+- AI Agents / Local-first: 3
 - AI Infrastructure / Identity & Access: 1
 - AI Infrastructure / Local Inference: 2
 - Audio / Music Intelligence: 1
@@ -34,7 +34,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Creative / Motion Design: 3
 - Creative / Vector Graphics: 4
 - Creative / Video Editing: 3
-- CRM / Relationship Intelligence: 1
+- CRM / Relationship Intelligence: 2
 - Design / Agent QA: 1
 - Design / Image Editing: 20
 - Design Systems / Visual QA: 47
@@ -46,23 +46,23 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Development / Verification: 1
 - Device Control / Capture: 11
 - Device Integration / Local-First Systems: 1
-- Document Parsing / Ingestion: 25
+- Document Parsing / Ingestion: 26
 - Editorial / Writing QA: 1
 - Font Creation / Typography Tools: 20
 - Full-Song AI / Suno Alternatives: 15
 - Infographics / Visual Storytelling: 53
 - Infrastructure / Networking: 1
-- Infrastructure / Remote Workstation: 3
+- Infrastructure / Remote Workstation: 4
 - Infrastructure / Server Management: 3
 - Infrastructure / Software Distribution: 1
 - Interactive Reports / Data Apps: 12
 - Knowledge / Mind Mapping: 1
 - Lancelot / Agent Infrastructure: 225
 - Learning / Agent Harness: 1
-- LLM Engineering / RAG & Retrieval: 2
+- LLM Engineering / RAG & Retrieval: 4
 - LLM Engineering / Reasoning & Evals: 5
-- Local AI / Edge Inference: 2
-- Local AI / Inference Infrastructure: 2
+- Local AI / Edge Inference: 3
+- Local AI / Inference Infrastructure: 3
 - Local AI / Portable Runtime Infrastructure: 3
 - Media / Broadcast Infrastructure: 1
 - Media / Linear Streaming: 1
@@ -83,7 +83,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - OSINT / GEOINT & Image Forensics: 2
 - OSINT / Investigations: 39
 - Personal Analytics / Local-first: 1
-- Personal Knowledge / Capture: 1
+- Personal Knowledge / Capture: 3
 - Personal Knowledge / Reading: 1
 - Publishing / Layout / PDF: 16
 - Radio / Audio Ops: 28
@@ -107,10 +107,10 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Telegram Bots / Automation: 3
 - Video Production / Editing: 115
 - Video Production / Enhancement: 1
-- Video Production / Rendering: 2
+- Video Production / Rendering: 3
 - Visual Systems / Data Storytelling: 1
 - Visual Systems / Media Factory: 3
-- Web Data / Crawling & Extraction: 15
+- Web Data / Crawling & Extraction: 17
 - Web Data / Platform Discovery: 1
 - Web Intelligence / SEO & AI Visibility: 17
 
@@ -397,7 +397,7 @@ Compare one existing Lancelot task against the trace schema and local engine abs
 
 ## BUCKET: Agent Memory / Context
 
-Cards: 102
+Cards: 104
 
 ### 23skdu/longbow
 
@@ -459,6 +459,48 @@ PROJECT:
 
 NEXT:
 **STUDY** — Изучить SQLite, MCP-интерфейс и модель хранения убеждений.
+
+---
+
+### agentscope-ai/QwenPaw
+
+URL: https://github.com/agentscope-ai/QwenPaw
+VERDICT: KEEP
+SCORE: —
+STARS: 38777
+
+WHAT:
+QwenPaw (AgentScope) — a personal AI assistant: install on your own machine or in the cloud, works across multiple chat apps, extensible capabilities, long-term memory.
+
+FIT:
+#41: memory-agent reference for Project Brain; compare with ReMe (separate card) and the current approach.
+
+PROJECT:
+Project Brain (memory layer).
+
+NEXT:
+Research only: read the architecture and memory model at pinned commit a630e2623a13; no deployment or connection to real chats.
+
+---
+
+### agentscope-ai/ReMe
+
+URL: https://github.com/agentscope-ai/ReMe
+VERDICT: KEEP
+SCORE: —
+STARS: 3924
+
+WHAT:
+ReMe (Remember Me, Refine Me) — a memory management kit for agents from AgentScope: memory lifecycle (write, refinement, retrieval), local service and MCP.
+
+FIT:
+#41: a separate card next to QwenPaw — the memory lifecycle as a component, not a whole assistant.
+
+PROJECT:
+Project Brain (memory management, MCP access).
+
+NEXT:
+Research at pinned commit 726a9b86b3db; MCP only after review and with a narrow scope.
 
 ---
 
@@ -7238,7 +7280,7 @@ event/proof formats без заимствования всего runtime.
 
 ## BUCKET: AI Agents / Local-first
 
-Cards: 2
+Cards: 3
 
 ### Bino5150/lumina
 
@@ -7281,6 +7323,27 @@ PROJECT:
 
 NEXT:
 **TRY + STUDY** — Сравнить на Camelot с Ollama; измерить RAM, VRAM и качество выполнения задач.
+
+---
+
+### netease-youdao/LobsterAI
+
+URL: https://github.com/netease-youdao/LobsterAI
+VERDICT: KEEP
+SCORE: —
+STARS: 6699
+
+WHAT:
+LobsterAI (NetEase Youdao) — an open-source local-first desktop AI agent on DeepSeek Harness (DSH): native Office editing, browser and computer use, multi-agent, MCP, plugins; desktop and native mobile clients.
+
+FIT:
+#40: architecture reference for the Andalusia mobile control plane — how the mobile client manages the agent, the auth model, the boundaries of computer use.
+
+PROJECT:
+Andalusia control plane: mobile access to agents (Pitwall/Telegraph).
+
+NEXT:
+Read-only study at pinned commit 129c2f0e83e9 and isolated synthetic tests only; no secrets, rights or production changes.
 
 ---
 
@@ -9159,7 +9222,28 @@ NEXT:
 
 ## BUCKET: CRM / Relationship Intelligence
 
-Cards: 1
+Cards: 2
+
+### abhinavxd/libredesk
+
+URL: https://github.com/abhinavxd/libredesk
+VERDICT: KEEP
+SCORE: —
+STARS: 4644
+
+WHAT:
+Open-source self-hosted customer support desk in a single binary; a lightweight alternative to Intercom, Zendesk, Chatwoot. AGPL-3.0.
+
+FIT:
+Workstream B of #39: a candidate shared inbound-communications layer, separate from the Twenty identity registry and ICR analytics, with personal/work tenant separation. Compare with Chatwoot/Zammad. Telegram/WhatsApp support and REST/webhooks/SSO not yet verified.
+
+PROJECT:
+Inbound communications (email/live chat) next to CRM; staging on Duke or isolated Argus staging.
+
+NEXT:
+Marvin/Cooper: prototype with fixtures at pinned commit 554b77bd6125 — no real mailboxes, sends, paid APIs or production. Account for AGPL obligations when modifying.
+
+---
 
 ### relaticle/relaticle
 
@@ -12365,7 +12449,7 @@ Trial between one Android device and Circus/Camelot. Test pairing, capability pe
 
 ## BUCKET: Document Parsing / Ingestion
 
-Cards: 25
+Cards: 26
 
 ### arpitpatel25/ReadAnyDoc
 
@@ -12840,6 +12924,27 @@ PROJECT:
 
 NEXT:
 —
+
+---
+
+### Unstructured-IO/unstructured
+
+URL: https://github.com/Unstructured-IO/unstructured
+VERDICT: KEEP
+SCORE: —
+STARS: 15927
+
+WHAT:
+Open-source ETL library for converting complex documents (PDF, HTML, Office, images) into clean structured elements for LLM/RAG. Separately there is a cloud API — keep the free local library distinct from the paid service.
+
+FIT:
+Workstream A of #39: comparison with Docling (already in the catalogue), Marker, MinerU on a small UA/RU/EN corpus — tables, scans, reading order, OCR, provenance, time/RAM/CPU/GPU.
+
+PROJECT:
+Shared document ETL adapter: Vernadsky, ICR/MM, Lancelot, Project Brain.
+
+NEXT:
+Cooper/Tycho/Galileo: benchmark at pinned commit 375c32e34583 on public/synthetic documents only; ground truth for accuracy; no upload of sensitive data to the cloud API.
 
 ---
 
@@ -16398,7 +16503,7 @@ NEXT:
 
 ## BUCKET: Infrastructure / Remote Workstation
 
-Cards: 3
+Cards: 4
 
 ### anomalyco/opencode-rune
 
@@ -16460,6 +16565,27 @@ Circus and Camelot graphical access; remote media workstation; hardware KVM comp
 
 NEXT:
 Test on a separate trusted network/profile; measure latency, video quality, reconnect, peripheral behavior and host resource use.
+
+---
+
+### hassanxs/fatima-desk
+
+URL: https://github.com/hassanxs/fatima-desk
+VERDICT: WATCH
+SCORE: —
+STARS: 1
+
+WHAT:
+Fatima Desk — a remote desktop application based on RustDesk (AGPL-3.0), with its own ID/relay server `hassanxs/fatima-desk-server` (a rustdesk-server fork). Both repositories were created 2026-11-20 and have 1 star each; default branch `fatima-desk`. Client ID 1466014906 @ 87f5dd7037c0, server ID 1466015027 @ 19a085934cbe.
+
+FIT:
+Workstream C of #39: a fresh fork with no track record. Before any use, compare with upstream RustDesk: fork drift, signatures and build chain, auth, relay/key management, Wayland/X11 on Argus, Android client.
+
+PROJECT:
+Possible self-hosted remote access to Argus — only after an audit and a separate permission.
+
+NEXT:
+Loki/Tycho: read-only audit of the diff against upstream RustDesk and rustdesk-server. No unattended services, open ports, privilege changes or real desktop access until a separate permission.
 
 ---
 
@@ -23346,7 +23472,28 @@ Build one small learning scenario with prerequisite checks and delayed recall; c
 
 ## BUCKET: LLM Engineering / RAG & Retrieval
 
-Cards: 2
+Cards: 4
+
+### HKUDS/LightRAG
+
+URL: https://github.com/HKUDS/LightRAG
+VERDICT: KEEP
+SCORE: —
+STARS: 41170
+
+WHAT:
+LightRAG (HKUDS, EMNLP 2025) — simple and fast retrieval-augmented generation combining a knowledge graph with vector retrieval.
+
+FIT:
+#41: candidate retrieval layer for Project Brain; until now the catalogue had it only as a mention (xmpuspus/kb-arena), no card of its own.
+
+PROJECT:
+Project Brain (retrieval), comparison with WeKnora.
+
+NEXT:
+Comparative test at pinned commit 8c75ca605374 on a synthetic corpus: quality, citations, resources; with local models, no paid APIs.
+
+---
 
 ### ilyautov/rag-manual-lab
 
@@ -23387,6 +23534,27 @@ Noosphere retrieval design; Personal Agent; GBrain/Memorilla comparisons; RAG ev
 
 NEXT:
 Use as a reference syllabus when writing retrieval evals and architecture notes; map each concept to our actual implementation and note where provenance, graph, reranking or memory semantics go beyond basic RAG.
+
+---
+
+### Tencent/WeKnora
+
+URL: https://github.com/Tencent/WeKnora
+VERDICT: KEEP
+SCORE: —
+STARS: 39464
+
+WHAT:
+WeKnora (Tencent) — an open LLM knowledge platform: turns documents into a queryable RAG, an autonomous reasoning agent and a self-maintaining wiki. GitHub shows the license as NOASSERTION; the LICENSE file says: MIT, except for the listed third-party components.
+
+FIT:
+#41 P0: the Lite variant (SQLite, single binary) with automatic wiki, citations and rollback — closest to what Project Brain needs. The actual feature gaps of Lite versus the full version must be checked.
+
+PROJECT:
+Project Brain (consolidation + retrieval).
+
+NEXT:
+Pilot at pinned commit e09481552bd1 on a synthetic corpus: Lite gaps, citations, rollback; licenses of third-party components separately.
 
 ---
 
@@ -23501,7 +23669,28 @@ NEXT:
 
 ## BUCKET: Local AI / Edge Inference
 
-Cards: 2
+Cards: 3
+
+### 51bodila/all-uncensored-ai
+
+URL: https://github.com/51bodila/all-uncensored-ai
+VERDICT: KEEP
+SCORE: —
+STARS: 6525
+
+WHAT:
+all-uncensored-ai (uai) — a single command checks the device, picks a ranked unfiltered model, installs and tunes it in Ollama; computer or phone.
+
+FIT:
+#43 MODELFIT: reference for automatic model selection for hardware. Caution: the repository was created 2026-12-10 and gained ~6.5k stars in 4 days — the popularity is unverified. The model licenses and the safety policy of unfiltered models have not been checked.
+
+PROJECT:
+MODELFIT / ComputeRadar: hardware passports and local models.
+
+NEXT:
+Read the install script at pinned commit 83a782fd3877 before any run; only in an isolated environment, no bulk model downloads; record model licenses. No confirmed hardware results yet.
+
+---
 
 ### huggingface/transformers.js
 
@@ -23547,7 +23736,28 @@ NEXT:
 
 ## BUCKET: Local AI / Inference Infrastructure
 
-Cards: 2
+Cards: 3
+
+### AlexsJones/llmfit
+
+URL: https://github.com/AlexsJones/llmfit
+VERDICT: KEEP
+SCORE: —
+STARS: 40561
+
+WHAT:
+llmfit — one command determines which of hundreds of models and providers will run on your hardware.
+
+FIT:
+#43 MODELFIT: the base tool for matching hardware passports (Circus, Mercury, Argus, Camelot, Duke) to local models.
+
+PROJECT:
+MODELFIT / ComputeRadar: hardware passports.
+
+NEXT:
+Run at pinned commit e169f0d34b59 in read-only mode on hardware passports; record what llmfit measures and what it takes from tables. No confirmed hardware results yet.
+
+---
 
 ### QuixiAI/nvdriver
 
@@ -27248,7 +27458,7 @@ NEXT:
 
 ## BUCKET: Personal Knowledge / Capture
 
-Cards: 1
+Cards: 3
 
 ### ericerkz/kept
 
@@ -27268,6 +27478,48 @@ Personal Agent; Obsidian; Theorem; GBrain; Small Model Fabric.
 
 NEXT:
 Try Android device-only capture first; test sharing, voice, reminders and export. Evaluate self-host and MCP only if the workflow sticks.
+
+---
+
+### siyuan-note/siyuan
+
+URL: https://github.com/siyuan-note/siyuan
+VERDICT: KEEP
+SCORE: —
+STARS: 47688
+
+WHAT:
+SiYuan — an open-source, privacy-first, self-hosted knowledge workspace for humans and AI agents. Native `.sy` JSON format plus Markdown export.
+
+FIT:
+#41 Project Brain: a human-editor candidate; the key question is the loss between native .sy JSON and Markdown export when synchronising with the canonical knowledge layer.
+
+PROJECT:
+Project Brain (knowledge consolidation and retrieval, comparative pilot).
+
+NEXT:
+Comparative pilot at pinned commit b490d02338e4 on synthetic notes: export round-trip .sy ↔ Markdown, API, local storage.
+
+---
+
+### TriliumNext/Trilium
+
+URL: https://github.com/TriliumNext/Trilium
+VERDICT: KEEP
+SCORE: —
+STARS: 39472
+
+WHAT:
+Trilium Notes (TriliumNext) — a personal hierarchical knowledge base; according to #41 it supports local models and MCP. Historical name `zadam/trilium` is the same repository (GitHub ID 92111509, the API redirects); the alias is in related_repos.
+
+FIT:
+#41: second human-editor candidate next to SiYuan.
+
+PROJECT:
+Project Brain (human editor).
+
+NEXT:
+Pilot at pinned commit bef6e2437aa2 on synthetic notes: export/import, API, MCP with a narrow scope.
 
 ---
 
@@ -37130,7 +37382,28 @@ Keep as a source/reference until suitable GPU capacity is available. Inspect the
 
 ## BUCKET: Video Production / Rendering
 
-Cards: 2
+Cards: 3
+
+### Comfy-Org/ComfyUI
+
+URL: https://github.com/Comfy-Org/ComfyUI
+VERDICT: KEEP
+SCORE: —
+STARS: 151278
+
+WHAT:
+ComfyUI — a modular GUI/API/backend for diffusion models with a node-graph interface; local inference. Historical name `comfyanonymous/ComfyUI` is the same repository (GitHub ID 589831718, the API redirects to Comfy-Org/ComfyUI); the alias is kept in related_repos for dedup.
+
+FIT:
+Workstream D of #39: the generation engine for the existing animation/media studio project. The catalogue already has cards for individual ComfyUI nodes (e.g. monnky/ComfyUI-RT-HeartMuLa, filliptm/ComfyUI_FL-HeartMuLa), but no card for the engine itself.
+
+PROJECT:
+Animation/media studio (Urim/Tummim, Camelot RTX 4050 6 GB); workflow JSON/API contract and artifact provenance.
+
+NEXT:
+Inventory before installation; bounded local offline workflows at pinned commit 893424f101fb: model licenses, VRAM, latency, reproducibility. No unreviewed custom nodes or paid cloud calls. Workflow/QA skill candidates → Skill Fabrique.
+
+---
 
 ### JamesDimachkie/make-the-film
 
@@ -37268,7 +37541,7 @@ TRY одного утверждённого шаблона и batch на тес�
 
 ## BUCKET: Web Data / Crawling & Extraction
 
-Cards: 15
+Cards: 17
 
 ### BrikerMan/skilless.ai
 
@@ -37384,6 +37657,27 @@ PROJECT:
 
 NEXT:
 LAB на публичном read-only раздражающем сайте без логина; стартовать с --no-share.
+
+---
+
+### gosom/google-maps-scraper
+
+URL: https://github.com/gosom/google-maps-scraper
+VERDICT: KEEP
+SCORE: —
+STARS: 8778
+
+WHAT:
+Open-source Go scraper for Google Maps business listings: phones, websites, ratings, reviews; CSV/JSONL export; local run as CLI, web UI, REST API, MCP.
+
+FIT:
+The more mature of the two #38 candidates (8.8k stars, since 2023). A reference for comparing Go vs Rust on resources, restarts/checkpoints and API. The same legal restrictions of Google terms apply: synthetic data and open sources (OpenStreetMap) first.
+
+PROJECT:
+Business Discovery (#38): source adapter → organization identity → evidence/provenance → human review → shadow export to CRM.
+
+NEXT:
+Herzen: comparison at pinned commit 1a83deeb304f on synthetic tests (CPU/RAM/disk, checkpoints, schema). No real bulk extraction, no bypassing rate limits/access, no reviews with personal data.
 
 ---
 
@@ -37583,6 +37877,27 @@ PROJECT:
 
 NEXT:
 Поставить в deploy-test shortlist и проверить на реальных источниках media monitoring.
+
+---
+
+### userisaziz/google-maps-leads-scraper
+
+URL: https://github.com/userisaziz/google-maps-leads-scraper
+VERDICT: KEEP
+SCORE: —
+STARS: 371
+
+WHAT:
+Open-source desktop scraper for Google Maps business listings: tile-by-tile area scanning, organization websites/phones/emails, CSV export. TypeScript/Electron, SQLite, Rust MapReach module; CLI, REST and MCP interfaces. The repository also contains a Skill Fabrique candidate `skills/google-maps-leads-scraper/SKILL.md`.
+
+FIT:
+A candidate adapter for the shared Business Discovery module (#38): organization-level fields, provenance, dedup. Compared against gosom/google-maps-scraper (Rust vs Go, Herzen). The legal question is primary: Google Maps terms restrict bulk extraction and storage. No real Google collection until permitted use is verified (Loki).
+
+PROJECT:
+Business Discovery (#38) → shadow export to CRM/Twenty (no production writes); Media Relations, Vernadsky/Serendipity.
+
+NEXT:
+Only with a pinned commit 75f0a101863e: build provenance, unsigned binaries, MCP permissions, outbound requests — synthetic/permitted open data only, no personal contacts or outreach. Skill → Skill Fabrique review only; do not enable the MCP before review.
 
 ---
 
