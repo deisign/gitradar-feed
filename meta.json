@@ -1,8 +1,8 @@
 {
   "schema": "creative-radar-github-mirror-v1",
-  "generated_at": "2026-12-14T13:19:35.620201+00:00",
+  "generated_at": "2026-12-14T14:08:00.966347+00:00",
   "run_date": "2026-12-14",
   "canonical": "https://gitradar.deisign.me/",
-  "cards_sha256": "b770fbfa57fbd6f20511088ee59d7ac69903b98a7d5586da04df10caa216af6a",
-  "llm_sha256": "6960e0e4f9f2f52a0850cc7a811876f19961cdecf550b127b9b87ee134af66c0"
+  "cards_sha256": "1968d39709d189cc2f988fd7c5ffd78d5367ed10f9a428ac8e8477385148b511",
+  "llm_sha256": "e6a8a362ddf88d76ed7b67f5eb98de55ae538b8c14fb89e914253e8b4216e848"
 }

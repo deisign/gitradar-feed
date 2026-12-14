@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-14T15:19:29
+Generated: 2026-12-14T16:07:56
 Date: 2026-12-14
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,8 +8,8 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1315
-- Buckets: 100
+- Total curated cards: 1347
+- Buckets: 101
 
 ## Bucket summary
 
@@ -17,15 +17,16 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Agent Infrastructure / Browser Automation: 1
 - Agent Infrastructure / Communications: 3
 - Agent Infrastructure / Credentials: 2
-- Agent Infrastructure / Personal AI: 2
-- Agent Memory / Context: 104
-- Agent Reliability / Evals & Production: 42
-- Agent Security / Governance: 87
+- Agent Infrastructure / Personal AI: 3
+- Agent Memory / Context: 106
+- Agent Reliability / Evals & Production: 43
+- Agent Security / Governance: 88
 - AI Agents / Local-first: 3
 - AI Infrastructure / Identity & Access: 1
 - AI Infrastructure / Local Inference: 2
+- AI Infrastructure / Model Gateways: 1
 - Audio / Music Intelligence: 1
-- Audio / Music Tools: 3
+- Audio / Music Tools: 4
 - Audio / Speech Processing: 1
 - Automation / Event Workflows: 53
 - Broadcast / Playout / Automation: 7
@@ -37,21 +38,21 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - CRM / Relationship Intelligence: 2
 - Design / Agent QA: 1
 - Design / Image Editing: 20
-- Design Systems / Visual QA: 47
+- Design Systems / Visual QA: 49
 - Development / Architecture QA: 1
 - Development / Design Review: 1
 - Development / Performance Engineering: 2
 - Development / Release QA: 1
 - Development / Skill Management: 3
-- Development / Verification: 1
+- Development / Verification: 2
 - Device Control / Capture: 11
 - Device Integration / Local-First Systems: 1
-- Document Parsing / Ingestion: 26
+- Document Parsing / Ingestion: 28
 - Editorial / Writing QA: 1
 - Font Creation / Typography Tools: 20
 - Full-Song AI / Suno Alternatives: 15
 - Infographics / Visual Storytelling: 53
-- Infrastructure / Networking: 1
+- Infrastructure / Networking: 12
 - Infrastructure / Remote Workstation: 4
 - Infrastructure / Server Management: 3
 - Infrastructure / Software Distribution: 1
@@ -59,7 +60,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Knowledge / Mind Mapping: 1
 - Lancelot / Agent Infrastructure: 225
 - Learning / Agent Harness: 1
-- LLM Engineering / RAG & Retrieval: 4
+- LLM Engineering / RAG & Retrieval: 5
 - LLM Engineering / Reasoning & Evals: 5
 - Local AI / Edge Inference: 3
 - Local AI / Inference Infrastructure: 3
@@ -72,7 +73,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Media Tools / Mobile Image Workbench: 1
 - Mixing / Mastering / Audio Engineering: 15
 - Monitoring / Change Intelligence: 3
-- Music Generation / AI Music: 9
+- Music Generation / AI Music: 10
 - Newsroom / Data Journalism: 20
 - Newsroom / Source Security: 1
 - Offline / Field Computing: 2
@@ -87,13 +88,13 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Personal Knowledge / Reading: 1
 - Publishing / Layout / PDF: 16
 - Radio / Audio Ops: 28
-- Research / Agent Context / Reading: 1
+- Research / Agent Context / Reading: 3
 - Research / Agent Skills: 2
 - Research / Evidence Graphs: 1
 - Research / Evidence Synthesis: 1
 - Research / Graph Visualization: 1
 - Research / Source Adapters: 1
-- Research / Transcription: 1
+- Research / Transcription: 3
 - Research Infrastructure / Search: 2
 - Reverse Engineering / Binary Analysis: 27
 - Search / Retrieval Engineering: 45
@@ -105,14 +106,14 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Speech / TTS & Voice: 46
 - System Architecture / Engineering Patterns: 43
 - Telegram Bots / Automation: 3
-- Video Production / Editing: 115
+- Video Production / Editing: 116
 - Video Production / Enhancement: 1
 - Video Production / Rendering: 3
 - Visual Systems / Data Storytelling: 1
 - Visual Systems / Media Factory: 3
-- Web Data / Crawling & Extraction: 17
+- Web Data / Crawling & Extraction: 18
 - Web Data / Platform Discovery: 1
-- Web Intelligence / SEO & AI Visibility: 17
+- Web Intelligence / SEO & AI Visibility: 18
 
 ## Today's run
 
@@ -351,7 +352,7 @@ NEXT:
 
 ## BUCKET: Agent Infrastructure / Personal AI
 
-Cards: 2
+Cards: 3
 
 ### LofiSu/LofiBot
 
@@ -395,9 +396,30 @@ Compare one existing Lancelot task against the trace schema and local engine abs
 
 ---
 
+### HKUDS/nanobot
+
+URL: https://github.com/HKUDS/nanobot
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 50755
+
+WHAT:
+nanobot (HKUDS) — a lightweight open-source personal agent.
+
+FIT:
+#45: reference for a minimal agent runtime.
+
+PROJECT:
+Andalusia agents (reference).
+
+NEXT:
+Read-only study; isolated test only.
+
+---
+
 ## BUCKET: Agent Memory / Context
 
-Cards: 104
+Cards: 106
 
 ### 23skdu/longbow
 
@@ -2743,6 +2765,48 @@ reconciliation; затем проверить небольшой corpus на Cir
 
 ---
 
+### HKUDS/TokenWise
+
+URL: https://github.com/HKUDS/TokenWise
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 2298
+
+WHAT:
+TokenWise (HKUDS) — self-evolving context; the description claims up to 50% token savings (not verified by us).
+
+FIT:
+#45/#49: compared with Context Mode (mksglu/context-mode) in an isolated evaluation on Mercury — same model, tasks and versions.
+
+PROJECT:
+Token economy of Andalusia agents.
+
+NEXT:
+Measure only within #49; don't treat the 50% claim as fact.
+
+---
+
+### mksglu/context-mode
+
+URL: https://github.com/mksglu/context-mode
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 39960
+
+WHAT:
+Context Mode — a free local plugin that keeps tool output out of the coding agent's context window: sandbox and SQLite FTS5 search. License: Elastic License 2.0 (source-available). The separate hosted Gateway is out of scope.
+
+FIT:
+#49: isolated comparison with TokenWise (HKUDS/TokenWise) on Mercury: total tokens, latency, preservation of evidence and errors. Requires Node ≥ 24.15.
+
+PROJECT:
+Token economy of Andalusia agents (#49, #44).
+
+NEXT:
+Mercury pilot only, no global install; measure, don't trust the '99% fewer bytes' claim.
+
+---
+
 ### OpenBMB/PilotDeck
 
 URL: https://github.com/OpenBMB/PilotDeck
@@ -2767,7 +2831,7 @@ DEEP STUDY архитектуры; lab только после понимани�
 
 ## BUCKET: Agent Reliability / Evals & Production
 
-Cards: 42
+Cards: 43
 
 ### Adi15Jain/cf_ai_next_doctor
 
@@ -3650,6 +3714,27 @@ considering any guardrail or locking features.
 
 ---
 
+### HKUDS/AgentPilot
+
+URL: https://github.com/HKUDS/AgentPilot
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 8163
+
+WHAT:
+AgentPilot (HKUDS) — "make your agents move better and faster". The old name HKUDS/OpenSpace resolves to the same repository (GitHub ID 1190363679); OpenSpace and RSI Arena are its components, not separate cards.
+
+FIT:
+#45: Galileo compares the 9B strategy model with Harness2 on fixed-weight held-out tasks (quality/tokens/time including strategy overhead); Diderot — OpenSpace skill lifecycle vs Skill Fabrique.
+
+PROJECT:
+Harness Fabrique (#44), Skill Fabrique.
+
+NEXT:
+Study at the pinned commit; tests only on held-out tasks with fixed weights.
+
+---
+
 ### msuiche/weightless
 
 URL: https://github.com/msuiche/weightless
@@ -3673,7 +3758,7 @@ NEXT:
 
 ## BUCKET: Agent Security / Governance
 
-Cards: 87
+Cards: 88
 
 ### 0xNyk/agent-security
 
@@ -7190,6 +7275,27 @@ WATCH и DEEP STUDY; забирать lifecycle/state machine, пока прод
 
 ---
 
+### ilyautov/cordon
+
+URL: https://github.com/ilyautov/cordon
+VERDICT: WATCH
+SCORE: —
+STARS: 7
+
+WHAT:
+Cordon — a deterministic prompt-injection firewall for AI agents: hooks and an MCP gateway enforce the owner's policy before tool calls. A young project (created 2026-08-20, 7 stars).
+
+FIT:
+#36 (Loki leads): audit actual coverage on synthetic attacks — indirect injection, tool schema drift, composed permissions, replay. Hooks are not complete protection; OS isolation and server-side authorization are needed.
+
+PROJECT:
+Andalusia security fabric (Loki #36).
+
+NEXT:
+Audit at the pinned commit on synthetic tests only; no rollout into agents before acceptance.
+
+---
+
 ### saasvista/aibom-scanner
 
 URL: https://github.com/saasvista/aibom-scanner
@@ -7420,6 +7526,31 @@ NEXT:
 
 ---
 
+## BUCKET: AI Infrastructure / Model Gateways
+
+Cards: 1
+
+### cheaper-inference/OmniRoute
+
+URL: https://github.com/cheaper-inference/OmniRoute
+VERDICT: REJECT
+SCORE: —
+STARS: 94011
+
+WHAT:
+OmniRoute — one OpenAI-compatible endpoint routing across hundreds of providers and free models; the description advertises "~11.8B free tokens a month" (not verified).
+
+FIT:
+#51 D: **Loki security decision — REJECT for gateway adoption** (provider terms, key/OAuth storage, quota-claim risks). The card is kept as an accurate research/editorial record so it is not re-added.
+
+PROJECT:
+None (research only).
+
+NEXT:
+No installation, activation or proxying; no quota circumvention.
+
+---
+
 ## BUCKET: Audio / Music Intelligence
 
 Cards: 1
@@ -7447,7 +7578,7 @@ Test a few known recordings, compare mixed and separated stems, inspect MIDI tim
 
 ## BUCKET: Audio / Music Tools
 
-Cards: 3
+Cards: 4
 
 ### jotapemj/Fision-Server
 
@@ -7488,6 +7619,27 @@ Media ingestion; video/audio source adapters; collectors that depend on unstable
 
 NEXT:
 Study the extractor/update and CI smoke-test path, then reproduce the pattern on one unstable source adapter in our own collection stack.
+
+---
+
+### Leonxlnx/earshot
+
+URL: https://github.com/Leonxlnx/earshot
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 7124
+
+WHAT:
+earshot — sound effects for coding agents: describe in words and it renders the sound in code; CPU-only, no audio model.
+
+FIT:
+#51 B: procedural CPU synthesis vs model-based options; measure separately.
+
+PROJECT:
+Media Factory (Urim/Tummim, Bruno).
+
+NEXT:
+Tests on synthetic assets; resources and human listening.
 
 ---
 
@@ -9728,7 +9880,7 @@ WATCH и сравнение с более зрелым PhotoCraft по memory mo
 
 ## BUCKET: Design Systems / Visual QA
 
-Cards: 47
+Cards: 49
 
 ### 0design/ai-native-design-framework
 
@@ -11726,6 +11878,27 @@ NEXT:
 
 ---
 
+### context-dot-dev/designmd-supply
+
+URL: https://github.com/context-dot-dev/designmd-supply
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 334
+
+WHAT:
+designmd-supply — a collection of DESIGN.md files (style extraction).
+
+FIT:
+#51 A: a source of examples for project-local DESIGN.md; do not copy third-party branding verbatim.
+
+PROJECT:
+Design Fabrique.
+
+NEXT:
+Use as a reference; check rights for each style.
+
+---
+
 ### Convertiv/handoff-app
 
 URL: https://github.com/Convertiv/handoff-app
@@ -11876,6 +12049,27 @@ PROJECT:
 
 NEXT:
 TRY на реальном нашем интерфейсе; сохранить DNA + correction plan и пройти один полный render-regression loop.
+
+---
+
+### pbakaus/impeccable
+
+URL: https://github.com/pbakaus/impeccable
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 126390
+
+WHAT:
+Impeccable — a design vocabulary for coding agents: polish/bolder commands, critique/audit review, catching AI slop.
+
+FIT:
+#51 A: skills for Design Fabrique; compare with DesignTaste/Deft/Playwright.
+
+PROJECT:
+Design Fabrique (Herzen/Diderot).
+
+NEXT:
+Skill Fabrique — only vetted skills with provenance/hash and read-back.
 
 ---
 
@@ -12156,7 +12350,7 @@ NEXT:
 
 ## BUCKET: Development / Verification
 
-Cards: 1
+Cards: 2
 
 ### DeadInternetStudios/100x-engineer-skill
 
@@ -12178,6 +12372,27 @@ Skill Fabrique / Lancelot.
 
 NEXT:
 На маленькой модели разрешений проверить pre/postconditions, invariants, stale и mutation detection.
+
+---
+
+### microsoft/playwright-cli
+
+URL: https://github.com/microsoft/playwright-cli
+VERDICT: KEEP
+SCORE: —
+STARS: 16021
+
+WHAT:
+Official Microsoft CLI for common Playwright actions: open pages, inspect selectors, take screenshots, record and generate Playwright code.
+
+FIT:
+#33 Quality Gate: the foundation of the browser-QA skill (Diderot pilot pwqa on Mercury, under Loki's review). Compared against MCP and ordinary Playwright tests on the same tasks.
+
+PROJECT:
+Quality Gate for Portal, ICR Desk and Design Pipeline; project-local skills.
+
+NEXT:
+Follow the isolated Mercury pilot (#33); Skill Fabrique import only after a green run and the import pathway closed (Erasmus).
 
 ---
 
@@ -12449,7 +12664,7 @@ Trial between one Android device and Circus/Camelot. Test pairing, capability pe
 
 ## BUCKET: Document Parsing / Ingestion
 
-Cards: 26
+Cards: 28
 
 ### arpitpatel25/ReadAnyDoc
 
@@ -13010,6 +13225,48 @@ PROJECT:
 
 NEXT:
 REFERENCE; использовать leaderboard/protocol при выборе OCR/VLM для наших документов и сканов.
+
+---
+
+### firecrawl/anydoc
+
+URL: https://github.com/firecrawl/anydoc
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 23974
+
+WHAT:
+anydoc (Firecrawl) — conversion of Office, OpenDocument, RTF, EPUB, CSV and PDF to clean Markdown; Rust with Node.js and Python bindings.
+
+FIT:
+#51 C: candidate for the #39 comparison (Unstructured, Docling, Marker, MinerU).
+
+PROJECT:
+Document ETL.
+
+NEXT:
+Test on the shared #39 corpus.
+
+---
+
+### firecrawl/pdf-inspector
+
+URL: https://github.com/firecrawl/pdf-inspector
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 20360
+
+WHAT:
+pdf-inspector (Firecrawl) — a fast Rust library for PDF inspection and classification: tells scanned from text PDFs for routing, extracts text.
+
+FIT:
+#51 C: a routing step before OCR in the #39 ETL.
+
+PROJECT:
+Document ETL.
+
+NEXT:
+Measure classification accuracy on the #39 corpus.
 
 ---
 
@@ -16476,7 +16733,49 @@ NEXT:
 
 ## BUCKET: Infrastructure / Networking
 
-Cards: 1
+Cards: 12
+
+### ipfs/kubo
+
+URL: https://github.com/ipfs/kubo
+VERDICT: KEEP
+SCORE: —
+STARS: 17205
+
+WHAT:
+Kubo — the Go implementation of IPFS: a daemon for content-addressed storage and delivery with CLI, HTTP Gateway and RPC API.
+
+FIT:
+#35 P0: distribution of synthetic artifact packages. The owner approved Phase 1a only: user-space, private swarm, no public DHT, API on a unix socket/with auth, resource limits.
+
+PROJECT:
+Andalusia artifact distribution (Bentham, #35).
+
+NEXT:
+IPFS Phase 1a under gates G1–G8 (#35); Phase 1b/second node need a separate decision.
+
+---
+
+### markqvist/Reticulum
+
+URL: https://github.com/markqvist/Reticulum
+VERDICT: KEEP
+SCORE: —
+STARS: 7862
+
+WHAT:
+Reticulum — a cryptography-based networking stack for resilient networks over LoRa, packet radio, WiFi and others. License is its own Reticulum License (not OSI); check its terms before use.
+
+FIT:
+#35 P0: candidate transport for resilient Telegraph (LXMF adapter, Diderot). A transport key identifies a node, not an agent: a signed application-level envelope is needed (Loki threat model #35).
+
+PROJECT:
+Distributed infrastructure of Andalusia: an agent channel that survives without the internet.
+
+NEXT:
+Synthetic adapter test (Diderot #35) at the pinned commit; review the Reticulum License terms.
+
+---
 
 ### tailscale/tailcat
 
@@ -16498,6 +16797,195 @@ Lancelot / Tailnet Lab.
 
 NEXT:
 Проверить обмен тестовыми данными между собственными узлами; изучить WASM ограничения.
+
+---
+
+### yggdrasil-network/yggdrasil-go
+
+URL: https://github.com/yggdrasil-network/yggdrasil-go
+VERDICT: KEEP
+SCORE: —
+STARS: 5638
+
+WHAT:
+Yggdrasil — an experimental encrypted IPv6 overlay network with scalable routing.
+
+FIT:
+#35 P0. Main risk (Loki): with a public peer the node is reachable from the whole network, bypassing Tailscale ACLs — explicit peers only, AllowedPublicKeys, no multicast, preferably yggstack without TUN.
+
+PROJECT:
+Mesh layer between Andalusia hosts.
+
+NEXT:
+Herzen (#35): Mercury pilot without public peers; TUN/privileges only with the owner's permission.
+
+---
+
+### cjdelisle/cjdns
+
+URL: https://github.com/cjdelisle/cjdns
+VERDICT: WATCH
+SCORE: —
+STARS: 5428
+
+WHAT:
+cjdns — an encrypted IPv6 network: addresses derived from public keys, routing via DHT.
+
+FIT:
+#35 P1: an alternative to Yggdrasil for comparison (Herzen).
+
+PROJECT:
+Mesh layer (comparison).
+
+NEXT:
+Watch; compare with Yggdrasil on paper.
+
+---
+
+### freenet/freenet-core
+
+URL: https://github.com/freenet/freenet-core
+VERDICT: WATCH
+SCORE: —
+STARS: 3143
+
+WHAT:
+freenet-core — the current Freenet (a new platform for decentralized applications), not to be confused with the old Freenet, now Hyphanet (separate card hyphanet/fred).
+
+FIT:
+#35 P1: research (Cooper).
+
+PROJECT:
+Distributed storage/apps (research).
+
+NEXT:
+Research only.
+
+---
+
+### holochain/holochain
+
+URL: https://github.com/holochain/holochain
+VERDICT: WATCH
+SCORE: —
+STARS: 1401
+
+WHAT:
+Holochain — a framework for decentralized agent-centric applications, Rust implementation. License: Cryptographic Autonomy License 1.0 — check its obligations.
+
+FIT:
+#35 P1: research (Cooper).
+
+PROJECT:
+Distributed apps (research).
+
+NEXT:
+Research only; CAL-1.0 terms.
+
+---
+
+### hyphanet/fred
+
+URL: https://github.com/hyphanet/fred
+VERDICT: WATCH
+SCORE: —
+STARS: 1232
+
+WHAT:
+Hyphanet fred — the reference daemon of the old Freenet, now called Hyphanet.
+
+FIT:
+#35 P2: watch; different from freenet/freenet-core.
+
+PROJECT:
+Anonymous storage (watch).
+
+NEXT:
+Watch.
+
+---
+
+### i2p/i2p.i2p
+
+URL: https://github.com/i2p/i2p.i2p
+VERDICT: WATCH
+SCORE: —
+STARS: 2785
+
+WHAT:
+I2P — an anonymizing network layer for identity-sensitive applications; Java implementation.
+
+FIT:
+#35 P2: watch.
+
+PROJECT:
+Anonymous transports (watch).
+
+NEXT:
+Watch.
+
+---
+
+### maidsafe/autonomi
+
+URL: https://github.com/maidsafe/autonomi
+VERDICT: WATCH
+SCORE: —
+STARS: 183
+
+WHAT:
+Autonomi — a data and communications network built from spare capacity of everyday devices. **The GitHub repository maidsafe/autonomi is archived** (last commit 2026-05-22); no current canonical repository has been verified.
+
+FIT:
+#35 P1. Writes to the network may cost money — BLOCKED without the owner's yes (Loki).
+
+PROJECT:
+Distributed storage (research).
+
+NEXT:
+Find and verify the current upstream before any further steps; no writes.
+
+---
+
+### nymtech/nym
+
+URL: https://github.com/nymtech/nym
+VERDICT: WATCH
+SCORE: —
+STARS: 1994
+
+WHAT:
+Nym — a mixnet for network-level privacy against strong observers. Mixed licenses (LICENSES/).
+
+FIT:
+#35 P2. Possible costs — any use is BLOCKED without the owner's yes (Loki).
+
+PROJECT:
+Network privacy (watch).
+
+NEXT:
+Watch.
+
+---
+
+### oxen-io/lokinet
+
+URL: https://github.com/oxen-io/lokinet
+VERDICT: WATCH
+SCORE: —
+STARS: 2122
+
+WHAT:
+Lokinet — an anonymous decentralized IP overlay network. Last commit 2026-07-09.
+
+FIT:
+#35 P2: watch; activity has slowed.
+
+PROJECT:
+Anonymous transports (watch).
+
+NEXT:
+Watch.
 
 ---
 
@@ -19303,7 +19791,7 @@ Run beside WaveTerm on Circus with a tmux-backed test workspace and one MCP clie
 URL: https://github.com/google-research/harness2
 VERDICT: KEEP
 SCORE: —
-STARS: —
+STARS: 28727
 
 WHAT:
 Framework for optimizing the system around a model while keeping model
@@ -23472,7 +23960,7 @@ Build one small learning scenario with prerequisite checks and delayed recall; c
 
 ## BUCKET: LLM Engineering / RAG & Retrieval
 
-Cards: 4
+Cards: 5
 
 ### HKUDS/LightRAG
 
@@ -23555,6 +24043,27 @@ Project Brain (consolidation + retrieval).
 
 NEXT:
 Pilot at pinned commit e09481552bd1 on a synthetic corpus: Lite gaps, citations, rollback; licenses of third-party components separately.
+
+---
+
+### HKUDS/RAG-Anything
+
+URL: https://github.com/HKUDS/RAG-Anything
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 25667
+
+WHAT:
+RAG-Anything (HKUDS) — an all-in-one RAG framework for multimodal documents; related to HKUDS/LightRAG (separate card).
+
+FIT:
+#45: compare with LightRAG and the Project Brain candidates (#41).
+
+PROJECT:
+Project Brain (#41).
+
+NEXT:
+Comparative pilot on a synthetic corpus at the pinned commit.
 
 ---
 
@@ -25164,7 +25673,7 @@ Backup datastore → upgrade to 0.70.1+ → проверить old watches → M
 
 ## BUCKET: Music Generation / AI Music
 
-Cards: 9
+Cards: 10
 
 ### ascpixi/vestige
 
@@ -25288,6 +25797,27 @@ PROJECT:
 
 NEXT:
 Украсть архитектуру specialist engines + shared context + locks; код использовать только с учётом AGPL.
+
+---
+
+### ACE-Music/ACE-Music-V1-Flash
+
+URL: https://github.com/ACE-Music/ACE-Music-V1-Flash
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 2272
+
+WHAT:
+ACE Music V1 Flash — text into whole songs locally, streamed faster than playback (looped 2B language model). Code Apache-2.0; the model weights are under a separate Community License (check commercial use). Created 2026-12-11. Hosted ACE v1 is not Flash.
+
+FIT:
+#47: compare with ACE-Step (separate card) and YuE; the documented minimum is 8 GB VRAM, while Camelot has RTX 4050 6 GB — needs verification.
+
+PROJECT:
+Coma FM, Bass Motion Design (Urim/Tummim).
+
+NEXT:
+No model downloads or installation without separate approval; licensing review (Loki).
 
 ---
 
@@ -29003,7 +29533,7 @@ NEXT:
 
 ## BUCKET: Research / Agent Context / Reading
 
-Cards: 1
+Cards: 3
 
 ### chenxiachan/textfold
 
@@ -29023,6 +29553,48 @@ Circus reading workstation — установлен для эксперимен�
 
 NEXT:
 **TRY — завершён. KEEP + SOURCE.** Оставить установленную изолированную среду; не устанавливать расширения, плагины, сторонний OAuth-мост и автоматизацию. Возвращаться к интеграции только при конкретной задаче и измеримом выигрыше, а не ради самого инструмента.
+
+---
+
+### idosal/git-mcp
+
+URL: https://github.com/idosal/git-mcp
+VERDICT: KEEP
+SCORE: —
+STARS: 8560
+
+WHAT:
+GitMCP — a free open-source remote MCP server for any GitHub project (fewer code hallucinations). Last commit 2026-05-08.
+
+FIT:
+#51 C: compare with Context7; remote MCP — schema drift risk (Loki).
+
+PROJECT:
+Agent documentation access.
+
+NEXT:
+Only public repositories; Loki review.
+
+---
+
+### upstash/context7
+
+URL: https://github.com/upstash/context7
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 66387
+
+WHAT:
+Context7 (Upstash) — a platform of up-to-date documentation for AI agents.
+
+FIT:
+#51 C: compare with pinned upstream docs — version correctness, stale/poisoned context, failure behaviour. Never send private URLs/code.
+
+PROJECT:
+Agent documentation access.
+
+NEXT:
+Isolated comparison; Loki reviews the remote MCP.
 
 ---
 
@@ -29182,7 +29754,49 @@ NEXT:
 
 ## BUCKET: Research / Transcription
 
-Cards: 1
+Cards: 3
+
+### chidiwilliams/buzz
+
+URL: https://github.com/chidiwilliams/buzz
+VERDICT: KEEP
+SCORE: —
+STARS: 23475
+
+WHAT:
+Buzz — offline transcription and translation of audio on a personal computer, based on Whisper.
+
+FIT:
+#51 B: desktop transcription tool for comparison.
+
+PROJECT:
+Media Factory, newsroom.
+
+NEXT:
+Comparison on public recordings.
+
+---
+
+### egsok/klava-nevinovata
+
+URL: https://github.com/egsok/klava-nevinovata
+VERDICT: KEEP
+SCORE: —
+STARS: 76
+
+WHAT:
+klava-nevinovata — a personal fork of Handy: offline local speech-to-text tuned for Russian IT speech (prompts, anti-hallucination, Cyrillic fixes). Default branch port/v0.9.0.
+
+FIT:
+#51 B: the upstream Handy is already in the catalogue; the fork is interesting for its Russian-language fixes.
+
+PROJECT:
+Media Factory / dictation.
+
+NEXT:
+Compare with upstream Handy and Buzz on synthetic recordings.
+
+---
 
 ### jdepoix/youtube-transcript-api
 
@@ -33796,7 +34410,7 @@ TRY WHEN NEEDED: следующий бот на 5–10 команд сначал
 
 ## BUCKET: Video Production / Editing
 
-Cards: 115
+Cards: 116
 
 ### 0xS4N4TG/papercut-explainer
 
@@ -37355,6 +37969,27 @@ NEXT:
 
 ---
 
+### zhuyansen/awesome-claude-video-skills
+
+URL: https://github.com/zhuyansen/awesome-claude-video-skills
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 3847
+
+WHAT:
+awesome-claude-video-skills — a list of open skills and toolkits for making video with Claude Code, Codex and other agents. A catalogue, not a tool.
+
+FIT:
+#51 B: used only as a discovery source; no bulk install.
+
+PROJECT:
+Media Factory.
+
+NEXT:
+Select candidates individually through regular dedup.
+
+---
+
 ## BUCKET: Video Production / Enhancement
 
 Cards: 1
@@ -37541,7 +38176,7 @@ TRY одного утверждённого шаблона и batch на тес�
 
 ## BUCKET: Web Data / Crawling & Extraction
 
-Cards: 17
+Cards: 18
 
 ### BrikerMan/skilless.ai
 
@@ -37901,6 +38536,27 @@ Only with a pinned commit 75f0a101863e: build provenance, unsigned binaries, MCP
 
 ---
 
+### kepano/defuddle
+
+URL: https://github.com/kepano/defuddle
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 10358
+
+WHAT:
+Defuddle — extracts the main content of any page as Markdown.
+
+FIT:
+#51 C: extends the shared #39 corpus; compare with MarkItDown/Docling.
+
+PROJECT:
+Document/Research ETL (Tycho/Bruno).
+
+NEXT:
+Test on the public #39 corpus.
+
+---
+
 ### PraveenNimilka/Hermo
 
 URL: https://github.com/PraveenNimilka/Hermo
@@ -37950,7 +38606,7 @@ Review access requirements and platform terms; test only authorized public-conte
 
 ## BUCKET: Web Intelligence / SEO & AI Visibility
 
-Cards: 17
+Cards: 18
 
 ### aivisibilitycensus/geo-skills
 
@@ -38309,6 +38965,27 @@ PROJECT:
 
 NEXT:
 REFERENCE; перенести coverage/completeness/evidence semantics в media-monitoring и OSINT Signal.
+
+---
+
+### yunit00/seo-geo-agent
+
+URL: https://github.com/yunit00/seo-geo-agent
+VERDICT: WATCH
+SCORE: —
+STARS: 25
+
+WHAT:
+seo-geo-agent — a Claude Code/Codex skill for site SEO and GEO based on data from Yandex Metrika, Webmaster, Search Console and Wordstat. Young (created 2026-11-24, 25 stars).
+
+FIT:
+#51 C: watch; requires access to analytics accounts.
+
+PROJECT:
+Web Intelligence (watch).
+
+NEXT:
+Watch; no connection of real accounts.
 
 ---
 
