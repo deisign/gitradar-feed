@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-15T09:04:21
+Generated: 2026-12-15T10:29:27
 Date: 2026-12-15
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,14 +8,14 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1386
+- Total curated cards: 1405
 - Buckets: 105
 
 ## Bucket summary
 
 - Agent Harness / Experimental: 1
-- Agent Infrastructure / Architecture: 6
-- Agent Infrastructure / Browser Automation: 2
+- Agent Infrastructure / Architecture: 7
+- Agent Infrastructure / Browser Automation: 3
 - Agent Infrastructure / Communications: 4
 - Agent Infrastructure / Credentials: 2
 - Agent Infrastructure / Personal AI: 3
@@ -45,9 +45,9 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Development / Performance Engineering: 2
 - Development / Release QA: 1
 - Development / Skill Management: 3
-- Development / Verification: 2
-- Device Control / Capture: 11
-- Device Integration / Local-First Systems: 1
+- Development / Verification: 3
+- Device Control / Capture: 12
+- Device Integration / Local-First Systems: 2
 - Document Parsing / Ingestion: 28
 - Editorial / Writing QA: 1
 - Font Creation / Typography Tools: 20
@@ -55,17 +55,17 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Infographics / Visual Storytelling: 54
 - Infrastructure / Networking: 12
 - Infrastructure / Remote Workstation: 5
-- Infrastructure / Server Management: 3
+- Infrastructure / Server Management: 6
 - Infrastructure / Software Distribution: 1
-- Interactive Reports / Data Apps: 13
+- Interactive Reports / Data Apps: 14
 - Knowledge / Mind Mapping: 1
 - Lancelot / Agent Infrastructure: 225
 - Learning / Agent Harness: 1
 - LLM Engineering / RAG & Retrieval: 5
-- LLM Engineering / Reasoning & Evals: 8
-- Local AI / Desktop Assistant: 1
-- Local AI / Edge Inference: 3
-- Local AI / Inference Infrastructure: 6
+- LLM Engineering / Reasoning & Evals: 9
+- Local AI / Desktop Assistant: 3
+- Local AI / Edge Inference: 5
+- Local AI / Inference Infrastructure: 8
 - Local AI / Portable Runtime Infrastructure: 3
 - Local AI / Self-hosted Platform: 1
 - Media / Broadcast Infrastructure: 1
@@ -89,10 +89,10 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Personal Analytics / Local-first: 1
 - Personal Knowledge / Capture: 4
 - Personal Knowledge / Reading: 1
-- Publishing / Layout / PDF: 16
+- Publishing / Layout / PDF: 17
 - Radio / Audio Ops: 28
 - Research / Agent Context / Reading: 3
-- Research / Agent Skills: 5
+- Research / Agent Skills: 6
 - Research / Evidence Graphs: 1
 - Research / Evidence Synthesis: 2
 - Research / Graph Visualization: 1
@@ -116,7 +116,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Visual Systems / Media Factory: 3
 - Voice / Speech AI: 1
 - Web Data / Crawling & Extraction: 19
-- Web Data / Platform Discovery: 1
+- Web Data / Platform Discovery: 2
 - Web Intelligence / SEO & AI Visibility: 18
 
 ## Today's run
@@ -155,7 +155,7 @@ Docs only. Experimental status, no pinned release; no runs until there is a rele
 
 ## BUCKET: Agent Infrastructure / Architecture
 
-Cards: 6
+Cards: 7
 
 ### andylizf/open-daytona
 
@@ -241,6 +241,27 @@ NEXT:
 
 ---
 
+### DeadWaveWave/opencove
+
+URL: https://github.com/DeadWaveWave/opencove
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 1682
+
+WHAT:
+OpenCove is an infinite canvas for Claude Code, Codex, terminals, tasks and notes, with persistent spaces and archives. **Since 0.6.0 the `opencove` CLI gives agents control of the canvas and terminals, and every install starts at the Operator level, where an agent can do everything the user can.**
+
+FIT:
+An alternative to Wave/Pitwall for visual control of parallel agents. The broad default Operator permissions need an audit before any adoption.
+
+PROJECT:
+Autonomy (#44), Galileo harness matrix, Andalusia Portal UX.
+
+NEXT:
+AUDIT/STUDY only: check how to lower the default level; no installs.
+
+---
+
 ### get-bb/bb
 
 URL: https://github.com/get-bb/bb
@@ -285,7 +306,7 @@ Watch.
 
 ## BUCKET: Agent Infrastructure / Browser Automation
 
-Cards: 2
+Cards: 3
 
 ### citrolabs/ego-lite
 
@@ -305,6 +326,27 @@ Lancelot; browser execution plane; Noosphere; OSINT workflow design.
 
 NEXT:
 Study TaskSpace and Page API; watch for supported Linux build or authenticated remote bridge. Prototype handoff and typed browser programs independently.
+
+---
+
+### hyperbrowserai/HyperAgent
+
+URL: https://github.com/hyperbrowserai/HyperAgent
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 1645
+
+WHAT:
+HyperAgent puts natural-language commands on top of Playwright, falls back to plain Playwright, and has **Action Caching** (record and replay without LLM calls) and a DOM cache. GitHub shows NOASSERTION, but the LICENSE file is AGPL-3.0. The quickstart suggests a key for the hosted Hyperbrowser.
+
+FIT:
+Action caching as a pattern for deterministic, cheap repeat runs in browser QA (#33).
+
+PROJECT:
+Browser QA (#33), TokenWise (#49).
+
+NEXT:
+Study the caching pattern only. **The `Stealth Mode` / anti-bot patches are outside our scope: no detection or anti-bot circumvention.** No hosted Hyperbrowser key.
 
 ---
 
@@ -12652,7 +12694,7 @@ NEXT:
 
 ## BUCKET: Development / Verification
 
-Cards: 2
+Cards: 3
 
 ### DeadInternetStudios/100x-engineer-skill
 
@@ -12698,9 +12740,30 @@ Follow the isolated Mercury pilot (#33); Skill Fabrique import only after a gree
 
 ---
 
+### erkamyaman/rust-anything
+
+URL: https://github.com/erkamyaman/rust-anything
+VERDICT: WATCH
+SCORE: —
+STARS: 16814
+
+WHAT:
+A tool for rewriting an app in Rust piece by piece, checking against the original at every step; supports TS/JS/Python/Go/Ruby/Java/C/PHP/C#/Kotlin/PowerShell/Swift. Reddit title: '14 days in, 12k stars, 559 merged PRs'. The repo was created 2026-11-16, which fits that timeline, and has 16.8k stars now.
+
+FIT:
+The 'checked against the original at every step' pattern is the same idea as our verification and reproducibility work.
+
+PROJECT:
+Engineering practice, Development / Verification.
+
+NEXT:
+STUDY the method; no runs.
+
+---
+
 ## BUCKET: Device Control / Capture
 
-Cards: 11
+Cards: 12
 
 ### bk138/droidVNC-NG
 
@@ -12939,9 +13002,30 @@ NEXT:
 
 ---
 
+### wangzan101/Mika
+
+URL: https://github.com/wangzan101/Mika
+VERDICT: WATCH
+SCORE: —
+STARS: 11415
+
+WHAT:
+Mika is an Android 10+ agent that operates apps and the web; one APK, no root. Reddit title: 'Mika, an AI assistant on your phone, 8.9k stars'; the repo has 11.4k now. **'On-device' covers control only. Model inference goes to an external provider (API key or ChatGPT/xAI/OpenRouter sign-in, billed at the provider), and the screen and what you say go to that provider.** There is no Mika server.
+
+FIT:
+A reference for a phone agent and its UX (call it on the current screen). The data path through cloud models is a Loki trust-zone question.
+
+PROJECT:
+Lancelot (#20), PERSONAL-INTELLIGENCE-001 (#53), Loki.
+
+NEXT:
+AUDIT/reference only. No installs on the owner's personal phone, no API keys.
+
+---
+
 ## BUCKET: Device Integration / Local-First Systems
 
-Cards: 1
+Cards: 2
 
 ### thtbee/nectarlink
 
@@ -12961,6 +13045,27 @@ Circus/Camelot/Android integration; Noosphere device fabric; local-first remote 
 
 NEXT:
 Trial between one Android device and Circus/Camelot. Test pairing, capability permission boundaries, clipboard/files and one remote-control path; inspect protocol/versioning and how permissions survive reconnects.
+
+---
+
+### openremote/core
+
+URL: https://github.com/openremote/core
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 2232
+
+WHAT:
+OpenRemote is an open IoT platform (devices, rules, dashboards, custom apps), active since 2016. GitHub shows NOASSERTION, but LICENSE.txt is AGPL-3.0-or-later.
+
+FIT:
+GENIUS-LOCI-001 (Herzen/Cooper): comparison with Home Assistant/MQTT for the household telemetry pilot.
+
+PROJECT:
+GENIUS-LOCI-001 (#6/7711782100).
+
+NEXT:
+Docs only; synthetic events only, no household telemetry.
 
 ---
 
@@ -17423,7 +17528,7 @@ Loki/Tycho: read-only audit of the diff against upstream RustDesk and rustdesk-s
 
 ## BUCKET: Infrastructure / Server Management
 
-Cards: 3
+Cards: 6
 
 ### 2hjaito/davish
 
@@ -17467,6 +17572,27 @@ NEXT:
 
 ---
 
+### libracoder/kiri
+
+URL: https://github.com/libracoder/kiri
+VERDICT: KEEP
+SCORE: —
+STARS: 17960
+
+WHAT:
+Kiri is a Rust container runtime with a desktop UI for macOS, Windows (through WSL 2) and Linux, including a Nix flake (`services.kiri.enable`). It groups containers by Compose project and offers local domains. The repo was created on 2026-11-02 and already has about 18k stars, which is fast growth for a young project. The description advertises "free public links to share" containers, which is an external exposure channel.
+
+FIT:
+A possible lightweight alternative to Docker Desktop on workstations; the Nix flake matters for Argus.
+
+PROJECT:
+Infrastructure, Tycho (Argus NixOS).
+
+NEXT:
+Docs only. Public links count as data egress; turn them off and get Loki's review before any test.
+
+---
+
 ### nodebudget/nodebudget-vps-bench
 
 URL: https://github.com/nodebudget/nodebudget-vps-bench
@@ -17485,6 +17611,48 @@ PROJECT:
 
 NEXT:
 **TRY** — Проверить fsync, SQLite contention и воспроизводимость результатов.
+
+---
+
+### dl-portfolio/hardened-estate-showcase
+
+URL: https://github.com/dl-portfolio/hardened-estate-showcase
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 1
+
+WHAT:
+A showcase of one person's server estate: everything in Ansible, no public SSH, tailnet segmentation, encrypted pull backups and a daily 14-check drift audit. **The real repo is private**: only the design and short excerpts are here, and there is no LICENSE file.
+
+FIT:
+Patterns for our tailnet estate (Argus/Circus/Mercury), especially "if it isn't in Ansible, it shouldn't be on a server" and the drift audit.
+
+PROJECT:
+Infrastructure, Loki (hardening baseline), Tycho.
+
+NEXT:
+**Reference only**: not runnable or reusable code, and nothing is copied without a license.
+
+---
+
+### getarcaneapp/arcane
+
+URL: https://github.com/getarcaneapp/arcane
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 11049
+
+WHAT:
+Arcane is a web UI for managing Docker. `main` is v3; v2.x lives in `release/2.x.x`.
+
+FIT:
+A candidate operator view for the container estate (Argus/Circus).
+
+PROJECT:
+Infrastructure, Herzen.
+
+NEXT:
+STUDY. **No Docker socket access is granted** (socket = root on the host); any test runs on an isolated daemon after separate approval.
 
 ---
 
@@ -17517,7 +17685,7 @@ NEXT:
 
 ## BUCKET: Interactive Reports / Data Apps
 
-Cards: 13
+Cards: 14
 
 ### bobbycomet/Conky-Studio
 
@@ -17897,6 +18065,27 @@ PROJECT:
 
 NEXT:
 —
+
+---
+
+### YavuzAkbay/TickerGlass
+
+URL: https://github.com/YavuzAkbay/TickerGlass
+VERDICT: WATCH
+SCORE: —
+STARS: 61
+
+WHAT:
+TickerGlass does self-hosted stock charting, screening, backtesting and portfolio tracking. It ships as a native Mac app or Docker and uses local AI through Ollama; the README says there is no telemetry. It matches the Reddit title 'self-hosted charting, screener, alerts'.
+
+FIT:
+A reference for local data apps with local AI; there is no direct ICR task for it.
+
+PROJECT:
+Interactive Reports / Data Apps.
+
+NEXT:
+Reference only; no financial actions.
 
 ---
 
@@ -24434,7 +24623,28 @@ Comparative pilot on a synthetic corpus at the pinned commit.
 
 ## BUCKET: LLM Engineering / Reasoning & Evals
 
-Cards: 8
+Cards: 9
+
+### dezoito/ollama-grid-search
+
+URL: https://github.com/dezoito/ollama-grid-search
+VERDICT: KEEP
+SCORE: —
+STARS: 963
+
+WHAT:
+A Rust/React desktop app for grid-searching parameters and comparing local models through Ollama.
+
+FIT:
+Local A/B of models for ModelFit using our own synthetic prompts.
+
+PROJECT:
+ModelFit (#43), #54 local comparison (Urim/Tummim).
+
+NEXT:
+Docs only; any run is on Camelot or Circus after approval, with no GPU contention.
+
+---
 
 ### huggingface/pybot
 
@@ -24606,7 +24816,7 @@ Watch.
 
 ## BUCKET: Local AI / Desktop Assistant
 
-Cards: 1
+Cards: 3
 
 ### janhq/jan
 
@@ -24629,9 +24839,51 @@ No installs. Any future pilot needs a separate execution approval: a pinned rele
 
 ---
 
+### off-grid-ai/OGAD
+
+URL: https://github.com/off-grid-ai/OGAD
+VERDICT: WATCH
+SCORE: —
+STARS: 214
+
+WHAT:
+OGAD is a local-first runtime and studio (text, vision, image, voice) behind one OpenAI-compatible gateway. Anonymous telemetry is opt-in per the README. **Pro** is a one-time paid layer that "sees, remembers, reflects, and acts".
+
+FIT:
+A line next to Jan Desktop and Locally Uncensored in #53. Pro's always-on "sees/acts" layer would need Loki's review before any consideration.
+
+PROJECT:
+PERSONAL-INTELLIGENCE-001 (#53), #54.
+
+NEXT:
+Docs only; Pro excluded (paid, broad permissions).
+
+---
+
+### PurpleDoubleD/locally-uncensored
+
+URL: https://github.com/PurpleDoubleD/locally-uncensored
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 9146
+
+WHAT:
+A desktop studio for local AI: chat, image and video generation, and a coding agent, with no Docker or terminal. Release v3.1.8 for Windows, macOS, Linux and Android. Per the README, chat needs 8 GB RAM, images 6–8 GB VRAM and video 12 GB+. **The paid LU Cloud (credit pack €15 / Hosted €19/mo) is a separate optional switch.**
+
+FIT:
+#53: compare with Jan Desktop (janhq/jan) as a local operator interface. AGPL-3.0 matters if it is modified or served over a network.
+
+PROJECT:
+PERSONAL-INTELLIGENCE-001 (#53), ModelFit (#43), Camelot (#21/#22).
+
+NEXT:
+Docs only. Any pilot needs separate approval, with LU Cloud off and no account.
+
+---
+
 ## BUCKET: Local AI / Edge Inference
 
-Cards: 3
+Cards: 5
 
 ### 51bodila/all-uncensored-ai
 
@@ -24675,6 +24927,27 @@ Build a minimal GitRadar proof: load a multilingual embedding model in-browser, 
 
 ---
 
+### mlc-ai/web-llm
+
+URL: https://github.com/mlc-ai/web-llm
+VERDICT: KEEP
+SCORE: —
+STARS: 19463
+
+WHAT:
+WebLLM is an in-browser inference engine on WebGPU with an OpenAI-style API.
+
+FIT:
+Inference without a server (on the client), e.g. offline helpers in the portal.
+
+PROJECT:
+ModelFit (#43), Andalusia Portal (#19).
+
+NEXT:
+STUDY: browser/VRAM compatibility from the docs only.
+
+---
+
 ### probelalkhan/on-device-rag-android
 
 URL: https://github.com/probelalkhan/on-device-rag-android
@@ -24696,9 +24969,30 @@ NEXT:
 
 ---
 
+### LlamaEdge/LlamaEdge
+
+URL: https://github.com/LlamaEdge/LlamaEdge
+VERDICT: WATCH
+SCORE: —
+STARS: 1670
+
+WHAT:
+LlamaEdge runs LLMs on WasmEdge locally or at the edge, behind an OpenAI-compatible API. The last push was 2026-02-08, so activity is falling.
+
+FIT:
+A portable runtime alternative; the Wasm sandbox has a different trust boundary.
+
+PROJECT:
+ModelFit (#43), Tycho (Argus).
+
+NEXT:
+WATCH; given low activity, docs only.
+
+---
+
 ## BUCKET: Local AI / Inference Infrastructure
 
-Cards: 6
+Cards: 8
 
 ### AlexsJones/llmfit
 
@@ -24784,6 +25078,27 @@ TRY на Camelot с manageable MoE: `ft bench bw`, затем сравнить o
 
 ---
 
+### lyogavin/airllm
+
+URL: https://github.com/lyogavin/airllm
+VERDICT: WATCH
+SCORE: —
+STARS: 44348
+
+WHAT:
+AirLLM streams layers so large models can run on small VRAM. **The README claims** 70B on 4 GB and Kimi K3 (2.8T) in 3.72 GB, figures the author measured on an RTX 6000 Ada/4090; they are author numbers and we have not reproduced them. Expect very low throughput because weights are read from disk. The README also carries third-party advertising links.
+
+FIT:
+Feasibility of big models on Camelot (6 GB) for batch, non-interactive tasks.
+
+PROJECT:
+ModelFit (#43), Camelot (#21/#22).
+
+NEXT:
+Estimate from the docs only (disk and I/O throughput); do not download weights.
+
+---
+
 ### Osmantic/ODS
 
 URL: https://github.com/Osmantic/ODS
@@ -24823,6 +25138,27 @@ ModelFit (#43), Media Factory, Lancelot.
 
 NEXT:
 Metadata and docs only; any test only on a host with an approved hardware passport and pinned version.
+
+---
+
+### zhongkaifu/TensorSharp
+
+URL: https://github.com/zhongkaifu/TensorSharp
+VERDICT: WATCH
+SCORE: —
+STARS: 717
+
+WHAT:
+TensorSharp is a native .NET inference engine and agent runtime for GGUF, with a console, a web chat, an iPhone app and Ollama/OpenAI-compatible HTTP APIs. Created 2026-04.
+
+FIT:
+An alternative to llama.cpp/Ollama for a .NET stack; a line in the #54 local comparison.
+
+PROJECT:
+ModelFit (#43), #54.
+
+NEXT:
+WATCH; docs only.
 
 ---
 
@@ -28684,7 +29020,7 @@ Read and annotate a representative document; export Markdown and check links, no
 
 ## BUCKET: Publishing / Layout / PDF
 
-Cards: 16
+Cards: 17
 
 ### carpe-diem/typst-fillable
 
@@ -29297,6 +29633,27 @@ Reports / media kits / publishing
 
 NEXT:
 проверить README, лицензию, активность и сделать smoke-test
+
+---
+
+### pazvanti/Chronicle
+
+URL: https://github.com/pazvanti/Chronicle
+VERDICT: WATCH
+SCORE: —
+STARS: 47
+
+WHAT:
+Chronicle is a local-first studio for novelists: timelines, a codex, author comments, covers, and typesetting to vector PDF, Shunn manuscript and EPUB 3. The README admits part of the code was generated by an LLM. It matches the Reddit title 'Chronicle, a free local-first novel studio'.
+
+FIT:
+A reference for the publishing pipeline: EPUB/PDF typesetting, local-first.
+
+PROJECT:
+Publishing / Layout / PDF.
+
+NEXT:
+Reference only.
 
 ---
 
@@ -30204,7 +30561,7 @@ Isolated comparison; Loki reviews the remote MCP.
 
 ## BUCKET: Research / Agent Skills
 
-Cards: 5
+Cards: 6
 
 ### janestreet/agent_skills
 
@@ -30310,6 +30667,27 @@ Agent skills (watch).
 
 NEXT:
 Watch; Skill Fabrique only after review.
+
+---
+
+### VoltAgent/awesome-codex-subagents
+
+URL: https://github.com/VoltAgent/awesome-codex-subagents
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 6649
+
+WHAT:
+A catalogue of specialised Codex subagent profiles. The description says 130+, the brief says 179+ per the README; profile counts were not checked by hand. It sits next to VoltAgent/awesome-claude-code-subagents, which is already in the feed (BATCH-03).
+
+FIT:
+A pattern source for Skill Fabrique: how to describe a role, its tool boundaries and when to activate it.
+
+PROJECT:
+Skill Fabrique (via Erasmus), Autonomy (#44).
+
+NEXT:
+Reference only, **no bulk activation**. Individual profiles go only through Fabrique intake (Erasmus review, Loki).
 
 ---
 
@@ -39420,7 +39798,28 @@ WATCH/LAB LATER; использовать архитектурные идеи, �
 
 ## BUCKET: Web Data / Platform Discovery
 
-Cards: 1
+Cards: 2
+
+### 12britz/awesome-free-models
+
+URL: https://github.com/12britz/awesome-free-models
+VERDICT: KEEP
+SCORE: —
+STARS: 3287
+
+WHAT:
+A curated list of free models, APIs and tools: 55 models, 250 tools and 21 sections per the badges, last updated 2026-12-02. The LICENSE file is CC0. README blob `24e71ba6619b466f4fd0286847846af1d505b561` matches the one pinned in #54.
+
+FIT:
+#54: discovery source only. Every provider claim (free/credits, limits, UA eligibility, training) needs checking against the provider's official docs.
+
+PROJECT:
+ComputeRadar, ModelFit (#43), #54.
+
+NEXT:
+Treat as a list of leads, not evidence. Hosted providers go in the external register, not cards.
+
+---
 
 ### XD-MHLOO/facebook-gql-scraper
 
