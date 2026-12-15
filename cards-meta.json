@@ -1,12 +1,13 @@
 {
   "schema": "creative-radar-cards-feed-v1",
-  "generated_at": "2026-12-15T06:29:13.291039+00:00",
-  "count": 1382,
+  "generated_at": "2026-12-15T07:04:20.637301+00:00",
+  "count": 1386,
   "buckets": {
     "AI Agents / Local-first": 3,
     "AI Infrastructure / Identity & Access": 1,
     "AI Infrastructure / Local Inference": 2,
     "AI Infrastructure / Model Gateways": 1,
+    "Agent Harness / Experimental": 1,
     "Agent Infrastructure / Architecture": 6,
     "Agent Infrastructure / Browser Automation": 2,
     "Agent Infrastructure / Communications": 4,
@@ -52,9 +53,11 @@
     "LLM Engineering / Reasoning & Evals": 8,
     "Lancelot / Agent Infrastructure": 225,
     "Learning / Agent Harness": 1,
+    "Local AI / Desktop Assistant": 1,
     "Local AI / Edge Inference": 3,
     "Local AI / Inference Infrastructure": 6,
     "Local AI / Portable Runtime Infrastructure": 3,
+    "Local AI / Self-hosted Platform": 1,
     "Media / Broadcast Infrastructure": 1,
     "Media / Linear Streaming": 1,
     "Media / Social Monitoring": 11,
@@ -101,10 +104,11 @@
     "Video Production / Rendering": 3,
     "Visual Systems / Data Storytelling": 1,
     "Visual Systems / Media Factory": 3,
+    "Voice / Speech AI": 1,
     "Web Data / Crawling & Extraction": 19,
     "Web Data / Platform Discovery": 1,
     "Web Intelligence / SEO & AI Visibility": 18
   },
-  "sha256": "88f02e746784c7c7222a5d77e3548f9d014ddc89381dd47c6cae5c0fd26b923c",
+  "sha256": "d3df6668f0894058c882316552c2997c830b2c9c09383400362ae7e069e33be3",
   "feed": "cards.jsonl"
 }

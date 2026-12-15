@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-15T08:29:13
+Generated: 2026-12-15T09:04:21
 Date: 2026-12-15
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,11 +8,12 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1382
-- Buckets: 101
+- Total curated cards: 1386
+- Buckets: 105
 
 ## Bucket summary
 
+- Agent Harness / Experimental: 1
 - Agent Infrastructure / Architecture: 6
 - Agent Infrastructure / Browser Automation: 2
 - Agent Infrastructure / Communications: 4
@@ -62,9 +63,11 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Learning / Agent Harness: 1
 - LLM Engineering / RAG & Retrieval: 5
 - LLM Engineering / Reasoning & Evals: 8
+- Local AI / Desktop Assistant: 1
 - Local AI / Edge Inference: 3
 - Local AI / Inference Infrastructure: 6
 - Local AI / Portable Runtime Infrastructure: 3
+- Local AI / Self-hosted Platform: 1
 - Media / Broadcast Infrastructure: 1
 - Media / Linear Streaming: 1
 - Media / Social Monitoring: 11
@@ -111,6 +114,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Video Production / Rendering: 3
 - Visual Systems / Data Storytelling: 1
 - Visual Systems / Media Factory: 3
+- Voice / Speech AI: 1
 - Web Data / Crawling & Extraction: 19
 - Web Data / Platform Discovery: 1
 - Web Intelligence / SEO & AI Visibility: 18
@@ -123,6 +127,31 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - NOISE: 265
 
 # CURATED CARDS
+
+## BUCKET: Agent Harness / Experimental
+
+Cards: 1
+
+### janhq/jan-next
+
+URL: https://github.com/janhq/jan-next
+VERDICT: WATCH
+SCORE: —
+STARS: 5
+
+WHAT:
+Jan Next is an experimental rebuild of Jan as an agent harness, a fork of DeepSeek Harness on the Cordis plugin architecture. It runs local models through a bundled llama.cpp worker and cloud models through Tokamak (`api.tokamak.sh`). The README says telemetry is off. Network access still happens for Tokamak models, for `web_search` (Tokamak or the hosted Exa) and for model and plugin downloads (HF, npm). It needs Node 24.9+, there are no releases, and it was created on 2026-11-12.
+
+FIT:
+#53 Galileo: a line in the harness matrix next to OpenCode/Codex/Claude/DeepSeek Harness, and a reference for everything-is-a-plugin.
+
+PROJECT:
+Harness matrix (#44), TokenWise (#49), Galileo (#19).
+
+NEXT:
+Docs only. Experimental status, no pinned release; no runs until there is a release and a separate approval.
+
+---
 
 ## BUCKET: Agent Infrastructure / Architecture
 
@@ -24575,6 +24604,31 @@ Watch.
 
 ---
 
+## BUCKET: Local AI / Desktop Assistant
+
+Cards: 1
+
+### janhq/jan
+
+URL: https://github.com/janhq/jan
+VERDICT: KEEP / MEDIUM
+SCORE: —
+STARS: 46669
+
+WHAT:
+Jan Desktop is an open (Apache-2.0, LICENSE with Menlo Research attribution) desktop client for local LLMs with a local OpenAI-compatible API and optional external providers. Latest release v0.8.8 (2026-10-28). **Jan Agent** (docs.jan.ai/agent: `jan-agent.sh`, `docs/agent`, `adk/`) lives inside this repo, so it is a component of this card rather than a separate upstream. Per the docs, the agent's default mode auto-approves and its shell is not sandboxed by default.
+
+FIT:
+#53: candidate local bench alongside the existing Ollama/Open WebUI (open-webui card already in the feed). It is worth keeping only if it beats the current UI for a pinned local model. The Jan Agent run modes are a reference for approval binding (#44).
+
+PROJECT:
+ModelFit (#43), Lancelot (#20), Autonomy (#44), Andalusia Portal (#19, UX reference).
+
+NEXT:
+No installs. Any future pilot needs a separate execution approval: a pinned release, an isolated workspace, an assert that writes are denied and no outbound calls happen, and the agent's auto-approve turned off.
+
+---
+
 ## BUCKET: Local AI / Edge Inference
 
 Cards: 3
@@ -24836,6 +24890,31 @@ PROJECT:
 
 NEXT:
 TRY на Camelot: CUDA detection, небольшой SD/LLM, Whisper, переключение Image ↔ LLM и проверка освобождения VRAM.
+
+---
+
+## BUCKET: Local AI / Self-hosted Platform
+
+Cards: 1
+
+### janhq/server
+
+URL: https://github.com/janhq/server
+VERDICT: WATCH
+SCORE: —
+STARS: 81
+
+WHAT:
+Jan Server is a microservice LLM API platform with MCP tool integration, deployed with docker compose (`make up-full`). The README asks for at least 8 GB RAM (12 GB recommended). The last push was 2026-06-21 and the latest release is v0.1.7. The README badge says MIT, but the repo has no LICENSE file, so the license is unclear.
+
+FIT:
+#53 Herzen: compare against the existing Ollama/Open WebUI/LiteLLM. A self-hosted multi-service stack goes against the principle of "no new services without a demonstrated gap".
+
+PROJECT:
+Herzen architecture comparison (#53), ModelFit (#43).
+
+NEXT:
+AUDIT only. No deployment; confirm the license with upstream before any adoption.
 
 ---
 
@@ -38885,6 +38964,31 @@ PROJECT:
 
 NEXT:
 TRY одного утверждённого шаблона и batch на тестовом CSV; проверить editable output, typography и QR.
+
+---
+
+## BUCKET: Voice / Speech AI
+
+Cards: 1
+
+### janhq/ichigo
+
+URL: https://github.com/janhq/ichigo
+VERDICT: WATCH
+SCORE: —
+STARS: 2493
+
+WHAT:
+Ichigo is a Python package plus a FastAPI service for speech: Ichigo-ASR, an experimental Ichigo-LLM (speech LM), with TTS "coming soon". The last push was 2025-11-26, which suggests a research status with low activity. The repo has no LICENSE file.
+
+FIT:
+#53 Urim/Tummim: whether a voice pathway (smart speaker/Lancelot) is feasible on Camelot's RTX 4050 with 6 GB. Without a license, nothing can be adopted.
+
+PROJECT:
+Lancelot voice (#20), Camelot compatibility (#21/#22).
+
+NEXT:
+Reference only. Do not download weights; VRAM is estimated from the docs only, and the license must be resolved first.
 
 ---
 
