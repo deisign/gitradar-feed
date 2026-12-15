@@ -1,19 +1,19 @@
 {
   "schema": "creative-radar-cards-feed-v1",
-  "generated_at": "2026-12-15T08:29:27.081266+00:00",
-  "count": 1405,
+  "generated_at": "2026-12-15T09:37:16.732736+00:00",
+  "count": 1407,
   "buckets": {
     "AI Agents / Local-first": 3,
     "AI Infrastructure / Identity & Access": 1,
     "AI Infrastructure / Local Inference": 2,
     "AI Infrastructure / Model Gateways": 1,
     "Agent Harness / Experimental": 1,
-    "Agent Infrastructure / Architecture": 7,
+    "Agent Infrastructure / Architecture": 8,
     "Agent Infrastructure / Browser Automation": 3,
     "Agent Infrastructure / Communications": 4,
     "Agent Infrastructure / Credentials": 2,
     "Agent Infrastructure / Personal AI": 3,
-    "Agent Memory / Context": 107,
+    "Agent Memory / Context": 108,
     "Agent Reliability / Evals & Production": 45,
     "Agent Security / Governance": 90,
     "Audio / Music Intelligence": 1,
@@ -109,6 +109,6 @@
     "Web Data / Platform Discovery": 2,
     "Web Intelligence / SEO & AI Visibility": 18
   },
-  "sha256": "fd70f3fcab9c31c0253460267632be10bd150d7acecd8e4bbff0f9e08b2c0d07",
+  "sha256": "6b51778173d03d0ad22034453635334a058e6c912ac48fdbe67b54335de3cde4",
   "feed": "cards.jsonl"
 }

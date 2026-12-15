@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-15T10:29:27
+Generated: 2026-12-15T11:37:17
 Date: 2026-12-15
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,18 +8,18 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1405
+- Total curated cards: 1407
 - Buckets: 105
 
 ## Bucket summary
 
 - Agent Harness / Experimental: 1
-- Agent Infrastructure / Architecture: 7
+- Agent Infrastructure / Architecture: 8
 - Agent Infrastructure / Browser Automation: 3
 - Agent Infrastructure / Communications: 4
 - Agent Infrastructure / Credentials: 2
 - Agent Infrastructure / Personal AI: 3
-- Agent Memory / Context: 107
+- Agent Memory / Context: 108
 - Agent Reliability / Evals & Production: 45
 - Agent Security / Governance: 90
 - AI Agents / Local-first: 3
@@ -155,7 +155,7 @@ Docs only. Experimental status, no pinned release; no runs until there is a rele
 
 ## BUCKET: Agent Infrastructure / Architecture
 
-Cards: 7
+Cards: 8
 
 ### andylizf/open-daytona
 
@@ -175,6 +175,27 @@ PROJECT:
 
 NEXT:
 —
+
+---
+
+### erkamyaman/sleepytoken
+
+URL: https://github.com/erkamyaman/sleepytoken
+VERDICT: KEEP
+SCORE: —
+STARS: 1638
+
+WHAT:
+sleepytoken is a Rust overnight scheduler. It reads agent sessions (Claude/Codex/Gemini), notes, TODO comments and issues, ranks ideas, turns them into specs and builds them in worktrees with checkpoints and a report. When one agent hits its limit it hands the task over through `NOTES.md`, and the agent comes back when its window resets. Release v1.1.0. **This is not token compression and gives no extra or free quota: it uses up subscription windows that already exist.** It mines sessions broadly. Headless auto-approve modes (Gemini yolo, Cursor force, Copilot allow-all-tools) are on, and for some adapters the limits are only set in the prompt.
+
+FIT:
+Patterns for #44: handoff when a quota runs out, worktree/checkpoint/report. Its default trust model is the opposite of ours.
+
+PROJECT:
+Autonomy (#44), TokenWise (#49), Galileo harness matrix.
+
+NEXT:
+**Do not install or run.** Loki and Cooper review session mining and auto-approve; borrow patterns only.
 
 ---
 
@@ -574,7 +595,7 @@ Read-only study; isolated test only.
 
 ## BUCKET: Agent Memory / Context
 
-Cards: 107
+Cards: 108
 
 ### 23skdu/longbow
 
@@ -2911,6 +2932,27 @@ PROJECT:
 
 NEXT:
 —
+
+---
+
+### 0xK3vin/MegaMemory
+
+URL: https://github.com/0xK3vin/MegaMemory
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 952
+
+WHAT:
+MegaMemory is an MCP server holding a per-project knowledge graph for coding agents. It uses local SQLite in WAL mode, in-process MiniLM embeddings, a typed graph and a conflict-aware two-way merge, plus a web explorer. Release v1.6.2. **Security finding (source code, `src/web.ts`): `server.listen(port)` is called without a host, so it binds all interfaces, and responses carry `Access-Control-Allow-Origin: *`. The explorer therefore exposes graph and timeline data to the network and to any site.** The installer modifies global agent configs.
+
+FIT:
+Patterns for Project Brain (#41): typed graph, merge with conflicts, provenance. A reference only, not a new memory authority.
+
+PROJECT:
+Project Brain (#41), Diderot, Lancelot (#20).
+
+NEXT:
+Read the code only. **Do not run the installer or the explorer** on real data or a network; no installs.
 
 ---
 
@@ -20045,7 +20087,7 @@ NEXT:
 URL: https://github.com/erkamyaman/unslop-anything
 VERDICT: KEEP
 SCORE: 18
-STARS: 511
+STARS: 3921
 
 WHAT:
 Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
@@ -25125,7 +25167,7 @@ Code and architecture audit only; do not run the installer; release provenance u
 URL: https://github.com/vllm-project/vllm-omni
 VERDICT: KEEP / HIGH
 SCORE: —
-STARS: 8390
+STARS: 8379
 
 WHAT:
 vLLM-Omni — a vLLM-project framework for efficient inference of omni-modal models (text, image, audio, video). Docs: https://docs.vllm.ai/projects/vllm-omni/.
