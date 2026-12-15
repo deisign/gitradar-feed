@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-15T11:38:11
+Generated: 2026-12-15T20:47:07
 Date: 2026-12-15
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,19 +8,19 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1407
+- Total curated cards: 1421
 - Buckets: 105
 
 ## Bucket summary
 
 - Agent Harness / Experimental: 1
-- Agent Infrastructure / Architecture: 8
+- Agent Infrastructure / Architecture: 11
 - Agent Infrastructure / Browser Automation: 3
 - Agent Infrastructure / Communications: 4
 - Agent Infrastructure / Credentials: 2
 - Agent Infrastructure / Personal AI: 3
-- Agent Memory / Context: 108
-- Agent Reliability / Evals & Production: 45
+- Agent Memory / Context: 110
+- Agent Reliability / Evals & Production: 46
 - Agent Security / Governance: 90
 - AI Agents / Local-first: 3
 - AI Infrastructure / Identity & Access: 1
@@ -45,8 +45,8 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Development / Performance Engineering: 2
 - Development / Release QA: 1
 - Development / Skill Management: 3
-- Development / Verification: 3
-- Device Control / Capture: 12
+- Development / Verification: 5
+- Device Control / Capture: 13
 - Device Integration / Local-First Systems: 2
 - Document Parsing / Ingestion: 28
 - Editorial / Writing QA: 1
@@ -55,14 +55,14 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Infographics / Visual Storytelling: 54
 - Infrastructure / Networking: 12
 - Infrastructure / Remote Workstation: 5
-- Infrastructure / Server Management: 6
+- Infrastructure / Server Management: 7
 - Infrastructure / Software Distribution: 1
 - Interactive Reports / Data Apps: 14
 - Knowledge / Mind Mapping: 1
 - Lancelot / Agent Infrastructure: 225
 - Learning / Agent Harness: 1
-- LLM Engineering / RAG & Retrieval: 5
-- LLM Engineering / Reasoning & Evals: 9
+- LLM Engineering / RAG & Retrieval: 6
+- LLM Engineering / Reasoning & Evals: 11
 - Local AI / Desktop Assistant: 3
 - Local AI / Edge Inference: 5
 - Local AI / Inference Infrastructure: 8
@@ -98,7 +98,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Research / Graph Visualization: 1
 - Research / Source Adapters: 1
 - Research / Transcription: 3
-- Research Infrastructure / Search: 2
+- Research Infrastructure / Search: 3
 - Reverse Engineering / Binary Analysis: 28
 - Search / Retrieval Engineering: 45
 - Security / AI Evaluation: 3
@@ -155,7 +155,7 @@ Docs only. Experimental status, no pinned release; no runs until there is a rele
 
 ## BUCKET: Agent Infrastructure / Architecture
 
-Cards: 8
+Cards: 11
 
 ### andylizf/open-daytona
 
@@ -262,6 +262,27 @@ NEXT:
 
 ---
 
+### awesamarth/pi-lean-subagents
+
+URL: https://github.com/awesamarth/pi-lean-subagents
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 8
+
+WHAT:
+Minimal subagents for Pi: spawn, status, send, stop. Roles, tiers and fallback chains are defined in one config block. Models without credentials are skipped. On an auth, limit or network failure before any work starts, it moves to the next model; failures after work has started are reported, not retried. Pi (pi.dev) extension; author metrics unverified.
+
+FIT:
+A compact pattern for Harness Fabrique (#44); risk of silently switching to another provider.
+
+PROJECT:
+#58, #44.
+
+NEXT:
+STUDY; pin fallback chains to allowed $0 providers only.
+
+---
+
 ### DeadWaveWave/opencove
 
 URL: https://github.com/DeadWaveWave/opencove
@@ -301,6 +322,48 @@ Agent orchestration (research).
 
 NEXT:
 Research only; the GO/HOLD decision is with Cooper/Architectus.
+
+---
+
+### hirak99/pi-arnab-extensions
+
+URL: https://github.com/hirak99/pi-arnab-extensions
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 21
+
+WHAT:
+A suite of Pi extensions for agent teams. Components: Agentic Team, Durable Inbox, Watch, background jobs, compaction, and an optional Team Console. The root license is Apache-2.0; the optional Discord component is MIT. **Limits: single host, needs a live Pi process, no auth boundary and no delivery between hosts.**
+
+FIT:
+An architectural reference for Telegraph/Pitwall and Night Shift (#55): durable inbox, team coordination.
+
+PROJECT:
+#58, Telegraph/Pitwall, Night Shift (#55), TokenWise (#49).
+
+NEXT:
+Architecture review only; not a replacement for Telegraph.
+
+---
+
+### RUC-NLPIR/CoworkOS
+
+URL: https://github.com/RUC-NLPIR/CoworkOS
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 201
+
+WHAT:
+CoworkOS is a harness for long-horizon tasks with a human in the loop (desktop/web, Electron), release v0.1.3. It ships a paper in the repo (CoworkOS_paper.pdf). The code is MIT; third-party exceptions are in THIRD_PARTY_NOTICES.md and `vendor/`, and I did not review them line by line.
+
+FIT:
+An architecture donor for #44 (human-in-the-loop, approvals).
+
+PROJECT:
+#44, #58, lab radar #45.
+
+NEXT:
+STUDY; check the vendor licenses before borrowing code.
 
 ---
 
@@ -595,7 +658,7 @@ Read-only study; isolated test only.
 
 ## BUCKET: Agent Memory / Context
 
-Cards: 108
+Cards: 110
 
 ### 23skdu/longbow
 
@@ -2983,6 +3046,48 @@ reconciliation; затем проверить небольшой corpus на Cir
 
 ---
 
+### awesamarth/pi-lean-btw
+
+URL: https://github.com/awesamarth/pi-lean-btw
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 3
+
+WHAT:
+`/btw` for Pi: ask a side question about the session without adding it to the conversation or stopping the agent. It reuses the session's prompt cache. Pi (pi.dev) extension; author metrics unverified.
+
+FIT:
+Token savings (#49).
+
+PROJECT:
+#58, #49.
+
+NEXT:
+STUDY.
+
+---
+
+### awesamarth/pi-lean-context
+
+URL: https://github.com/awesamarth/pi-lean-context
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 2
+
+WHAT:
+A `/context` command for Pi: shows where the context goes (system prompt, tool declarations, conversation) by size. It adds no tools and costs no prompt tokens. Pi (pi.dev) extension; author metrics unverified.
+
+FIT:
+Context visibility for TokenWise (#49) and the portable Pi profile (#58).
+
+PROJECT:
+#58, TokenWise (#49).
+
+NEXT:
+Read the code; install only via #58 after Loki.
+
+---
+
 ### HKUDS/TokenWise
 
 URL: https://github.com/HKUDS/TokenWise
@@ -3049,7 +3154,7 @@ DEEP STUDY архитектуры; lab только после понимани�
 
 ## BUCKET: Agent Reliability / Evals & Production
 
-Cards: 45
+Cards: 46
 
 ### Adi15Jain/cf_ai_next_doctor
 
@@ -3971,6 +4076,27 @@ PROJECT:
 NEXT:
 Pilot read-only observability on one agent-maintained repository before
 considering any guardrail or locking features.
+
+---
+
+### awesamarth/pi-lean-usage
+
+URL: https://github.com/awesamarth/pi-lean-usage
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 3
+
+WHAT:
+A `/usage` command for Pi: shows remaining limits and balances (Claude, ChatGPT, Copilot, Kimi, OpenCode Go, Z.AI, OpenRouter, DeepSeek, Moonshot, Vercel). **It finds providers automatically: from Pi logins and keys, environment variables, and the Claude Code and Codex CLI logins**, so it reads credentials from other tools. Pi (pi.dev) extension; author metrics unverified.
+
+FIT:
+Quota visibility for Night Shift (#55) and TokenWise.
+
+PROJECT:
+#58, #55, #49.
+
+NEXT:
+AUDIT of credential reads before any install (Loki).
 
 ---
 
@@ -12736,7 +12862,7 @@ NEXT:
 
 ## BUCKET: Development / Verification
 
-Cards: 3
+Cards: 5
 
 ### DeadInternetStudios/100x-engineer-skill
 
@@ -12782,6 +12908,48 @@ Follow the isolated Mercury pilot (#33); Skill Fabrique import only after a gree
 
 ---
 
+### awesamarth/pi-lean-lsp
+
+URL: https://github.com/awesamarth/pi-lean-lsp
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Runs LSP diagnostics after every Pi edit, including errors the edit caused in other files. No extra tools, zero dependencies. Pi (pi.dev) extension; author metrics unverified.
+
+FIT:
+Cheap automatic checking of agent edits.
+
+PROJECT:
+#58, #44.
+
+NEXT:
+STUDY.
+
+---
+
+### awesamarth/pi-lean-rewind
+
+URL: https://github.com/awesamarth/pi-lean-rewind
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 1
+
+WHAT:
+File rewind for Pi's `/tree`. Snapshots go through a temporary index into hidden refs `refs/pi-lean-rewind/<session>`, with no commits, stash or staged changes, and are pruned after 30 days. It saves the current state before restoring. **Restore risk: snapshots live inside the repo**, so a restore overwrites the working files. Pi (pi.dev) extension; author metrics unverified.
+
+FIT:
+Safe rollback of agent edits.
+
+PROJECT:
+#58, #44.
+
+NEXT:
+STUDY; check on a test repo only.
+
+---
+
 ### erkamyaman/rust-anything
 
 URL: https://github.com/erkamyaman/rust-anything
@@ -12805,7 +12973,7 @@ STUDY the method; no runs.
 
 ## BUCKET: Device Control / Capture
 
-Cards: 12
+Cards: 13
 
 ### bk138/droidVNC-NG
 
@@ -13041,6 +13209,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### walidboulanouar/freefall
+
+URL: https://github.com/walidboulanouar/freefall
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 4778
+
+WHAT:
+Freefall is a voice and screen agent for macOS 14+: a Python planner/decision/safety layer plus a native Swift capture/executor. The planner writes one command per line. Modes: dry-run (the CLI default), Background via AX, and more. It stops locally on Esc twice and asks before sending, deleting, paying or entering a password. Model providers can be local or cloud (OpenAI Realtime, Gemini Live and Computer Use), and it exposes MCP over stdio/loopback HTTP. **Linux and Windows are "planned"**; Live mode is a preview. The repo was created on 2026-12-15 and already has 4.8k stars, which is unusually fast growth.
+
+FIT:
+#57: the closest reference for a desktop agent for Lancelot, including dry-run and step-by-step confirmation.
+
+PROJECT:
+COMPUTER-USE-001 (#57), Lancelot (#20), TokenWise (#49).
+
+NEXT:
+No deployment. Risks: screen and audio going out to cloud models, broad macOS permissions, prompt injection from the screen, MCP authority. Practical study needs separate owner approval; porting to Linux is only a hypothesis.
 
 ---
 
@@ -17570,7 +17759,7 @@ Loki/Tycho: read-only audit of the diff against upstream RustDesk and rustdesk-s
 
 ## BUCKET: Infrastructure / Server Management
 
-Cards: 6
+Cards: 7
 
 ### 2hjaito/davish
 
@@ -17611,6 +17800,27 @@ PROJECT:
 
 NEXT:
 **TRY** — Проверить на тестовом узле, включая безопасность SSH-ключей.
+
+---
+
+### duplicati/duplicati
+
+URL: https://github.com/duplicati/duplicati
+VERDICT: KEEP
+SCORE: —
+STARS: 15348
+
+WHAT:
+Duplicati makes encrypted (AES-256/GPG), incremental, compressed backups on a schedule, with a UI and CLI, to S3/B2/Drive/SFTP/WebDAV and other targets. Release v2.4.1.2_stable_2026-11-30. **License: the core is MIT, but the `proprietary/` directory (GoogleWorkspace, LicenseChecker) has its own license**, so GitHub shows NOASSERTION. Restore has not been tested by us; there is no evidence.
+
+FIT:
+BACKUP-EVAL: a friendly backup option for project artifacts and machine passports. restic (Lancelot) is the reference point and is not being replaced.
+
+PROJECT:
+BACKUP-EVAL-20261215-DUPLICATI (#6/7731169782), Loki, Herzen.
+
+NEXT:
+Read-only evaluation; a synthetic offline restore test only after the plan is approved. Do not touch current backups.
 
 ---
 
@@ -24556,7 +24766,7 @@ Build one small learning scenario with prerequisite checks and delayed recall; c
 
 ## BUCKET: LLM Engineering / RAG & Retrieval
 
-Cards: 5
+Cards: 6
 
 ### HKUDS/LightRAG
 
@@ -24663,9 +24873,30 @@ Comparative pilot on a synthetic corpus at the pinned commit.
 
 ---
 
+### RUC-NLPIR/FlashRAG
+
+URL: https://github.com/RUC-NLPIR/FlashRAG
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 3628
+
+WHAT:
+FlashRAG is a Python toolkit for RAG research (WWW 2025 Resource), MIT, release v0.4.1.
+
+FIT:
+A baseline for comparing RAG approaches under #41.
+
+PROJECT:
+#41, lab radar #45.
+
+NEXT:
+STUDY; benchmarks only on public datasets.
+
+---
+
 ## BUCKET: LLM Engineering / Reasoning & Evals
 
-Cards: 9
+Cards: 11
 
 ### dezoito/ollama-grid-search
 
@@ -24793,6 +25024,27 @@ Use as a measurement reference.
 
 ---
 
+### Vxtzq/CrowdGPT
+
+URL: https://github.com/Vxtzq/CrowdGPT
+VERDICT: KEEP
+SCORE: —
+STARS: 647
+
+WHAT:
+CrowdGPT is a framework for training small models on volunteer or distributed compute, without datacenters. The coordinator is a separate repo, Vxtzq/CrowdGPT-Server (id 1339312700, GPL-3.0, 4★, head ea56e619a083), which I record in related_repos rather than as a second card. **Loki's audit (#56/7731076104): the public pool and the upstream client are NO-GO** (they auto-update from main, use trust_remote_code, and data and weights are unsigned). A private coordinator is DONOR/STUDY only. Model and dataset licenses were not checked.
+
+FIT:
+#56: feasibility of private distributed training of small models on our own hosts.
+
+PROJECT:
+CROWDTRAIN-001 (#56), ModelFit (#43).
+
+NEXT:
+Research only: no installer, no training, no downloads, no public pool.
+
+---
+
 ### microsoft/LLMLingua
 
 URL: https://github.com/microsoft/LLMLingua
@@ -24853,6 +25105,27 @@ Token economy (watch).
 
 NEXT:
 Watch.
+
+---
+
+### RUC-NLPIR/FlashRSI
+
+URL: https://github.com/RUC-NLPIR/FlashRSI
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 504
+
+WHAT:
+FlashRSI is a unified framework for research on recursive self-improvement (RSI), release v0.1.3. Preprint https://www.preprints.org/manuscript/202612.1353 (posted 2026-12-11, **not peer reviewed**). Author result for SkillOpt (Claude Code, SearchQA dev): 68→77→82%, with the skill growing from 367 to 7477 words after the first accepted edit. **That is dev, not a holdout**, and nobody has reproduced it independently.
+
+FIT:
+#44: compare with Harness2 / AgentPilot RSI Arena on skill growth vs. held-out quality and cost.
+
+PROJECT:
+#44, #41, #49, #58, lab radar #45.
+
+NEXT:
+STUDY only; no self-modification of our skills.
 
 ---
 
@@ -30931,7 +31204,7 @@ NEXT:
 
 ## BUCKET: Research Infrastructure / Search
 
-Cards: 2
+Cards: 3
 
 ### allenai/dr-tulu2
 
@@ -30972,6 +31245,27 @@ Duke private search service; DeepResearch; Dexter; media-monitoring; WSB; GitRad
 
 NEXT:
 Start on Circus, enable JSON, benchmark known public-source queries, then compare Duke upstream health and recall before integration.
+
+---
+
+### awesamarth/pi-lean-webaccess
+
+URL: https://github.com/awesamarth/pi-lean-webaccess
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+`web_search`/`web_fetch` for Pi with no API keys. On a ChatGPT plan it uses OpenAI's hosted search; otherwise it calls the keyless endpoints of Exa, then Tavily, then TinyFish, moving to the next when one fails. **Queries go to third-party services**, and using keyless endpoints may conflict with their terms. Pi (pi.dev) extension; author metrics unverified.
+
+FIT:
+Search for agents; tied to Research Integrity (#50).
+
+PROJECT:
+#58, #50, Loki.
+
+NEXT:
+AUDIT: egress and provider terms; no quota workarounds.
 
 ---
 
