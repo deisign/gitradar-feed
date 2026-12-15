@@ -1,6 +1,6 @@
 ---
-title: Creative Radar Shortlist 2026-12-14
-date: 2026-12-14
+title: Creative Radar Shortlist 2026-12-15
+date: 2026-12-15
 status: shortlist
 tags:
   - radar
@@ -8,556 +8,492 @@ tags:
   - shortlist
 ---
 
-# Creative Radar Shortlist — 2026-12-14
+# Creative Radar Shortlist — 2026-12-15
 
-Source: [[../scored/2026-12-14|Scored 2026-12-14]]
+Source: [[../scored/2026-12-15|Scored 2026-12-15]]
 
 ## Навигация
 
 - [Agent Memory / Context](#agent-memory-context) — 1
-- [Agent Security / Governance](#agent-security-governance) — 8
-- [Automation / Event Workflows](#automation-event-workflows) — 7
-- [Design Systems / Visual QA](#design-systems-visual-qa) — 1
-- [Font Creation / Typography Tools](#font-creation-typography-tools) — 1
-- [Full-Song AI / Suno Alternatives](#full-song-ai-suno-alternatives) — 1
-- [Infographics / Visual Storytelling](#infographics-visual-storytelling) — 1
-- [Lancelot / Agent Infrastructure](#lancelot-agent-infrastructure) — 18
-- [Mixing / Mastering / Audio Engineering](#mixing-mastering-audio-engineering) — 1
-- [Music Generation / AI Music](#music-generation-ai-music) — 1
-- [OSINT / Investigations](#osint-investigations) — 2
+- [Automation / Event Workflows](#automation-event-workflows) — 12
+- [Broadcast / Playout / Automation](#broadcast-playout-automation) — 1
+- [Lancelot / Agent Infrastructure](#lancelot-agent-infrastructure) — 7
+- [Mixing / Mastering / Audio Engineering](#mixing-mastering-audio-engineering) — 8
+- [Publishing / Layout / PDF](#publishing-layout-pdf) — 1
+- [Search / Retrieval Engineering](#search-retrieval-engineering) — 2
+- [Social Media / Content Ops](#social-media-content-ops) — 1
 - [Speech / TTS & Voice](#speech-tts-&-voice) — 2
-- [Video Production / Editing](#video-production-editing) — 4
-- [Web Intelligence / SEO & AI Visibility](#web-intelligence-seo-&-ai-visibility) — 1
+- [Video Production / Editing](#video-production-editing) — 8
+- [Web Data / Crawling & Extraction](#web-data-crawling-&-extraction) — 1
 
 ## Agent Memory / Context
 
-### The-Anthropocene/ade
+### allotroper/floqex
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 24
-- Raw: #825
-- URL: https://github.com/The-Anthropocene/ade
-- Description: Atlas ADE, the meta-harness for your agentic workflows: a scripted loop, work ordering, a repo generated graph, git, hooks, opposite engine review, usage observability, persistent memory and easily customisable. View via terminal or via Orca/Herdr. Works with: Claude Code, Codex, OpenCode, Pi, Grok Build or Antigravity CLI, alone or side by side.
-- Why: compound agent memory/context fit, persistent memory, stars>=20
-
-
-## Agent Security / Governance
-
-### betterleaks/betterleaks
-
-- Verdict: **WATCH**
-- Score: 27
-- Stars: 3325
-- Raw: #1909
-- URL: https://github.com/betterleaks/betterleaks
-- Description: Find leaked secrets everywhere.
-- Why: agent control-plane security fit, agent security/governance fit, stars>=1000, strong agent-security signal
-
-### projectdiscovery/nuclei-templates
-
-- Verdict: **WATCH**
-- Score: 22
-- Stars: 13553
-- Raw: #1884
-- URL: https://github.com/projectdiscovery/nuclei-templates
-- Description: Community curated list of templates for the nuclei engine to find security vulnerabilities.
-- Why: agent security/governance fit, stars>=1000, strong agent-security signal
-
-### Mbed-TLS/mbedtls
-
-- Verdict: **WATCH**
-- Score: 22
-- Stars: 7122
-- Raw: #1895
-- URL: https://github.com/Mbed-TLS/mbedtls
-- Description: An open source, portable, easy to use, readable and flexible TLS library, and reference implementation of the PSA Cryptography API. Releases are on a varying cadence, typically around 3 - 6 months between releases.
-- Why: agent security/governance fit, stars>=1000, strong agent-security signal
-
-### bol-van/zapret2
-
-- Verdict: **WATCH**
-- Score: 22
-- Stars: 6796
-- Raw: #1896
-- URL: https://github.com/bol-van/zapret2
-- Description: anti-dpi software
-- Why: agent security/governance fit, stars>=1000, strong agent-security signal
-
-### casvisor/casvisor
-
-- Verdict: **WATCH**
-- Score: 22
-- Stars: 1491
-- Raw: #1921
-- URL: https://github.com/casvisor/casvisor
-- Description: An open-source bastion host (jump server) for SSH, RDP, VNC and Telnet with web access, session recording, audit logs and Casdoor SSO
-- Why: agent security/governance fit, stars>=1000, strong agent-security signal
-
-### magnuslab-sudo/Orwell
-
-- Verdict: **WATCH**
-- Score: 19
-- Stars: 226
-- Raw: #1853
-- URL: https://github.com/magnuslab-sudo/Orwell
-- Description: Chat and calls for communities, end-to-end encrypted. Maximizing privacy.
-- Why: agent security/governance fit, stars>=100, strong agent-security signal
-
-### plainprince/pwb
-
-- Verdict: **WATCH**
-- Score: 19
-- Stars: 171
-- Raw: #1856
-- URL: https://github.com/plainprince/pwb
-- Description: PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles
-- Why: agent security/governance fit, stars>=100, strong agent-security signal
-
-### therandomsecurityguy/aperture
-
-- Verdict: **WATCH**
-- Score: 19
-- Stars: 168
-- Raw: #500
-- URL: https://github.com/therandomsecurityguy/aperture
-- Description: See what your agents are doing. Agentic security observability with PQC-only crypto, observe-then-enforce governance, and a lightweight 3-OS sensor.
-- Why: agent security/governance fit, stars>=100, strong agent-security signal
+- Stars: 14
+- Raw: #817
+- URL: https://github.com/allotroper/floqex
+- Description: AI Agent Orchestration, for teams to build, manage, and publish agents with workspace collaboration, workflows, model provisioning, RAG knowledge bases & retrieval, and persistent memory.
+- Why: compound agent memory/context fit, persistent memory
 
 
 ## Automation / Event Workflows
 
-### aegi-intelligence/aegi-integrations
+### modapi-ai/n8n-nodes-modapi
 
 - Verdict: **WATCH**
-- Score: 19
-- Stars: 0
-- Raw: #679
-- URL: https://github.com/aegi-intelligence/aegi-integrations
-- Description: Data integrity and pre-execution validation for AI agents, autonomous systems and automated workflows.
-- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
-
-### neymarjr410/mcp-business-data-apis-hub
-
-- Verdict: **WATCH**
-- Score: 19
-- Stars: 0
-- Raw: #736
-- URL: https://github.com/neymarjr410/mcp-business-data-apis-hub
-- Description: Drop-in MCP server config & 11 zero-proxy business, SEC EDGAR finance, Shopify CRO, SEO & security APIs for Claude, Cursor, n8n & AI agents
-- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
-
-### bergvictor/apify-eu-ted-public-procurement-tenders-api
-
-- Verdict: **WATCH**
-- Score: 19
-- Stars: 0
-- Raw: #732
-- URL: https://github.com/bergvictor/apify-eu-ted-public-procurement-tenders-api
-- Description: Zero-proxy official EU & Norway TED v3 public procurement tenders API for n8n, MCP & AI agents ($5/1k PPE): CPV, buyer emails, deadlines & values
-- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
-
-### bergvictor/apify-usaspending-federal-contract-awards-api
-
-- Verdict: **WATCH**
-- Score: 19
-- Stars: 0
-- Raw: #731
-- URL: https://github.com/bergvictor/apify-usaspending-federal-contract-awards-api
-- Description: Zero-proxy official USASpending.gov v2 federal contract awards, grants & prime recompete API for n8n, MCP & AI agents ($5/1k PPE)
-- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
-
-### maxaeo/n8n-nodes-maxaeo
-
-- Verdict: **WATCH**
-- Score: 19
-- Stars: 0
-- Raw: #689
-- URL: https://github.com/maxaeo/n8n-nodes-maxaeo
-- Description: n8n community node for MaxAEO: ask ChatGPT, Perplexity, Gemini and other AI apps from a workflow and check brand mentions and cited sources
-- Why: n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
-
-### mohmaednassi455-droid/n8n-ai-automation-kit
-
-- Verdict: **WATCH**
-- Score: 19
-- Stars: 0
-- Raw: #733
-- URL: https://github.com/mohmaednassi455-droid/n8n-ai-automation-kit
-- Description: Production-ready n8n AI Agent & RAG workflow templates for clinics, LegalTech, and automated content pipelines.
-- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
-
-### addd123/agentkit-apify-actors
-
-- Verdict: **WATCH**
-- Score: 18
+- Score: 27
 - Stars: 0
 - Raw: #680
-- URL: https://github.com/addd123/agentkit-apify-actors
-- Description: Privacy-first, Zero-PII Apify Actors for AI/RAG, security auditing & feed monitoring — with n8n, Make, MCP, Python & Node.js templates
-- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
+- URL: https://github.com/modapi-ai/n8n-nodes-modapi
+- Description: n8n community nodes for ModAPI: chat, embeddings and an AI Agent chat model through one OpenAI-compatible API
+- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
 
-
-## Design Systems / Visual QA
-
-### jubayer910/Loopo
+### Daisytwo/n8n-nodes-caldav-pro
 
 - Verdict: **WATCH**
-- Score: 30
-- Stars: 87
-- Raw: #1482
-- URL: https://github.com/jubayer910/Loopo
-- Description: Free, open-source dashboard design system: 378 React + Tailwind CSS v4 components and 18 pages, light and dark tokens, and a matching Figma kit. MIT.
-- Why: design QA fit, design system, design-system, figma, stars>=20, tokens
+- Score: 23
+- Stars: 2
+- Raw: #677
+- URL: https://github.com/Daisytwo/n8n-nodes-caldav-pro
+- Description: n8n community node for CalDAV calendar integration with full AI Agent support
+- Why: automation AI/MCP fit, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
 
-
-## Font Creation / Typography Tools
-
-### TheHolyOneZ/ZFontStudio
+### hasibulrag/n8n-nodes-bkash
 
 - Verdict: **WATCH**
-- Score: 28
-- Stars: 6
-- Raw: #3
-- URL: https://github.com/TheHolyOneZ/ZFontStudio
-- Description: A free and open-source font editor for Linux, Windows and macOS. Draw glyphs, space and kern them, build variable fonts from UFO and designspace sources, and export TTF, OTF and WOFF2.
-- Why: font editor, font/typography tooling fit, opentype, typography, variable font
+- Score: 20
+- Stars: 0
+- Raw: #688
+- URL: https://github.com/hasibulrag/n8n-nodes-bkash
+- Description: Unofficial n8n community node for the bKash Payment Gateway (Tokenized Checkout API)
+- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit
 
-
-## Full-Song AI / Suno Alternatives
-
-### musictool-tools/musictool-mcp
+### YGYInduwara/whatsapp-bot
 
 - Verdict: **WATCH**
 - Score: 20
 - Stars: 1
-- Raw: #462
-- URL: https://github.com/musictool-tools/musictool-mcp
-- Description: Official MUSICTOOL MCP server, CLI, and Agent Skill — AI song generation, lyrics, stem separation, and vocal cleanup
-- Why: full-song identity fit, lyrics/vocals full-song fit
+- Raw: #672
+- URL: https://github.com/YGYInduwara/whatsapp-bot
+- Description: Self hosted WhatsApp bot on Kubernetes: WAHA gateway + n8n workflows + PostgreSQL, deployed with Kustomize on a kubeadm lab cluster. Webhook auth, DB backed dedup, and @lid aware allowlisting.
+- Why: automation ops/tooling fit, n8n, n8n identity fit, webhook, workflow/event integration fit
 
-
-## Infographics / Visual Storytelling
-
-### KKenny0/card-skill
+### GonyLand/accessgeo-audit-kit
 
 - Verdict: **WATCH**
-- Score: 26
-- Stars: 6
-- Raw: #66
-- URL: https://github.com/KKenny0/card-skill
-- Description: A Claude Code/Codex skill that turns articles, ideas, and arguments into checked Quiet Paper PNGs: cards, posters, whiteboards, and editorial images.
-- Why: agent-native workflow, infographic, infographics, infographics/visual storytelling fit
+- Score: 19
+- Stars: 0
+- Raw: #705
+- URL: https://github.com/GonyLand/accessgeo-audit-kit
+- Description: Public GitHub Action, n8n workflow template, and AI Agent SKILL.md for AccessGEO Audit Apify Actor
+- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
+
+### thorsdragon-code/employer-support-triage
+
+- Verdict: **WATCH**
+- Score: 19
+- Stars: 0
+- Raw: #730
+- URL: https://github.com/thorsdragon-code/employer-support-triage
+- Description: Client Success ticket triage with evidence checks, human review and an n8n AI Agent workflow. Includes a credential-free demo and synthetic evaluation.
+- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
+
+### bergvictor/apify-clinicaltrials-gov-studies-contacts-api
+
+- Verdict: **WATCH**
+- Score: 19
+- Stars: 0
+- Raw: #724
+- URL: https://github.com/bergvictor/apify-clinicaltrials-gov-studies-contacts-api
+- Description: Zero-proxy official ClinicalTrials.gov v2 recruiting trials, biotech sponsors & PI contact email API for n8n, MCP & AI agents ($4/1k PPE)
+- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
+
+### bergvictor/apify-openfda-medical-devices-recalls-api
+
+- Verdict: **WATCH**
+- Score: 19
+- Stars: 0
+- Raw: #723
+- URL: https://github.com/bergvictor/apify-openfda-medical-devices-recalls-api
+- Description: Zero-proxy official openFDA 510(k) medical device clearances & Class I/II/III recall enforcement API for n8n, MCP & AI agents ($4/1k PPE)
+- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
+
+### bergvictor/apify-sec-form-d-startup-funding-leads-api
+
+- Verdict: **WATCH**
+- Score: 19
+- Stars: 0
+- Raw: #725
+- URL: https://github.com/bergvictor/apify-sec-form-d-startup-funding-leads-api
+- Description: Zero-proxy official SEC EDGAR Form D private startup funding, executives & issuer phone API for n8n, MCP & AI agents ($8/1k PPE)
+- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
+
+### SanyaBoroda4/Laser-Templates
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 0
+- Raw: #675
+- URL: https://github.com/SanyaBoroda4/Laser-Templates
+- Description: Three AI agents (Claude + code gates) that check every countertop job before the stone is cut: templates, CNC saw programs, and an orchestrator that routes each finding.
+- Why: automation AI/MCP fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
+
+### tariqosmani/Invoice-Automation
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 0
+- Raw: #712
+- URL: https://github.com/tariqosmani/Invoice-Automation
+- Description: AI-powered invoice processing — Claude Vision, Xero sync, approval workflow, PO matching, n8n integration. FastAPI + Celery + PostgreSQL.
+- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
+
+### open201miles/n8n-workflow-manager
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 2
+- Raw: #701
+- URL: https://github.com/open201miles/n8n-workflow-manager
+- Description: Local-first n8n workflow manager with visual graph viewer, REST API, CLI, and multi-server sync
+- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
+
+
+## Broadcast / Playout / Automation
+
+### grigorybutler/casparcg
+
+- Verdict: **WATCH**
+- Score: 25
+- Stars: 45
+- Raw: #1284
+- URL: https://github.com/grigorybutler/casparcg
+- Description: CasparCG is an open source broadcast graphics platform from the CasparCG community, used for real-time video playout with HTML and Flash templates on Windows.
+- Why: broadcast graphics, broadcast/playout fit, casparcg, playout, stars>=20
 
 
 ## Lancelot / Agent Infrastructure
 
-### nirholas/pump-fun-workers
+### rdougla3/cf_ai_research_verifier
 
 - Verdict: **KEEP**
 - Score: 35
-- Stars: 20
-- Raw: #622
-- URL: https://github.com/nirholas/pump-fun-workers
-- Description: Pump.fun MCP server on Cloudflare Workers: ten read-only tools (token search, bonding curves read on-chain, trades, holders, creator profiles) for AI agents over MCP Streamable HTTP. Reads the pump.fun API and Solana RPC, holds no keys, cannot buy or sell.
-- Why: lancelot high fit, stars>=20
-
-### nanocodexyz/nanocode-ts
-
-- Verdict: **KEEP**
-- Score: 35
-- Stars: 12
-- Raw: #594
-- URL: https://github.com/nanocodexyz/nanocode-ts
-- Description: Nanocode durable agent harness in TypeScript/WASM, with adapters for Cloudflare Durable Objects, Vercel Workflows, Node, and browsers.
+- Stars: 0
+- Raw: #576
+- URL: https://github.com/rdougla3/cf_ai_research_verifier
+- Description: Citation-verified security & systems research agent built on Cloudflare Workers AI (Llama 3.3 70B), Cloudflare Workflows, Agents SDK, and Durable Object SQLite
 - Why: lancelot high fit
 
-### jfarcand/mirroir-mcp
+### FarooqAzamdogar/agent-sentinel
 
 - Verdict: **KEEP**
 - Score: 35
-- Stars: 545
-- Raw: #1924
-- URL: https://github.com/jfarcand/mirroir-mcp
-- Description: Let your agent use your real iPhone: errands across your apps, automations, even games. Works from any MCP client through macOS iPhone Mirroring, with nothing installed on the phone.
-- Why: lancelot high fit, stars>=100
-- Caution: game, ios
-
-### mifsopo1/MifBlender
-
-- Verdict: **KEEP**
-- Score: 35
-- Stars: 358
-- Raw: #1969
-- URL: https://github.com/mifsopo1/MifBlender
-- Description: Free Blender MCP server and add-on: 741 typed tools for AI-assisted 3D modeling, sculpting, rigging, animation and rendering in a running Blender 3.6-5.3. Works with Claude, Codex, Cursor and other MCP clients. Tested on Windows; macOS contributor-tested; Linux community-tested.
-- Why: lancelot high fit, stars>=100
-- Caution: game
-
-### HasnainMuavia1/site2mcp
-
-- Verdict: **KEEP**
-- Score: 35
-- Stars: 1
-- Raw: #628
-- URL: https://github.com/HasnainMuavia1/site2mcp
-- Description: Turn any website into a secure MCP server for AI agents, plus an in-site assistant. An agent skill that maps your code and builds every tool in a loop: OAuth, the user's own permissions, approval before changes, audit, tests.
+- Stars: 2
+- Raw: #656
+- URL: https://github.com/FarooqAzamdogar/agent-sentinel
+- Description: Security sentinel for AI agents and MCP servers. Blocks unsafe tool calls, prompt injection and poisoned tools.
 - Why: lancelot high fit
 
-### kaijiabo/open-sunsama
+### iamyancong/yss-ui
+
+- Verdict: **KEEP**
+- Score: 35
+- Stars: 2
+- Raw: #609
+- URL: https://github.com/iamyancong/yss-ui
+- Description: AI-native Vue 3 enterprise frontend infrastructure featuring UI components, MCP Server, Agent Skills, and developer tooling.
+- Why: lancelot high fit
+
+### grduggan/edge-agent-studio
+
+- Verdict: **KEEP**
+- Score: 35
+- Stars: 0
+- Raw: #583
+- URL: https://github.com/grduggan/edge-agent-studio
+- Description: Stateful, mobile-first AI site-editing studio on Cloudflare Workers + SQLite Durable Objects with RS256 Cloudflare Access JWT auth, deterministic pre-deploy safety gates, 1-tap rollback, and hard USD spend caps.
+- Why: lancelot high fit
+
+### SrivarsanK/Glide
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 222
-- Raw: #623
-- URL: https://github.com/kaijiabo/open-sunsama
-- Description: Open-source daily planner & time-blocking alternative to Sunsama, Motion, and Akiflow. Kanban board, 2-way calendar sync, focus timer, 47-tool hosted MCP server (OAuth), REST API, Docker self-hosting.
+- Stars: 241
+- Raw: #607
+- URL: https://github.com/SrivarsanK/Glide
+- Description: Open-source local visual editor for Vite (React, Vue, Svelte, Astro, HTML) & Next.js. Edit live UI and Tailwind CSS visually, write splice-only AST diffs to source, with an 18-tool MCP server for Claude Code & Cursor.
 - Why: lancelot keep fit, stars>=100
 
-### nirholas/solana-wallet-toolkit
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 31
-- Raw: #617
-- URL: https://github.com/nirholas/solana-wallet-toolkit
-- Description: Solana keypair and vanity address generator in Rust, TypeScript and shell, with an MCP server for signing and verifying messages. Includes browser tools. Source-available, all rights reserved.
-- Why: lancelot keep fit, stars>=20
-
-### nirholas/pumpfun-claims-bot
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 25
-- Raw: #621
-- URL: https://github.com/nirholas/pumpfun-claims-bot
-- Description: Pump.fun Telegram bot and MCP server for Solana: posts GitHub social fee claims and token graduations with credibility scores, and gives Claude, Cursor and other AI assistants nine read-only tools for token, holder, trade and creator data.
-- Why: lancelot keep fit, stars>=20
-
-### skyvanguard/mcp-vanguard
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 4
-- Raw: #624
-- URL: https://github.com/skyvanguard/mcp-vanguard
-- Description: Security pentesting MCP Server with 89 tools across 10 categories. Windows/WSL bridge for Kali tools integration with Claude.
-- Why: lancelot keep fit
-
-### BaSui01/devloop-skills
+### synthet/hetzner-mcp
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 0
-- Raw: #641
-- URL: https://github.com/BaSui01/devloop-skills
-- Description: Cross-agent autonomous development framework for Codex, Antigravity and Snow App. Shared project knowledge, design references and resumable tasks with verified checks on Windows, macOS and Linux.
+- Raw: #610
+- URL: https://github.com/synthet/hetzner-mcp
+- Description: MCP server for Hetzner Cloud that wraps the hcloud CLI in fixed, safe tools for AI agents.
 - Why: lancelot keep fit
 
-### Corevelos/skills
+### Dipeshpal/dipesh-skills
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 0
-- Raw: #615
-- URL: https://github.com/Corevelos/skills
-- Description: Official portable Agent Skills (agentskills.io) for the Corevelos MicroVM sandbox and cloud PaaS platform
-- Why: lancelot keep fit
-
-### iwinoid/eutils-mcp-server
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 0
-- Raw: #620
-- URL: https://github.com/iwinoid/eutils-mcp-server
-- Description: MCP server exposing the nine NCBI Entrez E-utilities as eleven read-only tools
-- Why: lancelot keep fit
-
-### genspark-ai/genoffice
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 14785
-- Raw: #1883
-- URL: https://github.com/genspark-ai/genoffice
-- Description: Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.
-- Why: lancelot keep fit, stars>=1000
-
-### MervinPraison/PraisonAI
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 10396
-- Raw: #1888
-- URL: https://github.com/MervinPraison/PraisonAI
-- Description: Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
-- Why: lancelot keep fit, stars>=1000
-
-### microsoft/mcp
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 3939
-- Raw: #1904
-- URL: https://github.com/microsoft/mcp
-- Description: Catalog of official Microsoft MCP (Model Context Protocol) server implementations for AI-powered data access and tool integration
-- Why: lancelot keep fit, stars>=1000
-
-### QwinkleTee/fastsh
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 2161
-- Raw: #1945
-- URL: https://github.com/QwinkleTee/fastsh
-- Description: Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe
-- Why: lancelot keep fit, stars>=1000
-
-### microsoft/agent-framework
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 334
-- Raw: #1927
-- URL: https://github.com/microsoft/agent-framework
-- Description: A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.
-- Why: lancelot keep fit, stars>=100
-
-### obywans/verbatix-agentic-platform
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 1
-- Raw: #627
-- URL: https://github.com/obywans/verbatix-agentic-platform
-- Description: Agent orchestration platform with explicit tool permissions, MCP, pgvector RAG, workflows, human approval, run logs and evaluations.
+- Stars: 8
+- Raw: #598
+- URL: https://github.com/Dipeshpal/dipesh-skills
+- Description: General-purpose agent skills for software delivery (Claude Code, Codex, any SKILL.md agent).
 - Why: lancelot keep fit
 
 
 ## Mixing / Mastering / Audio Engineering
 
-### sergree/matchering-cli
+### aramos04/uad-1176-classic-limiter
+
+- Verdict: **WATCH**
+- Score: 30
+- Stars: 55
+- Raw: #205
+- URL: https://github.com/aramos04/uad-1176-classic-limiter
+- Description: Uad 1176 Classic Limiter is an audio plugin that emulates the FET compression of the original hardware for tracking and mixing on Windows.
+- Why: audio plugin, compressor, limiter, mastering, mixing/mastering/audio engineering fit, stars>=20
+
+### liangworks/fuse-audio-labs-vcl-515
+
+- Verdict: **WATCH**
+- Score: 30
+- Stars: 54
+- Raw: #204
+- URL: https://github.com/liangworks/fuse-audio-labs-vcl-515
+- Description: Fuse Audio Labs Vcl 515; vintage compressor and limiter plugin for the Windows desktop; VCA compression, program-dependent release and sidechain filtering. Mixing and mastering engineers.
+- Why: compressor, limiter, mastering, mixing, mixing/mastering/audio engineering fit, stars>=20
+
+### parkeromkar1/tal-togu-vocoder
+
+- Verdict: **WATCH**
+- Score: 30
+- Stars: 47
+- Raw: #256
+- URL: https://github.com/parkeromkar1/tal-togu-vocoder
+- Description: Tal Togu Vocoder is a Windows audio plugin that applies robotic vocoder effects to vocal tracks in real time.
+- Why: audio plugin, mastering, mixing, mixing/mastering/audio engineering fit, stars>=20, vst
+
+### krish200630-lang/ozone-12-desktop-environment
 
 - Verdict: **WATCH**
 - Score: 28
-- Stars: 101
-- Raw: #201
-- URL: https://github.com/sergree/matchering-cli
-- Description: 🎚️ Simple Matchering 2.0 Command Line Application
-- Why: limiter, mastering, mixing/mastering/audio engineering fit, stars>=100, vst
+- Stars: 115
+- Raw: #213
+- URL: https://github.com/krish200630-lang/ozone-12-desktop-environment
+- Description: Audition mixes and refine suggested mastering chains — shape stems without returning to the mix.
+- Why: mastering, mastering chain, mixing, mixing/mastering/audio engineering fit, stars>=100
 
-
-## Music Generation / AI Music
-
-### ACE-Music/ACE-Step
+### Owl-rock2006/unfiltered-audio-lion
 
 - Verdict: **WATCH**
-- Score: 21
-- Stars: 5218
-- Raw: #154
-- URL: https://github.com/ACE-Music/ACE-Step
-- Description: ACE-Step: A Step Towards Music Generation Foundation Model
-- Why: music generation, music generation fit, stars>=1000
+- Score: 25
+- Stars: 54
+- Raw: #255
+- URL: https://github.com/Owl-rock2006/unfiltered-audio-lion
+- Description: Unfiltered Audio Lion; modular synthesis plugin for the Windows desktop; dual oscillator engine, drag-and-drop modulation matrix, built-in effects. Sound designers and producers.
+- Why: mastering, mixing, mixing/mastering/audio engineering fit, stars>=20, vst
 
-
-## OSINT / Investigations
-
-### moonD4rk/HackBrowserData
+### studiorack/studiorack-app
 
 - Verdict: **WATCH**
-- Score: 21
-- Stars: 15033
-- Raw: #1774
-- URL: https://github.com/moonD4rk/HackBrowserData
-- Description: Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. For authorized security research, incident response and DFIR.
-- Why: forensics, osint/investigations fit, stars>=1000
+- Score: 20
+- Stars: 50
+- Raw: #250
+- URL: https://github.com/studiorack/studiorack-app
+- Description: Audio software manager app. Search, view, download and install audio plugins, projects and presets.
+- Why: audio plugin, mixing/mastering/audio engineering fit, stars>=20, vst
 
-### CScorza/OSINT-FORENSICS-MOBILE
+### studiorack/studiorack-cli
+
+- Verdict: **WATCH**
+- Score: 20
+- Stars: 30
+- Raw: #251
+- URL: https://github.com/studiorack/studiorack-cli
+- Description: Audio software manager command line tool. Search, view, download and install audio plugins, projects and presets.
+- Why: audio plugin, mixing/mastering/audio engineering fit, stars>=20, vst
+
+### marthacox05/xln-audio-rc-20-retro-color
+
+- Verdict: **WATCH**
+- Score: 20
+- Stars: 47
+- Raw: #257
+- URL: https://github.com/marthacox05/xln-audio-rc-20-retro-color
+- Description: XLN Audio RC-20 Retro Color brings the company's lo-fi color effects plugin to Windows, with five effect modules and a Flux engine for tape wobble and noise.
+- Why: mixing, mixing/mastering/audio engineering fit, stars>=20, vst
+
+
+## Publishing / Layout / PDF
+
+### Kingston141/myfxbook-desktop-utility
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 717
-- Raw: #1696
-- URL: https://github.com/CScorza/OSINT-FORENSICS-MOBILE
-- Description: Tools OSINT MOBILE
-- Why: forensics, osint/investigations fit, stars>=100
+- Stars: 122
+- Raw: #1601
+- URL: https://github.com/Kingston141/myfxbook-desktop-utility
+- Description: Analyze read-only trade history and export Myfxbook statistics to CSV, PDF, or HTML reports.
+- Why: pdf, publishing/pdf fit, stars>=100
+
+
+## Search / Retrieval Engineering
+
+### biforax/proxicord
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 16
+- Raw: #879
+- URL: https://github.com/biforax/proxicord
+- Description: CPU-first vector retrieval engine in Rust, optimized for high recall and memory-efficient similarity search.
+- Why: compound search/retrieval fit, retrieval engine
+
+### xibe-ai/rag-cpp
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 6
+- Raw: #907
+- URL: https://github.com/xibe-ai/rag-cpp
+- Description: A type-theoretic, production-grade retrieval (RAG) engine in modern C++ — hybrid BM25+HNSW, GraphRAG, RAPTOR, rerankers, and a conformant RCP/1 protocol server.
+- Why: bm25, compound search/retrieval fit, reranker
+
+
+## Social Media / Content Ops
+
+### sergebulaev/roofing-social-media-skills
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 6
+- Raw: #1135
+- URL: https://github.com/sergebulaev/roofing-social-media-skills
+- Description: Claude skills for roofing social media posts: storm posts from NOAA hail reports and NWS warnings, license and storm-claim check (FL 489.147, no deductible offers), checklist cards, drafts in Publora. Social media marketing for roofing contractors in Claude Code, Codex, Claude.
+- Why: compound social media content-ops fit
 
 
 ## Speech / TTS & Voice
 
-### kurokichi-dev/dialoq-studio-gemini
+### prakharsr/audiobook-creator
+
+- Verdict: **WATCH**
+- Score: 20
+- Stars: 548
+- Raw: #1007
+- URL: https://github.com/prakharsr/audiobook-creator
+- Description: Audiobook Creator converts books (EPUB, PDF, TXT, etc.) into fully voiced audiobooks with per-character voice attribution. Uses LLMs for character identification, emotion tagging, and voice design across three TTS engines: Qwen3-TTS, Kokoro, and Orpheus. Multi-voice narration, voice cloning & emotion-tagged delivery. GPL-3.0.
+- Why: compound deployable speech/TTS fit, stars>=100, tts, voice cloning, voice design
+
+### stefanwebb/named-pipes
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 29
-- Raw: #1010
-- URL: https://github.com/kurokichi-dev/dialoq-studio-gemini
-- Description: Dialoq Studio — Multi-speaker Text-to-Speech studio in the browser, powered by Gemini 3.8 Flash TTS. Bring your own API key, no account needed.
-- Why: compound deployable speech/TTS fit, stars>=20, text-to-speech, tts
-
-### RapidAI/RapidSpeech.cpp
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 35
-- Raw: #1017
-- URL: https://github.com/RapidAI/RapidSpeech.cpp
-- Description: On-device speech AI runtime for ASR, TTS, VAD, and voice cloning. Python-simple, C++-native, GGUF-powered.
-- Why: compound deployable speech/TTS fit, stars>=20, tts, voice cloning
+- Stars: 17
+- Raw: #997
+- URL: https://github.com/stefanwebb/named-pipes
+- Description: Keep each local model loaded in its own process and talk to it over named pipes: no HTTP, no reloading, and one crash doesn't take down the rest. LLM, speech-to-text and text-to-speech servers included.
+- Why: compound deployable speech/TTS fit, text-to-speech
 
 
 ## Video Production / Editing
 
-### PaladinForce/Offline-Whisper-Audio-Transcriber
+### naomimetzger/cookbook
+
+- Verdict: **KEEP**
+- Score: 40
+- Stars: 107
+- Raw: #1764
+- URL: https://github.com/naomimetzger/cookbook
+- Description: 10 free editing recipes for Claude Code and Codex. Tasteful talking-head edits, one effect at a time: a still first, and it only renders on your yes.
+- Why: agent-native structured implementation, agent-native workflow, ffmpeg, render, stars>=100, video, video production fit
+
+### openclaw-easy/ViralMint
 
 - Verdict: **WATCH**
-- Score: 30
-- Stars: 20
-- Raw: #1348
-- URL: https://github.com/PaladinForce/Offline-Whisper-Audio-Transcriber
-- Description: Local GPU Whisper Audio-to-SRT/TXT Helper for Windows 10/11: Batch-transcribe meetings, lectures, and videos offline into clean `.srt` subtitles and `.txt` notes.
-- Why: stars>=20, subtitle, subtitles, transcription, video, video production fit
+- Score: 33
+- Stars: 232
+- Raw: #1310
+- URL: https://github.com/openclaw-easy/ViralMint
+- Description: Open-source Opus Clip and vidIQ alternative: a local-first AI video editor with a video editing MCP server. Clip long videos into captioned shorts, scout trending videos and outliers, turn scripts into videos, design motion graphics. The open-source edition of ViralMint (viralmint.net). Runs on your own API keys. AGPL-3.0.
+- Why: motion graphics, stars>=100, video, video editing, video editor, video production fit
 
-### 45ck/demo-machine
-
-- Verdict: **WATCH**
-- Score: 26
-- Stars: 14
-- Raw: #1325
-- URL: https://github.com/45ck/demo-machine
-- Description: Demo as code — turn YAML specs into polished product demo videos with smooth cursor animation, natural typing, and professional overlays
-- Why: agent-native workflow, ffmpeg, video, video production fit
-
-### GabrielVigioli/video-studio
+### skypeshadow/openshot-video-editor
 
 - Verdict: **WATCH**
-- Score: 20
-- Stars: 71
-- Raw: #1859
-- URL: https://github.com/GabrielVigioli/video-studio
-- Description: Desktop studio for making YouTube videos (Shorts and long-form) with Claude Code: channels, one Claude session per episode, approval steps, frame notes and a review timeline. Bring your own video engine.
-- Why: agent-native workflow, stars>=20, timeline, video
+- Score: 28
+- Stars: 117
+- Raw: #1352
+- URL: https://github.com/skypeshadow/openshot-video-editor
+- Description: OpenShot Video Editor arranges multitrack clips and keyframes scale and position.
+- Why: kdenlive, stars>=100, video, video editor, video production fit
 
-### Mstormer/FFWD
+### ignabelitzky/easy-subber
 
 - Verdict: **WATCH**
-- Score: 20
-- Stars: 52
-- Raw: #1939
-- URL: https://github.com/Mstormer/FFWD
-- Description: Fast video player for macOS: frame-exact seeking, smooth speed changes, and nearly any video or sound file
-- Why: ffmpeg, stars>=20, video, video production fit
+- Score: 28
+- Stars: 7
+- Raw: #1334
+- URL: https://github.com/ignabelitzky/easy-subber
+- Description: A Python-based tool that that takes video files and generates .srt subtitle files using Whisper for speech recognition, FFmpeg for audio processing, and a simple Tkinter GUI
+- Why: ffmpeg, subtitle, subtitles, transcription, video production fit
 
+### Ryan-PG/Ry-SRT
 
-## Web Intelligence / SEO & AI Visibility
+- Verdict: **WATCH**
+- Score: 28
+- Stars: 6
+- Raw: #1336
+- URL: https://github.com/Ryan-PG/Ry-SRT
+- Description: RySRT — offline live subtitles & transcripts from your microphone. Desktop app + Streamlit UI. Saves SRT/TXT as you speak, transcribes video & audio files. Persian & English UI. Powered by tinyasr.
+- Why: subtitle, subtitles, transcription, video, video production fit
 
-### darkzOGx/open-seo-auditor
+### ideleaf455/prism-pipeline
+
+- Verdict: **WATCH**
+- Score: 25
+- Stars: 48
+- Raw: #1324
+- URL: https://github.com/ideleaf455/prism-pipeline
+- Description: Prism Pipeline is production tracking software that connects asset status and task handoffs across animation and VFX teams in one shared system.
+- Why: nle, render, stars>=20, video, video production fit
+
+### stepheny1986/maxon-cinema-4d-2026
+
+- Verdict: **WATCH**
+- Score: 25
+- Stars: 48
+- Raw: #1322
+- URL: https://github.com/stepheny1986/maxon-cinema-4d-2026
+- Description: For 3D motion designers and visualization artists, Maxon Cinema 4D 2026 is the Windows application that builds and renders models, simulations, and animations for production pipelines.
+- Why: nle, render, stars>=20, video, video production fit
+
+### NirjharBhattacharjee/mockingbird
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 14
-- Raw: #1271
-- URL: https://github.com/darkzOGx/open-seo-auditor
-- Description: Open-source Python SEO auditor for local HTML, templates and content. Run 22 technical SEO, GEO, AIO and AEO checks, explore offline reports and catch regressions in CI.
-- Why: compound seo/ai-visibility fit, seo, seo audit
+- Stars: 18
+- Raw: #1305
+- URL: https://github.com/NirjharBhattacharjee/mockingbird
+- Description: Free and open source Agent first video editor
+- Why: video, video editor, video production fit
+
+
+## Web Data / Crawling & Extraction
+
+### vardhan23v/openscrape
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 6
+- Raw: #1075
+- URL: https://github.com/vardhan23v/openscrape
+- Description: OpenScrape — free, open-source MCP web scraping server for AI agents (ChatGPT, Claude, Cursor). HTTP-first scraping, crawling, sitemap, structured extraction & screenshots via local Playwright. No API keys, stateless, self-hosted.
+- Why: compound web crawling/extraction fit, structured extraction, web scraping
