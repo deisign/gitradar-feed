@@ -1,6 +1,6 @@
 {
   "schema": "creative-radar-cards-feed-v1",
-  "generated_at": "2026-12-15T09:37:16.732736+00:00",
+  "generated_at": "2026-12-15T09:38:11.070887+00:00",
   "count": 1407,
   "buckets": {
     "AI Agents / Local-first": 3,
@@ -109,6 +109,6 @@
     "Web Data / Platform Discovery": 2,
     "Web Intelligence / SEO & AI Visibility": 18
   },
-  "sha256": "6b51778173d03d0ad22034453635334a058e6c912ac48fdbe67b54335de3cde4",
+  "sha256": "3861d13c5bcfe9e2d70f80a29738f00855548a254368769e65cc3feb250d6e05",
   "feed": "cards.jsonl"
 }

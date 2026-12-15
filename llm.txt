@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-15T11:37:17
+Generated: 2026-12-15T11:38:11
 Date: 2026-12-15
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -20090,7 +20090,7 @@ SCORE: 18
 STARS: 3921
 
 WHAT:
-Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. Update 2026-12-15 (v4.0.0): 57 deterministic static rules, no model; JSON/SARIF, record/check, review-only and CI. The author's evaluations are not independent, and a static detector cannot validate runtime.
 
 Источник: [README.md](https://github.com/erkamyaman/unslop-anything/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
 
@@ -25170,7 +25170,7 @@ SCORE: —
 STARS: 8379
 
 WHAT:
-vLLM-Omni — a vLLM-project framework for efficient inference of omni-modal models (text, image, audio, video). Docs: https://docs.vllm.ai/projects/vllm-omni/.
+vLLM-Omni — a vLLM-project framework for efficient inference of omni-modal models (text, image, audio, video). Docs: https://docs.vllm.ai/projects/vllm-omni/. Update 2026-12-15: release v0.34.0 (aligned with vLLM, requires Model Runner V2); hardware compatibility with specific models not proven.
 
 FIT:
 #52 A: candidate inference layer for ModelFit (#43), Media Factory and Lancelot. Runtime compatibility on our hardware is not proven; Camelot's 6 GB is not assumed to be enough.
