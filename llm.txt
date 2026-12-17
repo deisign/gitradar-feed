@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-17T12:17:05
+Generated: 2026-12-17T15:28:47
 Date: 2026-12-17
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,7 +8,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1461
+- Total curated cards: 1460
 - Buckets: 105
 
 ## Bucket summary
@@ -59,7 +59,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Infrastructure / Software Distribution: 1
 - Interactive Reports / Data Apps: 14
 - Knowledge / Mind Mapping: 1
-- Lancelot / Agent Infrastructure: 232
+- Lancelot / Agent Infrastructure: 231
 - Learning / Agent Harness: 1
 - LLM Engineering / RAG & Retrieval: 6
 - LLM Engineering / Reasoning & Evals: 11
@@ -7268,16 +7268,24 @@ SCORE: 35
 STARS: 930
 
 WHAT:
-Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket tr...
+Open-source AI agent firewall, который ставится между агентом и внешней сетью. Инспектирует mediated HTTP, WebSocket, MCP и A2A traffic на secret exfiltration, prompt injection, SSRF, tool poisoning и опасные цепочки вызовов. Помимо allow/block решений умеет выпускать криптографически подписанные action receipts и строить offline evidence report.
 
 FIT:
-—
+Закрывает другой уровень, чем MCPProxy: не выбор инструмента, а фактический egress агента. Для Lancelot особенно ценны signed receipts, потому что дают evidence вне собственного agent transcript. Связка Lancelot session log + MCP activity + Pipelock receipts может дать нормальный reconstructable audit trail.
 
 PROJECT:
-—
+Lancelot / Agent Infrastructure · egress security · verifiable audit · network boundary.
 
 NEXT:
-Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+Не ставить сразу в рабочий контур. Сначала запустить community demo в отдельной среде, проверить создание и offline verification signed receipts. После этого протестировать audit mode на тестовом агенте и посмотреть, какие реальные действия остаются вне mediated boundary.
+
+LANCELOT:
+Score: 10/10
+Tier: HIGH
+Tags: security, network, mcp, observability, audit
+
+USE FOR LANCELOT:
+Рассматривать как внешний security/evidence boundary после Lancelot и его tool layer. Главный pattern — решение о сетевом действии фиксируется и подписывается компонентом вне agent runtime. Использовать этот подход для доказуемого журнала outbound actions и eventual Bridge → Camelot.
 
 ---
 
@@ -18832,7 +18840,7 @@ NEXT:
 
 ## BUCKET: Lancelot / Agent Infrastructure
 
-Cards: 232
+Cards: 231
 
 ### 6maple/mcp-for-chatgpt-web-tunnel
 
@@ -20459,27 +20467,6 @@ NEXT:
 
 ---
 
-### Dicklesworthstone/meta_skill
-
-URL: https://github.com/Dicklesworthstone/meta_skill
-VERDICT: KEEP
-SCORE: 18
-STARS: 206
-
-WHAT:
-Local-first skill management platform for AI coding agents: dual SQLite+Git persistence, semantic search, bandit-optimized suggestions, and MCP integration
-
-FIT:
-—
-
-PROJECT:
-—
-
-NEXT:
-Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только при сохранении отдельной архитектурной роли.
-
----
-
 ### different-ai/openwork
 
 URL: https://github.com/different-ai/openwork
@@ -20837,29 +20824,6 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только при сохранении отдельной архитектурной роли.
-
----
-
-### freeknet/agentic-inbox
-
-URL: https://github.com/freeknet/agentic-inbox
-VERDICT: KEEP
-SCORE: 35
-STARS: 0
-
-WHAT:
-Single-user webmail on Cloudflare Workers: Resend delivery, Durable Object storage, an AI drafting agent, an MCP server and an installable PWA.
-
-Источник: [README.md](https://github.com/freeknet/agentic-inbox/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
-
-FIT:
-Fork cloudflare/agentic-inbox: DO SQLite FTS5, R2, Resend, Access; сравнить с upstream, квоты не гарантируют бесплатность.
-
-PROJECT:
-Lancelot / Cloudflare.
-
-NEXT:
-Сопоставить fork с cloudflare/agentic-inbox: очередь, лимиты и контроль отправки.
 
 ---
 
@@ -22256,35 +22220,6 @@ PROJECT:
 
 NEXT:
 Extract identity/session/context-budget semantics and compare with the existing Lancelot model.
-
----
-
-### luckyPipewrench/pipelock
-
-URL: https://github.com/luckyPipewrench/pipelock
-VERDICT: KEEP
-SCORE: 35
-STARS: 786
-
-WHAT:
-Open-source AI agent firewall, который ставится между агентом и внешней сетью. Инспектирует mediated HTTP, WebSocket, MCP и A2A traffic на secret exfiltration, prompt injection, SSRF, tool poisoning и опасные цепочки вызовов. Помимо allow/block решений умеет выпускать криптографически подписанные action receipts и строить offline evidence report.
-
-FIT:
-Закрывает другой уровень, чем MCPProxy: не выбор инструмента, а фактический egress агента. Для Lancelot особенно ценны signed receipts, потому что дают evidence вне собственного agent transcript. Связка Lancelot session log + MCP activity + Pipelock receipts может дать нормальный reconstructable audit trail.
-
-PROJECT:
-Lancelot / Agent Infrastructure · egress security · verifiable audit · network boundary.
-
-NEXT:
-Не ставить сразу в рабочий контур. Сначала запустить community demo в отдельной среде, проверить создание и offline verification signed receipts. После этого протестировать audit mode на тестовом агенте и посмотреть, какие реальные действия остаются вне mediated boundary.
-
-LANCELOT:
-Score: 10/10
-Tier: HIGH
-Tags: security, network, mcp, observability, audit
-
-USE FOR LANCELOT:
-Рассматривать как внешний security/evidence boundary после Lancelot и его tool layer. Главный pattern — решение о сетевом действии фиксируется и подписывается компонентом вне agent runtime. Использовать этот подход для доказуемого журнала outbound actions и eventual Bridge → Camelot.
 
 ---
 
@@ -25121,6 +25056,50 @@ PROJECT:
 
 NEXT:
 WATCH; использовать identity/PR/approval architecture как reference, не переносить production Git hosting на настолько молодой проект.
+
+---
+
+### Dicklesworthstone/meta_skill
+
+URL: https://github.com/Dicklesworthstone/meta_skill
+VERDICT: WATCH
+SCORE: 18
+STARS: 206
+
+WHAT:
+**License: MIT with a rider that grants no rights to OpenAI, Anthropic or anyone acting on their behalf, and forbids giving them access. Reference only.** Local-first skill management platform for AI coding agents: dual SQLite+Git persistence, semantic search, bandit-optimized suggestions, and MCP integration
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+Do not install or run it, and do not give its code to our agents. Whether the rider covers agents built on Claude or Codex is an open legal question.
+
+---
+
+### freeknet/agentic-inbox
+
+URL: https://github.com/freeknet/agentic-inbox
+VERDICT: WATCH
+SCORE: 35
+STARS: 0
+
+WHAT:
+**Unavailable: GitHub returns 404 (checked 2026-12-17).** Single-user webmail on Cloudflare Workers: Resend delivery, Durable Object storage, an AI drafting agent, an MCP server and an installable PWA.
+
+Источник: [README.md](https://github.com/freeknet/agentic-inbox/blob/HEAD/README.md). Описание из shortlist; дополнительные выводы — редакционный разбор 30.11.2026.
+
+FIT:
+Fork cloudflare/agentic-inbox: DO SQLite FTS5, R2, Resend, Access; сравнить с upstream, квоты не гарантируют бесплатность.
+
+PROJECT:
+Lancelot / Cloudflare.
+
+NEXT:
+Use the upstream `cloudflare/agentic-inbox` instead. Check once more whether this fork returns; otherwise keep the card as history.
 
 ---
 
@@ -32729,49 +32708,6 @@ NEXT:
 
 ---
 
-### Dicklesworthstone/coding_agent_session_search
-
-URL: https://github.com/Dicklesworthstone/coding_agent_session_search
-VERDICT: KEEP
-SCORE: 62
-STARS: 1197
-
-WHAT:
-Локальный индекс истории Codex, Claude Code, Gemini, Cursor, ChatGPT, Aider и других: SQLite как source of truth, lexical mandatory path, optional semantic/hybrid, robot mode и citations к исходным session records.
-
-FIT:
-Полезен как архивная память: когда condensed memory говорит «мы это решали», CASS может найти исходную сессию и доказательство того, что реально происходило.
-
-PROJECT:
-**Проект:** Agent Work History / Local Search  
-**Роль:** unified searchable archive of coding-agent sessions
-
-NEXT:
-TRY на Circus на ограниченном наборе histories; проверить storage growth, search quality и evidence packs.
-
----
-
-### Dicklesworthstone/frankensearch
-
-URL: https://github.com/Dicklesworthstone/frankensearch
-VERDICT: KEEP
-SCORE: 18
-STARS: 87
-
-WHAT:
-Two-tier hybrid search for Rust: sub-millisecond initial results via potion-128M, quality-refined rankings in 150ms via MiniLM-L6-v2. Combines lexical (Tantivy BM25) and semantic (vector cosine) search with Reciprocal Rank Fusion. Progressive iterator API, f16 SIMD vector index, feature-gated compilation.
-
-FIT:
-—
-
-PROJECT:
-—
-
-NEXT:
-Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
-
----
-
 ### giancarloerra/SocratiCode
 
 URL: https://github.com/giancarloerra/SocratiCode
@@ -33545,6 +33481,49 @@ Read the benchmark harness. Compare with pgvector on a synthetic corpus only aft
 
 ---
 
+### Dicklesworthstone/coding_agent_session_search
+
+URL: https://github.com/Dicklesworthstone/coding_agent_session_search
+VERDICT: WATCH
+SCORE: 62
+STARS: 1197
+
+WHAT:
+**License: MIT with a rider that grants no rights to OpenAI, Anthropic or anyone acting on their behalf, and forbids giving them access. Reference only.** Локальный индекс истории Codex, Claude Code, Gemini, Cursor, ChatGPT, Aider и других: SQLite как source of truth, lexical mandatory path, optional semantic/hybrid, robot mode и citations к исходным session records.
+
+FIT:
+Полезен как архивная память: когда condensed memory говорит «мы это решали», CASS может найти исходную сессию и доказательство того, что реально происходило.
+
+PROJECT:
+**Проект:** Agent Work History / Local Search  
+**Роль:** unified searchable archive of coding-agent sessions
+
+NEXT:
+Do not install or run it, and do not give its code to our agents. Whether the rider covers agents built on Claude or Codex is an open legal question.
+
+---
+
+### Dicklesworthstone/frankensearch
+
+URL: https://github.com/Dicklesworthstone/frankensearch
+VERDICT: WATCH
+SCORE: 18
+STARS: 87
+
+WHAT:
+**License: MIT with a rider that grants no rights to OpenAI, Anthropic or anyone acting on their behalf, and forbids giving them access. Reference only.** Two-tier hybrid search for Rust: sub-millisecond initial results via potion-128M, quality-refined rankings in 150ms via MiniLM-L6-v2. Combines lexical (Tantivy BM25) and semantic (vector cosine) search with Reciprocal Rank Fusion. Progressive iterator API, f16 SIMD vector index, feature-gated compilation.
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+Do not install or run it, and do not give its code to our agents. Whether the rider covers agents built on Claude or Codex is an open legal question.
+
+---
+
 ### KnockOutEZ/wigolo
 
 URL: https://github.com/KnockOutEZ/wigolo
@@ -34131,27 +34110,6 @@ Noosphere / Camelot.
 
 NEXT:
 Выбрать одну модель с подходящими языками и лицензией; измерить RTF и качество RU/UA.
-
----
-
-### Dicklesworthstone/franken_tts
-
-URL: https://github.com/Dicklesworthstone/franken_tts
-VERDICT: KEEP
-SCORE: 18
-STARS: 47
-
-WHAT:
-Pure-Rust CPU-only runtime for Qwen3-TTS zero-shot voice cloning without Python, ML framework or GPU at inference.
-
-FIT:
-—
-
-PROJECT:
-—
-
-NEXT:
-Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
 
 ---
 
@@ -34936,6 +34894,27 @@ Speech / voice / media.
 
 NEXT:
 **TRY + COMPARE** — сравнить с ближайшими существующими карточками и брать в работу только при явном выигрыше по нашему сценарию.
+
+---
+
+### Dicklesworthstone/franken_tts
+
+URL: https://github.com/Dicklesworthstone/franken_tts
+VERDICT: WATCH
+SCORE: 18
+STARS: 47
+
+WHAT:
+**License: MIT with a rider that grants no rights to OpenAI, Anthropic or anyone acting on their behalf, and forbids giving them access. Reference only.** Pure-Rust CPU-only runtime for Qwen3-TTS zero-shot voice cloning without Python, ML framework or GPU at inference.
+
+FIT:
+—
+
+PROJECT:
+—
+
+NEXT:
+Do not install or run it, and do not give its code to our agents. Whether the rider covers agents built on Claude or Codex is an open legal question.
 
 ---
 

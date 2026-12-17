@@ -1,7 +1,7 @@
 {
   "schema": "creative-radar-cards-feed-v1",
-  "generated_at": "2026-12-17T10:17:04.815974+00:00",
-  "count": 1461,
+  "generated_at": "2026-12-17T13:28:47.319066+00:00",
+  "count": 1460,
   "buckets": {
     "AI Agents / Local-first": 3,
     "AI Infrastructure / Identity & Access": 1,
@@ -51,7 +51,7 @@
     "Knowledge / Mind Mapping": 1,
     "LLM Engineering / RAG & Retrieval": 6,
     "LLM Engineering / Reasoning & Evals": 11,
-    "Lancelot / Agent Infrastructure": 232,
+    "Lancelot / Agent Infrastructure": 231,
     "Learning / Agent Harness": 1,
     "Local AI / Desktop Assistant": 3,
     "Local AI / Edge Inference": 5,
@@ -109,6 +109,6 @@
     "Web Data / Platform Discovery": 2,
     "Web Intelligence / SEO & AI Visibility": 19
   },
-  "sha256": "3eb77723a9875c6e688e8ae6f3e647a4daadb6d588852b4ab20ce3bcb0c8f714",
+  "sha256": "a9aed451fed807446433b4cc86be9b805de312adf73f4b964544d094c25666a2",
   "feed": "cards.jsonl"
 }
