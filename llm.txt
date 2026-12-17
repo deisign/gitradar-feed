@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-17T09:15:01
+Generated: 2026-12-17T12:17:05
 Date: 2026-12-17
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,7 +8,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1451
+- Total curated cards: 1461
 - Buckets: 105
 
 ## Bucket summary
@@ -20,7 +20,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Agent Infrastructure / Credentials: 2
 - Agent Infrastructure / Personal AI: 3
 - Agent Memory / Context: 120
-- Agent Reliability / Evals & Production: 47
+- Agent Reliability / Evals & Production: 49
 - Agent Security / Governance: 92
 - AI Agents / Local-first: 3
 - AI Infrastructure / Identity & Access: 1
@@ -38,17 +38,17 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Creative / Video Editing: 3
 - CRM / Relationship Intelligence: 2
 - Design / Agent QA: 1
-- Design / Image Editing: 20
+- Design / Image Editing: 21
 - Design Systems / Visual QA: 52
 - Development / Architecture QA: 1
 - Development / Design Review: 1
-- Development / Performance Engineering: 2
+- Development / Performance Engineering: 3
 - Development / Release QA: 1
-- Development / Skill Management: 3
+- Development / Skill Management: 4
 - Development / Verification: 5
-- Device Control / Capture: 13
+- Device Control / Capture: 15
 - Device Integration / Local-First Systems: 2
-- Document Parsing / Ingestion: 29
+- Document Parsing / Ingestion: 30
 - Editorial / Writing QA: 1
 - Font Creation / Typography Tools: 20
 - Full-Song AI / Suno Alternatives: 15
@@ -59,7 +59,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Infrastructure / Software Distribution: 1
 - Interactive Reports / Data Apps: 14
 - Knowledge / Mind Mapping: 1
-- Lancelot / Agent Infrastructure: 231
+- Lancelot / Agent Infrastructure: 232
 - Learning / Agent Harness: 1
 - LLM Engineering / RAG & Retrieval: 6
 - LLM Engineering / Reasoning & Evals: 11
@@ -100,7 +100,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Research / Transcription: 3
 - Research Infrastructure / Search: 3
 - Reverse Engineering / Binary Analysis: 28
-- Search / Retrieval Engineering: 50
+- Search / Retrieval Engineering: 51
 - Security / AI Evaluation: 3
 - Security / Learning: 1
 - Security / Learning & Discovery Sources: 2
@@ -3364,7 +3364,7 @@ Study MCP permissions and the edition boundary before any pilot.
 
 ## BUCKET: Agent Reliability / Evals & Production
 
-Cards: 47
+Cards: 49
 
 ### Adi15Jain/cf_ai_next_doctor
 
@@ -4310,6 +4310,27 @@ AUDIT of credential reads before any install (Loki).
 
 ---
 
+### chirpz-ai/pandaprobe
+
+URL: https://github.com/chirpz-ai/pandaprobe
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 1702
+
+WHAT:
+PandaProbe records agent traces (model calls, tools, errors, latency, usage), scores traces and sessions, and with Reflect turns failures into proposed rules. Python and TypeScript SDKs; the self-hosted stack is FastAPI, Celery, PostgreSQL, Redis and Next.js. The core is AGPL-3.0-only, with a commercial license available. Loki's source review found authentication off in the default Docker Compose setup and no secret redaction in the backend.
+
+FIT:
+The path from a recorded failure to a tested rule is worth comparing with how we write rules by hand.
+
+PROJECT:
+Agent observability, TOKEN-ECONOMY, Harness Fabrique.
+
+NEXT:
+Study the trace and evaluation model. Synthetic traces only; no automatic rule promotion (#6/7798671621).
+
+---
+
 ### HKUDS/AgentPilot
 
 URL: https://github.com/HKUDS/AgentPilot
@@ -4328,6 +4349,27 @@ Harness Fabrique (#44), Skill Fabrique.
 
 NEXT:
 Study at the pinned commit; tests only on held-out tasks with fixed weights.
+
+---
+
+### Leonxlnx/unlazy
+
+URL: https://github.com/Leonxlnx/unlazy
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 4681
+
+WHAT:
+unlazy is an agent skill with Node scripts. Work starts from a list of acceptance gates; each names a command and its expected output, and passes only if the command exits 0 and the output matches. Approval is tied to the exact command. The README says approval is not a sandbox and that anyone who can edit the ledger can forge evidence. The source targets 2.1.0, which has no tag, so pin a commit. MIT.
+
+FIT:
+It addresses a real weakness of ours: an agent reporting "done" without a check anyone can repeat.
+
+PROJECT:
+Telegraph acceptance standard, QA, Harness Fabrique.
+
+NEXT:
+Run a bounded pilot on a synthetic fixture with our own minimal ledger. Loki holds import of the full skill; no global hooks and no agent-side `--approve` (#6/7800800987).
 
 ---
 
@@ -10167,7 +10209,7 @@ Run read-only critique against existing screens; compare proposed edits to our d
 
 ## BUCKET: Design / Image Editing
 
-Cards: 20
+Cards: 21
 
 ### amigo-labs/amigo-pincel
 
@@ -10576,6 +10618,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### juansebsol/re-pixel
+
+URL: https://github.com/juansebsol/re-pixel
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 1279
+
+WHAT:
+RePixel is a Rust desktop app and CLI for upscaling and restoring images locally, with batch processing. Code is MIT or Apache-2.0. No weights are bundled: each model is downloaded from its publisher under its own terms, such as CC-BY-4.0 for Photo and CC-BY-SA-4.0 for Text, and some training data sources are unreviewed. Linux builds are previews. **The Fine detail model is generative: it draws detail the original never had.**
+
+FIT:
+Batch upscaling without a cloud service, with a clear record of model licenses.
+
+PROJECT:
+Media Factory, image preparation for print and web.
+
+NEXT:
+Try General or Text on our own images after approval. Never use Fine detail on evidence, documents or news photos; label generative results.
 
 ---
 
@@ -12993,7 +13056,28 @@ NEXT:
 
 ## BUCKET: Development / Performance Engineering
 
-Cards: 2
+Cards: 3
+
+### 0xtlt/forge
+
+URL: https://github.com/0xtlt/forge
+VERDICT: KEEP
+SCORE: —
+STARS: 588
+
+WHAT:
+Forge is a code generation backend for `rustc` that replaces LLVM, plus a CLI that wraps Cargo. Compiled crates go into a shared local store, with an optional S3-compatible remote cache. Prebuilt for Linux x86-64 and arm64 and Apple Silicon; Windows is experimental. Author-reported: binaries 20–52% smaller and run time 21–28% lower than LLVM on headline benchmarks; not reproduced. The repository dates from 2026-11-14. MIT or Apache-2.0.
+
+FIT:
+Several tools we follow are written in Rust, and our hosts have little memory and disk for repeated builds.
+
+PROJECT:
+Build tooling on Circus and Mercury.
+
+NEXT:
+Try on a small open-source crate in isolation after approval. Compare with plain Cargo; no release builds with a compiler this young.
+
+---
 
 ### EL4CTEO/fast-anything
 
@@ -13066,7 +13150,28 @@ NEXT:
 
 ## BUCKET: Development / Skill Management
 
-Cards: 3
+Cards: 4
+
+### actionbook/rust-skills
+
+URL: https://github.com/actionbook/rust-skills
+VERDICT: KEEP
+SCORE: —
+STARS: 1863
+
+WHAT:
+Rust Skills is a set of skills and a Claude Code plugin for Rust work. It asks an agent to trace a compiler error back to the design and the domain before fixing it. **The README says MIT and links to a LICENSE file that does not exist, and GitHub detects no license**, so this card is a reference only. In plugin mode a hook adds instructions to almost every prompt, about 850 tokens by Loki's estimate.
+
+FIT:
+The layered questions, from error to design to domain, are a useful idea for our own skills.
+
+PROJECT:
+Skill Fabrique, reference only.
+
+NEXT:
+Read only. No import or copying until the author adds a license. No hooks.
+
+---
 
 ### mohanharsh33/cli-forge-skills
 
@@ -13246,7 +13351,7 @@ STUDY the method; no runs.
 
 ## BUCKET: Device Control / Capture
 
-Cards: 13
+Cards: 15
 
 ### bk138/droidVNC-NG
 
@@ -13485,6 +13590,48 @@ NEXT:
 
 ---
 
+### elreco/opendive
+
+URL: https://github.com/elreco/opendive
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 38
+
+WHAT:
+OpenDive is an Electron desktop agent for Windows, macOS and Linux. It reads a window, clicks, types and moves between apps, with simple commands handled locally. Longer tasks use ChatGPT through Codex, Gemini Live, or Ollama with Whisper offline. A simulation mode shows proposed actions without running them, though it can still send data to a provider. GitHub Windows builds are unsigned. MIT. Other projects share the name; this card is for `elreco/opendive`. The repository dates from 2026-12-16.
+
+FIT:
+Simulation and review of steps before input are useful patterns for any desktop agent.
+
+PROJECT:
+COMPUTER-USE-001, comparison with DeskDive and Freefall.
+
+NEXT:
+Study the permission and simulation design. Only a VM with a synthetic desktop and local models; no real screen or microphone (#6/7798671621).
+
+---
+
+### lymvista/DeskDive
+
+URL: https://github.com/lymvista/DeskDive
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 1702
+
+WHAT:
+DeskDive is a native Rust desktop agent of about 17 MB for Linux, macOS and Windows. Any compatible model, including local Ollama, can drive it, or a coding agent can use it through `deskdive mcp`. It has a confirmation step for destructive actions and pauses when a person takes the mouse. Speed figures are the author's. The repository dates from 2026-12-15. MIT or Apache-2.0. Loki's source review found that an agent can resume a session a person has stopped, and that coordinate clicks never reach the confirmation step.
+
+FIT:
+A small local binary with MCP is a practical candidate for desktop work, once its stop control can be trusted.
+
+PROJECT:
+COMPUTER-USE-001, comparison with OpenDive and Freefall.
+
+NEXT:
+Phase A belongs to Tycho: a nested display on Argus under Loki's conditions C1–C7 (#6/7800249225). No real desktop session.
+
+---
+
 ### walidboulanouar/freefall
 
 URL: https://github.com/walidboulanouar/freefall
@@ -13575,7 +13722,7 @@ Docs only; synthetic events only, no household telemetry.
 
 ## BUCKET: Document Parsing / Ingestion
 
-Cards: 29
+Cards: 30
 
 ### arpitpatel25/ReadAnyDoc
 
@@ -14199,6 +14346,27 @@ Document ETL.
 
 NEXT:
 Measure classification accuracy on the #39 corpus.
+
+---
+
+### gogoymh/ontology-anything
+
+URL: https://github.com/gogoymh/ontology-anything
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 1130
+
+WHAT:
+Ontology Anything is a Rust CLI and HTTP/gRPC service that turns documents, tables, mail, code, images, audio and video into entities and relations. Tables and other structured files are read without a model. A fact proposed by a model is kept only if its quote is found in the source; the rest goes to `held` with a reason. Exports property graph, JSON-LD, Turtle and Neo4j CSV. Accuracy figures are the author's. Apache-2.0. **A matching quote or schema shows where a fact came from, not that it is true.**
+
+FIT:
+The `held` list and per-fact provenance fit our rule that a claim without a source is not evidence.
+
+PROJECT:
+Document ETL, ICR evidence, knowledge graph.
+
+NEXT:
+Try `--offline` on synthetic files after approval. Compare the fact format with the ICR evidence model.
 
 ---
 
@@ -18664,7 +18832,7 @@ NEXT:
 
 ## BUCKET: Lancelot / Agent Infrastructure
 
-Cards: 231
+Cards: 232
 
 ### 6maple/mcp-for-chatgpt-web-tunnel
 
@@ -24889,6 +25057,27 @@ PROJECT:
 
 NEXT:
 TRY на Camelot: isolated container, persistent `/a0/usr`, без host access/home mounts/prod secrets; test project → browser/docs/git/read-only MCP/subagent/Time Travel; host connector только потом.
+
+---
+
+### allswebtech/hoprig
+
+URL: https://github.com/allswebtech/hoprig
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 1003
+
+WHAT:
+Hoprig installs and maintains Claude Code and OpenCode on several computers, syncs projects, rules and memory through GitHub, and shows all sessions in one dashboard that also works on a phone. Apache-2.0. Loki's source review found that a root install grants passwordless sudo, updates from `main` run every six hours by default, and subscription tokens sit in a plain `.env` file.
+
+FIT:
+One view of sessions on several hosts is close to what we do by hand across Circus, Argus and Mercury.
+
+PROJECT:
+Andalusia session management, mobile control.
+
+NEXT:
+Study the session and sync design. No install on our hosts. Rotating subscriptions at usage limits and bypassing permissions are ruled out (#6/7798671621).
 
 ---
 
@@ -32319,7 +32508,7 @@ NEXT:
 
 ## BUCKET: Search / Retrieval Engineering
 
-Cards: 50
+Cards: 51
 
 ### ai3inc/opentoolsearch
 
@@ -33353,6 +33542,27 @@ Search on Circus and Argus, retrieval comparison.
 
 NEXT:
 Read the benchmark harness. Compare with pgvector on a synthetic corpus only after approval.
+
+---
+
+### KnockOutEZ/wigolo
+
+URL: https://github.com/KnockOutEZ/wigolo
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 5698
+
+WHAT:
+wigolo gives an agent search, fetch, crawl, extract and cache through MCP, REST or an SDK. The core tools need no API keys; `research` and `agent` need an LLM, which can be local Ollama. Results carry an excerpt with its exact position in the source and a citation ID. Setup downloads a browser and models, about 1.5 GB. AGPL-3.0; the author asks companies to take a commercial license or sponsor. Public beta.
+
+FIT:
+Excerpts tied to a position in the source are what our research dossiers need, with no bill per query.
+
+PROJECT:
+Research tools, ICR evidence retrieval.
+
+NEXT:
+Try only in a sandbox behind an egress proxy: stdio mode, pinned version, no `use_auth`, no `watch`, a separate data directory. Loki holds browser mode (#6/7798671621).
 
 ---
 
