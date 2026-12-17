@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-17T08:28:56
+Generated: 2026-12-17T09:15:01
 Date: 2026-12-17
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,7 +8,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1421
+- Total curated cards: 1451
 - Buckets: 105
 
 ## Bucket summary
@@ -19,9 +19,9 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Agent Infrastructure / Communications: 4
 - Agent Infrastructure / Credentials: 2
 - Agent Infrastructure / Personal AI: 3
-- Agent Memory / Context: 110
-- Agent Reliability / Evals & Production: 46
-- Agent Security / Governance: 90
+- Agent Memory / Context: 120
+- Agent Reliability / Evals & Production: 47
+- Agent Security / Governance: 92
 - AI Agents / Local-first: 3
 - AI Infrastructure / Identity & Access: 1
 - AI Infrastructure / Local Inference: 2
@@ -48,7 +48,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Development / Verification: 5
 - Device Control / Capture: 13
 - Device Integration / Local-First Systems: 2
-- Document Parsing / Ingestion: 28
+- Document Parsing / Ingestion: 29
 - Editorial / Writing QA: 1
 - Font Creation / Typography Tools: 20
 - Full-Song AI / Suno Alternatives: 15
@@ -59,7 +59,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Infrastructure / Software Distribution: 1
 - Interactive Reports / Data Apps: 14
 - Knowledge / Mind Mapping: 1
-- Lancelot / Agent Infrastructure: 225
+- Lancelot / Agent Infrastructure: 231
 - Learning / Agent Harness: 1
 - LLM Engineering / RAG & Retrieval: 6
 - LLM Engineering / Reasoning & Evals: 11
@@ -85,7 +85,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - OSINT / Collection & Crawling: 2
 - OSINT / Field Tooling: 2
 - OSINT / GEOINT & Image Forensics: 2
-- OSINT / Investigations: 39
+- OSINT / Investigations: 40
 - Personal Analytics / Local-first: 1
 - Personal Knowledge / Capture: 4
 - Personal Knowledge / Reading: 1
@@ -100,7 +100,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Research / Transcription: 3
 - Research Infrastructure / Search: 3
 - Reverse Engineering / Binary Analysis: 28
-- Search / Retrieval Engineering: 45
+- Search / Retrieval Engineering: 50
 - Security / AI Evaluation: 3
 - Security / Learning: 1
 - Security / Learning & Discovery Sources: 2
@@ -109,15 +109,15 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Speech / TTS & Voice: 47
 - System Architecture / Engineering Patterns: 45
 - Telegram Bots / Automation: 3
-- Video Production / Editing: 116
+- Video Production / Editing: 117
 - Video Production / Enhancement: 1
 - Video Production / Rendering: 3
 - Visual Systems / Data Storytelling: 1
 - Visual Systems / Media Factory: 3
 - Voice / Speech AI: 1
-- Web Data / Crawling & Extraction: 19
+- Web Data / Crawling & Extraction: 21
 - Web Data / Platform Discovery: 2
-- Web Intelligence / SEO & AI Visibility: 18
+- Web Intelligence / SEO & AI Visibility: 19
 
 ## Today's run
 
@@ -658,7 +658,7 @@ Read-only study; isolated test only.
 
 ## BUCKET: Agent Memory / Context
 
-Cards: 110
+Cards: 120
 
 ### 23skdu/longbow
 
@@ -978,6 +978,27 @@ PROJECT:
 
 NEXT:
 TRY a real Claude Code → Codex handoff on one project and measure recall quality, context size, latency and stale-decision handling.
+
+---
+
+### CoMemor/CoMemor
+
+URL: https://github.com/CoMemor/CoMemor
+VERDICT: KEEP
+SCORE: —
+STARS: 90
+
+WHAT:
+CoMemor remembers what failed and what fixed it within one repository. Records are an append-only JSONL file; matching uses an exact fingerprint, then full-text search, so every match can be explained. Confidence counts only explicitly reported results. Suspicious records are quarantined, and the server never runs commands. The README states no telemetry. GPL-3.0-only.
+
+FIT:
+Explainable matching and a quarantine for poisoned memory are rare in this category.
+
+PROJECT:
+Agent memory comparison, agent security.
+
+NEXT:
+Keep; read the threat model.
 
 ---
 
@@ -2538,6 +2559,27 @@ NEXT:
 
 ---
 
+### Tech0001/orrery
+
+URL: https://github.com/Tech0001/orrery
+VERDICT: KEEP
+SCORE: —
+STARS: 31
+
+WHAT:
+Orrery gives an agent one memory across sessions, models, tools and machines: every message plus a tree of summaries above them, with lookup of the originals. Supports pi, Claude Code, Codex, OpenCode and others. Summaries use a provider account, API key or local model. Sync to your own server is encrypted before sending. Access between agents is off by default. MIT.
+
+FIT:
+Memory tied to the agent rather than the session or tool suits long-lived named agents.
+
+PROJECT:
+Agent memory comparison, ANDALUSIA PI HARNESS.
+
+NEXT:
+Keep for comparison.
+
+---
+
 ### TencentCloud/TencentDB-Agent-Memory
 
 URL: https://github.com/TencentCloud/TencentDB-Agent-Memory
@@ -2977,6 +3019,27 @@ NEXT:
 
 ---
 
+### ZenSystemAI/Zengram
+
+URL: https://github.com/ZenSystemAI/Zengram
+VERDICT: KEEP
+SCORE: —
+STARS: 64
+
+WHAT:
+Zengram is a memory server for agents on different machines. Events are immutable, newer facts replace older ones by key, and statuses and decisions have their own rules. Everything is in one PostgreSQL with pgvector; search fuses vectors, full text and an optional entity graph. The reranker gain quoted in the README comes from the author's private corpus. MIT.
+
+FIT:
+Separate rules for events, facts and decisions are a useful data model on a database we already run.
+
+PROJECT:
+Agent memory comparison.
+
+NEXT:
+Keep. Any network deployment needs an access review.
+
+---
+
 ### Zer0Qing/Muse
 
 URL: https://github.com/Zer0Qing/Muse
@@ -3016,6 +3079,48 @@ Project Brain (#41), Diderot, Lancelot (#20).
 
 NEXT:
 Read the code only. **Do not run the installer or the explorer** on real data or a network; no installs.
+
+---
+
+### alex09x/kyb
+
+URL: https://github.com/alex09x/kyb
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 60
+
+WHAT:
+KYB is a knowledge base and incident tracker for several agents on several machines. Git is the only store: one markdown file per entry, one commit per change. Search combines BM25 with local CPU embeddings and covers historical versions. Closed incidents and tasks are archived but stay searchable. CLI, HTTP API, MCP and a web UI. Rust, MIT.
+
+FIT:
+Very close to our host passports and incident notes: plain files, full history, no database.
+
+PROJECT:
+Andalusia operations memory, Loki.
+
+NEXT:
+Study the entry format and archiving rules; first candidate if a shared operations memory is approved.
+
+---
+
+### andyed/session-cartographer
+
+URL: https://github.com/andyed/session-cartographer
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 14
+
+WHAT:
+Session Cartographer makes Claude Code, Codex and Google Antigravity sessions searchable together; a read-only adapter adds Hermes. Keyword recall needs neither an LLM nor a server; semantic search and the Explorer are optional. Skills cover recalling earlier reasoning, wrapping up a session and seeing what parallel sessions changed. History stays on the machine by default. MIT.
+
+FIT:
+Recovering why a decision was made in an earlier session, across different agents.
+
+PROJECT:
+Agent work on Circus and Mercury.
+
+NEXT:
+Try keyword recall on a copy of synthetic sessions. Review the hooks first: transcripts may contain secrets.
 
 ---
 
@@ -3088,6 +3193,48 @@ Read the code; install only via #58 after Loki.
 
 ---
 
+### ChrystianSchutz/ThreadShelf
+
+URL: https://github.com/ChrystianSchutz/ThreadShelf
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 26
+
+WHAT:
+ThreadShelf imports conversations from ChatGPT, Claude, AI Studio, Grok, OpenRouter, LM Studio, Codex and Claude Code, then searches them by meaning or exact text and reopens the full thread. Parsing, embeddings and storage (LanceDB) are local, with a web UI, CLI, HTTP API and MCP. Continuing a chat through OpenRouter sends the context off the device and is labelled as such. The only official sources are GitHub and npm; the author warns about fake installers. MIT.
+
+FIT:
+Decisions are scattered over chats in several services, and this finds them without another cloud.
+
+PROJECT:
+Personal knowledge search, PERSONAL-INTELLIGENCE-001.
+
+NEXT:
+Try with the synthetic data first. Importing real exports is the owner's decision.
+
+---
+
+### hermes-labs-ai/fidelis
+
+URL: https://github.com/hermes-labs-ai/fidelis
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 26
+
+WHAT:
+Fidelis stores notes locally and returns the original passage with a record ID rather than a summary. Corrections are dated and linked, so the earlier wording can be recovered. It needs Python 3.10+ and Ollama for embeddings on macOS or Ubuntu; a persistent install adds a user service. Connects to Codex, Claude Code and Gemini CLI. Apache-2.0.
+
+FIT:
+Exact wording and a visible chain of corrections matter more to us than a smooth summary.
+
+PROJECT:
+Agent memory comparison, evidence handling.
+
+NEXT:
+Try the disposable demo after approval. No persistent service.
+
+---
+
 ### HKUDS/TokenWise
 
 URL: https://github.com/HKUDS/TokenWise
@@ -3152,9 +3299,72 @@ DEEP STUDY архитектуры; lab только после понимани�
 
 ---
 
+### swarmclawai/swarmvault
+
+URL: https://github.com/swarmclawai/swarmvault
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 745
+
+WHAT:
+SwarmVault turns documents, code, transcripts and URLs into a markdown wiki and a local graph. Three layers after Karpathy's pattern: immutable raw sources, a generated wiki, and schema. The first run works offline with a heuristic provider and no API keys. It includes graph viewing, candidate review and context packs. MIT.
+
+FIT:
+Immutable sources kept apart from generated pages match how we treat evidence. Compare with the LLM-wiki cards we already have.
+
+PROJECT:
+Knowledge base, agent memory comparison.
+
+NEXT:
+Compare on a synthetic folder after approval. No private notes.
+
+---
+
+### trailhq/Trail-Code
+
+URL: https://github.com/trailhq/Trail-Code
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 11820
+
+WHAT:
+Trail-Code (formerly Graft) gives Claude Code, Cursor, Codex and other agents two things: a locally built code map (functions and callers) and "learnings", readable files with decisions saved from conversations. `trail check` flags a change that contradicts a recorded decision. Author-reported: 46% fewer tool calls over 162 runs and 33 vs 27 of 50 SWE-bench Verified issues; we have not reproduced this. Anonymous usage stats are on by default (opt-out); deep builds send code to the configured LLM provider. MIT.
+
+FIT:
+Recorded decisions shown to an agent before it edits the governed files are close to our decision log and brain.md practice.
+
+PROJECT:
+Agent memory comparison, TOKEN-ECONOMY.
+
+NEXT:
+Read the hook, telemetry and provider paths. No install in working repositories.
+
+---
+
+### zcag/tela
+
+URL: https://github.com/zcag/tela
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 122
+
+WHAT:
+tela is a team wiki with a Go and PostgreSQL backend and live collaborative editing. Pages stay plain markdown. The built-in MCP server has per-tool write permissions, search is full-text with optional pgvector, and Atlas drafts pages from sources. WebDAV sync and zip/PDF export. Open core: the community edition is AGPL-3.0, and a paid hosted version exists.
+
+FIT:
+One knowledge base that people edit in a browser and agents read and write under limited permissions.
+
+PROJECT:
+Shared knowledge base, Noosphere.
+
+NEXT:
+Study MCP permissions and the edition boundary before any pilot.
+
+---
+
 ## BUCKET: Agent Reliability / Evals & Production
 
-Cards: 46
+Cards: 47
 
 ### Adi15Jain/cf_ai_next_doctor
 
@@ -4142,9 +4352,30 @@ NEXT:
 
 ---
 
+### omnirexflora-labs/omnicoreagent
+
+URL: https://github.com/omnirexflora-labs/omnicoreagent
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 254
+
+WHAT:
+OmniCoreAgent is a Python agent runtime. A policy decides on every action (allow, ask a person, refuse), commands run in a sandbox, runs resume after a crash without repeating finished work, and budgets and a full trace are kept. Usable from Python, the CLI or as an HTTP server. Release v0.7.0 (2026-12-16). The breach-containment demo and benchmarks are the author's. MIT.
+
+FIT:
+Approval before an action and no duplicate effects after a crash are our own open questions for unattended agents.
+
+PROJECT:
+Andalusia agent runtime, approval gates.
+
+NEXT:
+Study the policy and recovery design; compare with the current Telegraph approval process.
+
+---
+
 ## BUCKET: Agent Security / Governance
 
-Cards: 90
+Cards: 92
 
 ### 0xNyk/agent-security
 
@@ -7682,6 +7913,27 @@ Study the architecture; no deployment.
 
 ---
 
+### hermes-labs-ai/little-canary
+
+URL: https://github.com/hermes-labs-ai/little-canary
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 47
+
+WHAT:
+Little Canary passes untrusted text to a model without tools or credentials and watches whether its behaviour changes, alongside structural checks. The verdict is PASS, FLAG or BLOCK, with a list of checks that ran, failed or were skipped. The authors publish the test corpora and withdrew an earlier detection rate that did not reproduce. Runs on Ollama. Apache-2.0.
+
+FIT:
+Agents read external pages and posts. The authors' openness about limits is a good sign.
+
+PROJECT:
+RESEARCH-INTEGRITY-001, agent input screening.
+
+NEXT:
+Try on synthetic injections and harmless controls in Ukrainian and Russian. An additional signal, not a replacement for tool limits.
+
+---
+
 ### ilyautov/cordon
 
 URL: https://github.com/ilyautov/cordon
@@ -7809,6 +8061,27 @@ NEXT:
 Сопоставить Aegis artifact/journal/effect model с нашим Lancelot
 execution log. Отдельно проверить, можно ли заимствовать versioned
 event/proof formats без заимствования всего runtime.
+
+---
+
+### therandomsecurityguy/aperture
+
+URL: https://github.com/therandomsecurityguy/aperture
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 185
+
+WHAT:
+Aperture pairs a small sensor for macOS, Linux and Windows with a central server. It shows which agents run, what they can reach, what they did and how risky it was. Policy first reports the decisions it would make; blocking is opt-in by class. Secrets are redacted on the device, and prompt text is not stored in the database. Post-quantum cryptography is an author claim we have not checked. The repository dates from 2026-12-03. BSD-3-Clause.
+
+FIT:
+Observing first and enforcing later is a sensible way to introduce control over several agents.
+
+PROJECT:
+Agent security, Loki.
+
+NEXT:
+Study the event model and projection reports. No sensor on our hosts.
 
 ---
 
@@ -13302,7 +13575,7 @@ Docs only; synthetic events only, no household telemetry.
 
 ## BUCKET: Document Parsing / Ingestion
 
-Cards: 28
+Cards: 29
 
 ### arpitpatel25/ReadAnyDoc
 
@@ -13798,6 +14071,27 @@ Shared document ETL adapter: Vernadsky, ICR/MM, Lancelot, Project Brain.
 
 NEXT:
 Cooper/Tycho/Galileo: benchmark at pinned commit 375c32e34583 on public/synthetic documents only; ground truth for accuracy; no upload of sensitive data to the cloud API.
+
+---
+
+### xusenlin/go-anydoc
+
+URL: https://github.com/xusenlin/go-anydoc
+VERDICT: KEEP
+SCORE: —
+STARS: 8
+
+WHAT:
+Go bindings for anydoc: Word, Excel, PowerPoint, OpenDocument, RTF, EPUB, CSV and text PDF to Markdown. The Rust library is embedded as WebAssembly, so there is no cgo, subprocess or system dependency. Scanned pages return an explicit error with page numbers instead of a short result. MIT.
+
+FIT:
+Refusing with page numbers, rather than silently losing text, is the right behaviour for evidence.
+
+PROJECT:
+Document intake.
+
+NEXT:
+Keep as a reference for Go tools.
 
 ---
 
@@ -18370,7 +18664,7 @@ NEXT:
 
 ## BUCKET: Lancelot / Agent Infrastructure
 
-Cards: 225
+Cards: 231
 
 ### 6maple/mcp-for-chatgpt-web-tunnel
 
@@ -18570,6 +18864,27 @@ PROJECT:
 
 NEXT:
 TRY standalone mode with two MCP servers and inspect federation, auth, policy and tracing before considering any deeper integration.
+
+---
+
+### agentvivekkumar/dontbemichael
+
+URL: https://github.com/agentvivekkumar/dontbemichael
+VERDICT: KEEP
+SCORE: —
+STARS: 1542
+
+WHAT:
+Don't Be Michael is a Mac/Windows desktop app that runs an "office" of Claude Code agents for a small business. Each has a role, a folder and its own memory; the manager agent, Michael, routes work and brings the owner only the decisions that need one. Role packs by business type. It runs on the user's existing Claude plan; the README documents telemetry in TELEMETRY.md. Source is MIT.
+
+FIT:
+A readable example of role routing and escalation to a human, presented for non-engineers.
+
+PROJECT:
+Andalusia agent coordination, interface patterns.
+
+NEXT:
+Study routing and escalation from the source. No install and no mailbox access.
 
 ---
 
@@ -20226,6 +20541,27 @@ PROJECT:
 
 NEXT:
 COMPARE channel routing, delegation, approval objects, memory review and routine execution with our desired Lancelot UX.
+
+---
+
+### EkagraAgarwal/BanyanCode
+
+URL: https://github.com/EkagraAgarwal/BanyanCode
+VERDICT: KEEP
+SCORE: —
+STARS: 91
+
+WHAT:
+BanyanCode is a terminal coding agent built on OpenCode. It adds an orchestrator with parallel subagents, memory across sessions, a Tree-sitter code graph and a web researcher that needs no key. The rule is to query the graph for callers and tests rather than read whole files. MIT.
+
+FIT:
+One more working example of graph queries replacing long file reads.
+
+PROJECT:
+TOKEN-ECONOMY, coding agent comparison.
+
+NEXT:
+Keep for comparison.
 
 ---
 
@@ -21976,6 +22312,27 @@ PROJECT:
 
 NEXT:
 TRY the scheduler on Camelot with two competing local workloads and test lease fairness, unload behavior and crash recovery.
+
+---
+
+### microsoft/mcp
+
+URL: https://github.com/microsoft/mcp
+VERDICT: KEEP
+SCORE: —
+STARS: 3942
+
+WHAT:
+Microsoft's repository for its MCP servers. Azure MCP and Microsoft Fabric MCP are built here, with shared libraries and test tooling; the README also lists other Microsoft servers. MIT.
+
+FIT:
+An official source for checking whether an MCP server is really Microsoft's.
+
+PROJECT:
+MCP reference.
+
+NEXT:
+Keep as a catalog. Connect nothing without a specific task.
 
 ---
 
@@ -23747,6 +24104,27 @@ REFERENCE its context-packet, action-allowlist and approval-response patterns fo
 
 ---
 
+### The-Anthropocene/atlas-ade
+
+URL: https://github.com/The-Anthropocene/atlas-ade
+VERDICT: KEEP
+SCORE: —
+STARS: 27
+
+WHAT:
+Atlas ADE (renamed from The-Anthropocene/ade) runs coding agents from cards, each in its own git worktree: build, review, test, land. A scripted conductor does the routine steps and calls an agent only where judgement is needed. Codex can review Claude Code's work and the reverse. Decisions live in the repository and are shown to agents that touch the files concerned. MIT.
+
+FIT:
+Review by a different engine and recorded rulings match our separation between author and reviewer.
+
+PROJECT:
+Andalusia engineering process.
+
+NEXT:
+Keep; read the review and ruling formats.
+
+---
+
 ### the-robot-lives-skills/agents-sdk
 
 URL: https://github.com/the-robot-lives-skills/agents-sdk
@@ -24618,6 +24996,48 @@ PROJECT:
 
 NEXT:
 TRY небольшого plugin и отдельно выписать минимальный capability manifest для собственного plugin API.
+
+---
+
+### maximhq/bifrost
+
+URL: https://github.com/maximhq/bifrost
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 10492
+
+WHAT:
+Bifrost is an AI gateway in Go with one OpenAI-compatible API over many providers: failover, load balancing, semantic caching, virtual keys and budgets. It also works as an MCP gateway. Runs through npx or Docker. Performance claims are the author's. Apache-2.0.
+
+FIT:
+Budgets, virtual keys and failover in one place are useful for comparing with our current routing.
+
+PROJECT:
+ComputeRadar, model routing (compare OmniRoute).
+
+NEXT:
+Compare features on paper. A gateway sees every key and prompt, so any pilot needs a security review.
+
+---
+
+### microsoft/agent-framework
+
+URL: https://github.com/microsoft/agent-framework
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 392
+
+WHAT:
+Microsoft Agent Framework builds agents and multi-agent workflows in Python and .NET; the Go SDK is in a separate repository. Graph workflows cover sequential, concurrent, handoff and group patterns, with checkpoints, streaming, human-in-the-loop, middleware and OpenTelemetry. Supports Foundry, Azure OpenAI, OpenAI and the GitHub Copilot SDK. The repository is in the official microsoft organization. MIT.
+
+FIT:
+A reference vocabulary for orchestration patterns and checkpoints.
+
+PROJECT:
+Agent architecture reference.
+
+NEXT:
+Study the workflow and checkpoint model. No migration planned.
 
 ---
 
@@ -27957,7 +28377,7 @@ TRY на фото с известной скрытой точкой: 3–4 landm
 
 ## BUCKET: OSINT / Investigations
 
-Cards: 39
+Cards: 40
 
 ### aixisstudio/Wiretap
 
@@ -27998,6 +28418,27 @@ PROJECT:
 
 NEXT:
 SOURCE the method and validate on public/consensual test recordings before any operational use.
+
+---
+
+### alpkeskin/mosint
+
+URL: https://github.com/alpkeskin/mosint
+VERDICT: KEEP
+SCORE: —
+STARS: 6121
+
+WHAT:
+mosint builds a graph from one email address using fourteen sources, including breach and infostealer data. Every edge cites its provider, URL and time; direct statements are `observed`, weak signals stay `possible`. The README says password values are never shown. CLI, REST, MCP and Maltego. MIT. **Catalog reference only: it processes personal data.**
+
+FIT:
+The split between observed facts and possible leads, with a source on every edge, is a good model for evidence.
+
+PROJECT:
+Evidence model reference for ICR.
+
+NEXT:
+Study the data model only. No scans of real people and no automated use.
 
 ---
 
@@ -31878,7 +32319,7 @@ NEXT:
 
 ## BUCKET: Search / Retrieval Engineering
 
-Cards: 45
+Cards: 50
 
 ### ai3inc/opentoolsearch
 
@@ -32270,6 +32711,27 @@ NEXT:
 
 ---
 
+### kmkarakaya/ragstation
+
+URL: https://github.com/kmkarakaya/ragstation
+VERDICT: KEEP
+SCORE: —
+STARS: 50
+
+WHAT:
+RAGStation is a retrieval server for documents: PDF, Office, HTML, CSV and text, uploaded or read in place from a read-only folder. Results show the file and the page, slide or rows. The embedding model runs on the CPU; a language model is optional. Collections, roles, access keys and an audit log are included. Scanned PDFs without text are reported, not recognized. Release v0.11.1 (2026-12-15). Apache-2.0.
+
+FIT:
+Document search with exact source locations and no mandatory language model.
+
+PROJECT:
+Document search, ICR research.
+
+NEXT:
+Try on public documents, with a check of Ukrainian retrieval quality.
+
+---
+
 ### L-Defraiteur/lucivy
 
 URL: https://github.com/L-Defraiteur/lucivy
@@ -32393,6 +32855,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только при сохранении отдельной архитектурной роли.
+
+---
+
+### milvus-io/milvus-model
+
+URL: https://github.com/milvus-io/milvus-model
+VERDICT: KEEP
+SCORE: —
+STARS: 63
+
+WHAT:
+The official Milvus library for embedding and reranking models: OpenAI, Voyage, Cohere, Jina, SentenceTransformers and Hugging Face TEI. Installed separately or as `pymilvus[model]`. Apache-2.0.
+
+FIT:
+One interface for comparing embedding and reranking models.
+
+PROJECT:
+Retrieval toolbox.
+
+NEXT:
+Keep as a reference; useful only if Milvus is chosen.
 
 ---
 
@@ -32849,6 +33332,69 @@ Noosphere / retrieval.
 
 NEXT:
 **TRY + SOURCE** — сравнить с ближайшими существующими карточками и брать в работу только при явном выигрыше по нашему сценарию.
+
+---
+
+### biforax/proxicord
+
+URL: https://github.com/biforax/proxicord
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 16
+
+WHAT:
+Proxicord is a CPU vector retrieval library and CLI in Rust with a C ABI and Python and Node bindings. Pipeline: IVF-PQ8 with OPQ, dynamic quantization, exact reranking; the index loader checks hashes and an optional HMAC seal. It is not a database: no query server or replication. The repository dates from 2026-12-01. The Recall@10 > 0.99 target is the author's claim, not reproduced. AGPL-3.0, commercial licensing offered.
+
+FIT:
+Our hosts have no GPU and little memory, so an embedded CPU index is relevant.
+
+PROJECT:
+Search on Circus and Argus, retrieval comparison.
+
+NEXT:
+Read the benchmark harness. Compare with pgvector on a synthetic corpus only after approval.
+
+---
+
+### LeDat98/NexusRAG
+
+URL: https://github.com/LeDat98/NexusRAG
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 539
+
+WHAT:
+NexusRAG combines vector search, a LightRAG knowledge graph and cross-encoder reranking. Docling or Marker parses documents, images and tables are captioned and made searchable, and answers cite page and heading. Works with Gemini, Claude, Ollama or local sentence-transformers. **The README shows an MIT badge, but the repository has no LICENSE file and GitHub reports no license**, so this card is for observation only.
+
+FIT:
+Citations that keep the page and heading from chunk to viewer are what evidence retrieval in ICR needs.
+
+PROJECT:
+ICR evidence retrieval, document search.
+
+NEXT:
+Read the architecture only. No code reuse until the author adds a license file.
+
+---
+
+### xibe-ai/rag-cpp
+
+URL: https://github.com/xibe-ai/rag-cpp
+VERDICT: WATCH
+SCORE: —
+STARS: 6
+
+WHAT:
+rag-cpp is a C++23 retrieval library: BM25 and dense search, HNSW with filters, cross-encoder reranking, file, HTML, PDF and code loaders, and a C ABI. It needs no vector database. "Production-grade" is the author's wording; there are only a handful of stars and no known users. MIT.
+
+FIT:
+Interesting as a single embedded library if it gains users.
+
+PROJECT:
+Retrieval watchlist.
+
+NEXT:
+Watch releases and independent benchmarks.
 
 ---
 
@@ -35917,7 +36463,7 @@ TRY WHEN NEEDED: следующий бот на 5–10 команд сначал
 
 ## BUCKET: Video Production / Editing
 
-Cards: 116
+Cards: 117
 
 ### 0xS4N4TG/papercut-explainer
 
@@ -39371,6 +39917,27 @@ WATCH: вытащить только уникальные video-editing heuristi
 
 ---
 
+### IliasHad/orcah-studio
+
+URL: https://github.com/IliasHad/orcah-studio
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 1888
+
+WHAT:
+Orcah Studio (formerly Edit Mind) is a self-hosted video knowledge base. It watches folders for new files, runs transcription, face, object and text detection and scene analysis, then searches whole videos or single scenes in natural language. Docker Compose stack: Node/React, Python ML service, PostgreSQL, ChromaDB; Whisper, with Gemini or Ollama for language tasks. The authors call it **not yet production-ready**. AGPL-3.0.
+
+FIT:
+Finding a scene in our own footage by words or objects, without uploading the archive to a cloud service.
+
+PROJECT:
+Media archive search, Media Factory.
+
+NEXT:
+Try on public or synthetic clips only, with Ollama rather than Gemini. Privacy review before face recognition is switched on.
+
+---
+
 ### kouhxp/yapsnap
 
 URL: https://github.com/kouhxp/yapsnap
@@ -39708,7 +40275,7 @@ Reference only. Do not download weights; VRAM is estimated from the docs only, a
 
 ## BUCKET: Web Data / Crawling & Extraction
 
-Cards: 19
+Cards: 21
 
 ### BrikerMan/skilless.ai
 
@@ -39866,6 +40433,27 @@ PROJECT:
 
 NEXT:
 —
+
+---
+
+### ivan-sincek/scrapy-scraper
+
+URL: https://github.com/ivan-sincek/scrapy-scraper
+VERDICT: KEEP
+SCORE: —
+STARS: 17
+
+WHAT:
+A command-line crawler on Scrapy, with Playwright for pages that need JavaScript. It stays in scope, extracts links, downloads scripts and takes screenshots. The README says it is for educational purposes and tested on Kali Linux. MIT.
+
+FIT:
+A compact example of joining Scrapy and a browser.
+
+PROJECT:
+Source collection toolbox.
+
+NEXT:
+Keep as a reference. Site rules and request limits remain the operator's responsibility.
 
 ---
 
@@ -40089,6 +40677,27 @@ Only with a pinned commit 75f0a101863e: build provenance, unsigned binaries, MCP
 
 ---
 
+### vardhan23v/openscrape
+
+URL: https://github.com/vardhan23v/openscrape
+VERDICT: KEEP
+SCORE: —
+STARS: 9
+
+WHAT:
+OpenScrape is a local MCP server with thirteen tools: page text, bounded same-domain crawling, sitemap, metadata, schema-based extraction without an LLM, robots.txt and screenshots. It uses plain HTTP first and Chromium only when a page needs JavaScript. Nothing is stored and no API keys are needed. The repository dates from 2026-12-02. MIT.
+
+FIT:
+The HTTP-first approach and the robots preflight resemble our safe-retrieval design.
+
+PROJECT:
+ICR Phase 1.1 safe retrieval, as a reference.
+
+NEXT:
+Keep. Review protection against requests to internal addresses before any use.
+
+---
+
 ### kepano/defuddle
 
 URL: https://github.com/kepano/defuddle
@@ -40180,7 +40789,7 @@ Review access requirements and platform terms; test only authorized public-conte
 
 ## BUCKET: Web Intelligence / SEO & AI Visibility
 
-Cards: 18
+Cards: 19
 
 ### aivisibilitycensus/geo-skills
 
@@ -40539,6 +41148,27 @@ PROJECT:
 
 NEXT:
 REFERENCE; перенести coverage/completeness/evidence semantics в media-monitoring и OSINT Signal.
+
+---
+
+### followanton/sleepwalker
+
+URL: https://github.com/followanton/sleepwalker
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 25
+
+WHAT:
+Sleepwalker sends prompts to ChatGPT, Perplexity, Grok and Gemini and stores the full answers, citations, competitors and mention types. A second workflow scores pages for depth and freshness. Local mode is an MCP server with a SQLite file; the full app needs Docker Compose and Supabase. Scheduled tests and a credit ledger are included. It needs your own AI provider keys. Maintained "when time allows". AGPL-3.0.
+
+FIT:
+Monitoring how AI assistants describe a client is a natural extension of media monitoring, and the mention types are already defined.
+
+PROJECT:
+ICR monitoring, AI visibility reports.
+
+NEXT:
+Study the data model and mention types. No runs: provider APIs are paid.
 
 ---
 

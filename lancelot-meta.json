@@ -1,13 +1,13 @@
 {
   "schema": "creative-radar-lancelot-feed-v1",
-  "generated_at": "2026-12-17T06:28:56.148024+00:00",
-  "count": 234,
+  "generated_at": "2026-12-17T07:15:01.102482+00:00",
+  "count": 240,
   "tiers": {
     "HIGH": 23,
     "KEEP": 3,
     "WATCH": 1,
-    "UNSET": 207
+    "UNSET": 213
   },
-  "sha256": "60c3f3fc75ad99da6c661a65d3dc32c8fa94fca0c0efd29c8a7728d6c69075b9",
+  "sha256": "7a25b898f7d47ddd8b9d69133358e72fc0eaaff0f9085ec33648f63929f4e3ef",
   "feed": "lancelot.jsonl"
 }
