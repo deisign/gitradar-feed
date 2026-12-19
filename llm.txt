@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-19T08:28:52
+Generated: 2026-12-19T17:05:36
 Date: 2026-12-19
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,7 +8,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1460
+- Total curated cards: 1462
 - Buckets: 105
 
 ## Bucket summary
@@ -46,7 +46,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Development / Release QA: 1
 - Development / Skill Management: 4
 - Development / Verification: 5
-- Device Control / Capture: 15
+- Device Control / Capture: 17
 - Device Integration / Local-First Systems: 2
 - Document Parsing / Ingestion: 30
 - Editorial / Writing QA: 1
@@ -13359,7 +13359,7 @@ STUDY the method; no runs.
 
 ## BUCKET: Device Control / Capture
 
-Cards: 15
+Cards: 17
 
 ### bk138/droidVNC-NG
 
@@ -13619,6 +13619,27 @@ Study the permission and simulation design. Only a VM with a synthetic desktop a
 
 ---
 
+### joungminsung/OpenPhoneUse
+
+URL: https://github.com/joungminsung/OpenPhoneUse
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 238
+
+WHAT:
+OpenPhoneUse is an Android 11+ app that lets a model operate the phone: it reads the screen through the accessibility tree plus a numbered screenshot, then taps, types, scrolls and switches apps. It needs no PC, root, ADB or Shizuku, only one accessibility service. The model is the user's own: a ChatGPT plan, an OpenAI, Claude, Grok or Gemini key, or any OpenAI-compatible server, including local Ollama. Before each action it re-reads the screen and refuses if the target moved. Payments and security changes always need a tap; it never types passwords. The README says there is no OpenPhoneUse server and no analytics, but screen text, screenshots and whatever a task reads go to the chosen provider. Sideloaded APK, not on Play Store; Play Protect may flag it. The 94.5/100 benchmark is the author's. MIT. Closed-source counterpart for comparison: Gestu (gestu.ca), a paid Play Store assistant, not open source.
+
+FIT:
+The phone counterpart of desktop agents such as DeskDive, with a clear confirmation model and a choice of local or hosted model.
+
+PROJECT:
+Mobile agents, computer use comparison.
+
+NEXT:
+Pilot only on a spare or emulated Android device with test accounts and a local or test model. Never on a phone with real mail, banking or messengers: accessibility control sees everything on screen.
+
+---
+
 ### lymvista/DeskDive
 
 URL: https://github.com/lymvista/DeskDive
@@ -13637,6 +13658,27 @@ COMPUTER-USE-001, comparison with OpenDive and Freefall.
 
 NEXT:
 Phase A belongs to Tycho: a nested display on Argus under Loki's conditions C1–C7 (#6/7800249225). No real desktop session.
+
+---
+
+### NVIDIA/NOCA
+
+URL: https://github.com/NVIDIA/NOCA
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 514
+
+WHAT:
+NOCA (NVIDIA Open Computer Agent) is an **experimental research toolkit** for computer use: a Go CLI, a Python agent and three controllers on the target machine for desktop, browser and terminal. The agent runs in an OpenShell sandbox (`NVIDIA/OpenShell`, now `ai-openshell/openshell`) with file and network controls; the target is a separate machine or a Multipass VM, and model credentials stay outside the sandbox. A planner, executors and an assessor can use different OpenAI-compatible endpoints; no weights are bundled. Lite mode drives the controllers without any model. Tool approvals, input requests and recorded actions are built in. Operator host: Linux with a systemd user session or macOS Apple Silicon, always with Docker; Windows only through WSL2. Targets: Linux needs an **X11** desktop (Wayland-only sessions are not supported for capture and input), Windows or macOS need an unlocked logged-in session. First release v0.0.1. Apache-2.0.
+
+FIT:
+A full and documented answer to running computer use safely: a sandbox for the agent, a separate target, approvals and a record of every action. Compared with DeskDive it is heavier and research-first.
+
+PROJECT:
+Computer use, agent security, evaluation (compare DeskDive, OpenDive, Playwright, OpenPhoneUse).
+
+NEXT:
+Pilot only in a disposable VM with synthetic tasks, no real documents, accounts or tokens, and controllers not reachable from outside. Start with Lite mode, which needs no model.
 
 ---
 

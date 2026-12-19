@@ -1,7 +1,7 @@
 {
   "schema": "creative-radar-cards-feed-v1",
-  "generated_at": "2026-12-19T06:28:51.838401+00:00",
-  "count": 1460,
+  "generated_at": "2026-12-19T15:05:36.575974+00:00",
+  "count": 1462,
   "buckets": {
     "AI Agents / Local-first": 3,
     "AI Infrastructure / Identity & Access": 1,
@@ -36,7 +36,7 @@
     "Development / Release QA": 1,
     "Development / Skill Management": 4,
     "Development / Verification": 5,
-    "Device Control / Capture": 15,
+    "Device Control / Capture": 17,
     "Device Integration / Local-First Systems": 2,
     "Document Parsing / Ingestion": 30,
     "Editorial / Writing QA": 1,
@@ -109,6 +109,6 @@
     "Web Data / Platform Discovery": 2,
     "Web Intelligence / SEO & AI Visibility": 19
   },
-  "sha256": "a9aed451fed807446433b4cc86be9b805de312adf73f4b964544d094c25666a2",
+  "sha256": "94459a8cb3b70f9dcf065b5bf8a2f06db28c86e3d090cfb59f3df7b87903d343",
   "feed": "cards.jsonl"
 }
