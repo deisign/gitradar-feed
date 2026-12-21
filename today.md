@@ -1,6 +1,6 @@
 ---
-title: Creative Radar Shortlist 2026-12-20
-date: 2026-12-20
+title: Creative Radar Shortlist 2026-12-21
+date: 2026-12-21
 status: shortlist
 tags:
   - radar
@@ -8,505 +8,354 @@ tags:
   - shortlist
 ---
 
-# Creative Radar Shortlist — 2026-12-20
+# Creative Radar Shortlist — 2026-12-21
 
-Source: [[../scored/2026-12-20|Scored 2026-12-20]]
+Source: [[../scored/2026-12-21|Scored 2026-12-21]]
 
 ## Навигация
 
-- [Agent Memory / Context](#agent-memory-context) — 3
-- [Agent Security / Governance](#agent-security-governance) — 5
-- [Automation / Event Workflows](#automation-event-workflows) — 14
-- [Design Systems / Visual QA](#design-systems-visual-qa) — 1
-- [Device Control / Capture](#device-control-capture) — 1
-- [Infographics / Visual Storytelling](#infographics-visual-storytelling) — 2
-- [Lancelot / Agent Infrastructure](#lancelot-agent-infrastructure) — 14
+- [Agent Memory / Context](#agent-memory-context) — 4
+- [Agent Security / Governance](#agent-security-governance) — 4
+- [Automation / Event Workflows](#automation-event-workflows) — 11
+- [Lancelot / Agent Infrastructure](#lancelot-agent-infrastructure) — 6
+- [Mixing / Mastering / Audio Engineering](#mixing-mastering-audio-engineering) — 1
 - [OSINT / Investigations](#osint-investigations) — 1
 - [Speech / TTS & Voice](#speech-tts-&-voice) — 1
-- [System Architecture / Engineering Patterns](#system-architecture-engineering-patterns) — 1
-- [Video Production / Editing](#video-production-editing) — 2
+- [Video Production / Editing](#video-production-editing) — 1
+- [Web Intelligence / SEO & AI Visibility](#web-intelligence-seo-&-ai-visibility) — 2
 
 ## Agent Memory / Context
 
-### chandra447/pi-hermes-memory
+### Primo-Studio/openclaw-memoria
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 554
-- Raw: #836
-- URL: https://github.com/chandra447/pi-hermes-memory
-- Description: Hermes-style persistent memory and learning loop for Pi coding agent
-- Why: compound agent memory/context fit, persistent memory, stars>=100
+- Stars: 7
+- Raw: #810
+- URL: https://github.com/Primo-Studio/openclaw-memoria
+- Description: Memoria — local, multi-agent memory for AI agents (Claude Code, Codex, OpenClaw, any MCP agent). Private memory per agent, governed sharing, 100% local, open source.
+- Why: agent memory, compound agent memory/context fit
 
-### iwe-org/iwe
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 1898
-- Raw: #842
-- URL: https://github.com/iwe-org/iwe
-- Description: Markdown knowledge graph — persistent memory for your AI agents
-- Why: compound agent memory/context fit, persistent memory, stars>=1000
-
-### henrydaum/second-brain
+### milatechtransfer/heams
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 699
-- Raw: #876
-- URL: https://github.com/henrydaum/second-brain
-- Description: Second Brain is an AI agent framework that acts as an operating system, using a plugin system and microkernel architecture to expand its own capabilities while remaining secure.
-- Why: compound agent memory/context fit, second brain, stars>=100
+- Stars: 19
+- Raw: #809
+- URL: https://github.com/milatechtransfer/heams
+- Description: HEAMS: Holistic Evaluation of Agent Memory Systems. An open framework for evaluating memory systems for AI agents on performance and privacy.
+- Why: agent memory, compound agent memory/context fit
+
+### deepbluemoon/mneme
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 9
+- Raw: #827
+- URL: https://github.com/deepbluemoon/mneme
+- Description: Persistent memory for Claude Code, Codex and other AI coding agents — local SQLite, per-project summaries, zero dependencies. 클로드 코드·코덱스가 세션을 넘어 맥락을 기억하게 하는 로컬 메모리 스킬.
+- Why: compound agent memory/context fit, persistent memory
+
+### cemyildizcy/exomind
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 6
+- Raw: #868
+- URL: https://github.com/cemyildizcy/exomind
+- Description: ExoMind — Local-first MCP memory & second brain for AI agents (Claude Code, Cursor, Codex, Mobile ChatGPT/Gemini/Claude)
+- Why: compound agent memory/context fit, second brain
 
 
 ## Agent Security / Governance
 
-### rohitgollarahalli/mcpx
+### Govcraft/emergent
+
+- Verdict: **KEEP**
+- Score: 38
+- Stars: 26
+- Raw: #550
+- URL: https://github.com/Govcraft/emergent
+- Description: Event-driven AI agent orchestration in Rust. Connect Claude Code, MCP servers, Ollama and CLI tools. Set tool permissions with Cedar policies and audit approved and denied actions.
+- Why: agent control-plane security fit, agent security/governance fit, stars>=20, strong agent-security signal
+
+### Aaditya1273/Agent.md
 
 - Verdict: **WATCH**
-- Score: 33
-- Stars: 6
-- Raw: #531
-- URL: https://github.com/rohitgollarahalli/mcpx
-- Description: Lightweight MCP security gateway and scanner. One binary, one YAML: auth, tool-level policy, rate limiting, audit, and tool integrity pinning. mcpx scan checks your local MCP servers for tool poisoning.
+- Score: 27
+- Stars: 11
+- Raw: #513
+- URL: https://github.com/Aaditya1273/Agent.md
+- Description: Security linter, lockfile and runtime guard for AI coding agent files: CLAUDE.md, AGENTS.md, Cursor rules, skills, hooks and MCP configs. Finds secrets and prompt injection, enforces never-rules in Claude Code, pins MCP servers.
 - Why: agent control-plane security fit, agent security/governance fit, strong agent-security signal
 
-### ZhangShenao/harness9
-
-- Verdict: **WATCH**
-- Score: 29
-- Stars: 156
-- Raw: #1838
-- URL: https://github.com/ZhangShenao/harness9
-- Description: Local-first, lightweight, production-ready Go Agent Harness — native Sandbox, MCP, OpenTelemetry, and 88.7% SWE-bench Lite
-- Why: agent control-plane security fit, agent security/governance fit, stars>=100, strong agent-security signal
-
-### helloyanis/age-verification-bypass
-
-- Verdict: **WATCH**
-- Score: 22
-- Stars: 1809
-- Raw: #1816
-- URL: https://github.com/helloyanis/age-verification-bypass
-- Description: Extension to bypass age verification on some websites
-- Why: agent security/governance fit, stars>=1000, strong agent-security signal
-
-### Faultline-lab/faultline
-
-- Verdict: **WATCH**
-- Score: 22
-- Stars: 7
-- Raw: #524
-- URL: https://github.com/Faultline-lab/faultline
-- Description: Open research on how AI agents fail: papers, pre-registered experiments, raw traces, and reproducible evidence on agent reliability and MCP security.
-- Why: agent security/governance fit, strong agent-security signal
-
-### emmansun/gmsm
+### ccarter01011/traxagent-plugin
 
 - Verdict: **WATCH**
 - Score: 19
-- Stars: 578
-- Raw: #1827
-- URL: https://github.com/emmansun/gmsm
-- Description: ShangMi (SM) cipher suites for Go (Go语言商用密码软件)
+- Stars: 244
+- Raw: #503
+- URL: https://github.com/ccarter01011/traxagent-plugin
+- Description: AI spend and agent security for every AI tool you use: ask Claude, ChatGPT, Gemini, Codex, Cursor or VS Code who spent your AI budget, and test your coding agents for risky access and real attacks. Read-only MCP server, plugins for Claude Code, Cursor, Gemini CLI and Codex, and the TraxAgent Scan CLI.
+- Why: agent security/governance fit, stars>=100, strong agent-security signal
+
+### yeasy/ai_security_guide
+
+- Verdict: **WATCH**
+- Score: 19
+- Stars: 147
+- Raw: #499
+- URL: https://github.com/yeasy/ai_security_guide
+- Description: 从原理到实践，全面掌握大语言模型与智能体的安全攻防之道 | Master the principles and practices of LLM and AI agent security, from attacks to defenses.
 - Why: agent security/governance fit, stars>=100, strong agent-security signal
 
 
 ## Automation / Event Workflows
 
-### itsyns/n8n-nodes-vididown
+### gtm-api/n8n-nodes-gtm-api
 
 - Verdict: **WATCH**
-- Score: 27
-- Stars: 0
-- Raw: #696
-- URL: https://github.com/itsyns/n8n-nodes-vididown
-- Description: Official n8n community node & workflow templates for VidiDown AI Studio (transcripts, Darija/Arabizi, OCR, Video-to-Notes, Meta Ad teardowns & webhooks)
-- Why: automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit, webhook, workflow/event integration fit
+- Score: 33
+- Stars: 6
+- Raw: #691
+- URL: https://github.com/gtm-api/n8n-nodes-gtm-api
+- Description: n8n community nodes for gtm-api: LinkedIn outreach actions and webhook triggers.
+- Why: automation ops/tooling fit, n8n, n8n identity fit, n8n node/plugin fit, trigger, webhook, workflow/event integration fit
 
-### nodesentry/cli
+### Liddie-dot-io/n8n-nodes-liddie
+
+- Verdict: **WATCH**
+- Score: 29
+- Stars: 0
+- Raw: #689
+- URL: https://github.com/Liddie-dot-io/n8n-nodes-liddie
+- Description: Official n8n community nodes for Liddie: create and track crypto payments and refunds, and trigger workflows from signed Liddie webhooks.
+- Why: n8n, n8n identity fit, n8n node/plugin fit, trigger, webhook, workflow/event integration fit
+
+### guptaprakhariitr/n8n-nodes-citrel-reader
+
+- Verdict: **WATCH**
+- Score: 26
+- Stars: 0
+- Raw: #688
+- URL: https://github.com/guptaprakhariitr/n8n-nodes-citrel-reader
+- Description: n8n node: read web pages, JavaScript apps and PDFs as clean markdown. Works without a key.
+- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
+
+### Nicocopopss/n8n-nodes-satajo
 
 - Verdict: **WATCH**
 - Score: 23
 - Stars: 0
-- Raw: #699
-- URL: https://github.com/nodesentry/cli
-- Description: NodeSentry CLI and agent for n8n community nodes
+- Raw: #711
+- URL: https://github.com/Nicocopopss/n8n-nodes-satajo
+- Description: n8n community node for Satajo: send approved WhatsApp Business templates and list your templates from n8n workflows, through the Satajo public API.
 - Why: automation ops/tooling fit, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
 
-### flicky-official/twenty-crm-lead-pipeline
-
-- Verdict: **WATCH**
-- Score: 23
-- Stars: 0
-- Raw: #685
-- URL: https://github.com/flicky-official/twenty-crm-lead-pipeline
-- Description: Idempotent, dry-run-by-default tooling that provisions a lead pipeline on self-hosted Twenty CRM, plus a tested n8n enquiry workflow. Fake data only.
-- Why: automation high-value tooling, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
-
-### spork-run/n8n-nodes-spork
+### Labs64/n8n-nodes-netlicensing
 
 - Verdict: **WATCH**
 - Score: 22
-- Stars: 0
-- Raw: #694
-- URL: https://github.com/spork-run/n8n-nodes-spork
-- Description: Official n8n community node for Spork: More tools than you can shake a fork or spoon at.
+- Stars: 1
+- Raw: #686
+- URL: https://github.com/Labs64/n8n-nodes-netlicensing
+- Description: Official n8n community node for Labs64 NetLicensing: validate licenses and manage products, licensees and licenses in your workflows.
 - Why: automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
 
-### bergvictor/apify-website-to-llm-markdown-rag-crawler
-
-- Verdict: **WATCH**
-- Score: 22
-- Stars: 0
-- Raw: #741
-- URL: https://github.com/bergvictor/apify-website-to-llm-markdown-rag-crawler
-- Description: Zero-browser llms.txt & sitemap.xml docs crawler outputting clean LLM Markdown & token-budgeted RAG chunks for n8n, MCP & AI agents ($2/1k PPE)
-- Why: automation AI/MCP fit, automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
-
-### ACs-del/n8n-nodes-jevmodel
+### Soolking-cyber/n8n-nodes-sproutsdata
 
 - Verdict: **WATCH**
 - Score: 20
 - Stars: 0
-- Raw: #697
-- URL: https://github.com/ACs-del/n8n-nodes-jevmodel
-- Description: Declarative n8n community node & triage template for JevModel System One decision routing API (zsh output tokens)
+- Raw: #690
+- URL: https://github.com/Soolking-cyber/n8n-nodes-sproutsdata
+- Description: n8n community node for the SproutsData B2B data API: companies, people, news and more, with a spending limit per item.
 - Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, n8n node/plugin fit
 
-### linhchicot/n8n-sitewatch-templates
+### cayirhalil/n8n-automation-templates
 
 - Verdict: **WATCH**
 - Score: 20
 - Stars: 0
-- Raw: #719
-- URL: https://github.com/linhchicot/n8n-sitewatch-templates
-- Description: Importable n8n workflows: hourly site-change alert, JSON API drift alert, CSV intake with rejected-rows report. Core nodes only, no credentials.
+- Raw: #710
+- URL: https://github.com/cayirhalil/n8n-automation-templates
+- Description: Production-ready n8n workflow templates for email processing, document OCR, CRM sync, AI content pipelines, and error handling patterns.
 - Why: automation ops/tooling fit, n8n, n8n identity fit, webhook, workflow/event integration fit
 
-### PrinceLafiz/n8n-webhook-ai-agent-alerts
-
-- Verdict: **WATCH**
-- Score: 20
-- Stars: 0
-- Raw: #743
-- URL: https://github.com/PrinceLafiz/n8n-webhook-ai-agent-alerts
-- Description: Event-driven n8n AI agent workflow powered by Google Gemini 3.5 Flash that logs incoming webhook payloads to Google Sheets and sends real-time alerts via Telegram.
-- Why: automation AI/MCP fit, n8n, n8n identity fit, webhook, workflow/event integration fit
-
-### flicky-official/enquiry-to-crm-n8n
-
-- Verdict: **WATCH**
-- Score: 20
-- Stars: 1
-- Raw: #715
-- URL: https://github.com/flicky-official/enquiry-to-crm-n8n
-- Description: Runnable demo: web form → n8n workflow → CRM → email alert. Fake data only.
-- Why: automation ops/tooling fit, n8n, n8n identity fit, webhook, workflow/event integration fit
-
-### HamzaShahid8/AI-Restaurant-Ordering-Agent
-
-- Verdict: **WATCH**
-- Score: 20
-- Stars: 0
-- Raw: #726
-- URL: https://github.com/HamzaShahid8/AI-Restaurant-Ordering-Agent
-- Description: An AI-powered restaurant automation platform built with n8n, integrating intelligent conversational agents, automated food ordering, real-time inventory management, Google Sheets, and automated order processing to streamline restaurant operations and enhance customer experience.
-- Why: automation platform, event/workflow automation identity fit, n8n, n8n identity fit, workflow/event integration fit
-
-### arkaduush-code/n8n-nodes-vanbornlabs
+### ghgh0235/ats-hiring-signals-actor
 
 - Verdict: **WATCH**
 - Score: 19
 - Stars: 0
-- Raw: #722
-- URL: https://github.com/arkaduush-code/n8n-nodes-vanbornlabs
-- Description: Van Born Labs community node for n8n plus three free multi-step n8n workflow templates. Prepaid credits, pay per call.
-- Why: n8n, n8n identity fit, n8n node/plugin fit, workflow/event integration fit
+- Raw: #733
+- URL: https://github.com/ghgh0235/ats-hiring-signals-actor
+- Description: Modern ATS Hiring Signals & Open Jobs (Greenhouse, Lever, Ashby) Apify Actor + MCP Server for Clay, n8n & AI agents
+- Why: automation AI/MCP fit, automation ops/tooling fit, n8n, n8n identity fit, workflow/event integration fit
 
-### vivektmore/invoiceintake-n8n-automation
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 0
-- Raw: #711
-- URL: https://github.com/vivektmore/invoiceintake-n8n-automation
-- Description: n8n workflow that reads emailed supplier invoices, checks them against purchase orders and asks a person when something doesn't add up
-- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
-
-### mubashirqaddos/ai-media-production-pipeline
+### rithikjangid/customer-enquiry-automation
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 0
-- Raw: #688
-- URL: https://github.com/mubashirqaddos/ai-media-production-pipeline
-- Description: AI media production pipeline case study: scriptwriting, voice, video rendering, thumbnails and publishing automation.
+- Raw: #716
+- URL: https://github.com/rithikjangid/customer-enquiry-automation
+- Description: Customer support triage using scikit-learn, FastAPI and optional n8n integration, with reply drafts and human review for mixed enquiries. Live browser demo.
 - Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
 
-### Tyagi-99/ai-lead-qualification-n8n
+### akadiev12/pulsedata-labs-examples
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 0
-- Raw: #710
-- URL: https://github.com/Tyagi-99/ai-lead-qualification-n8n
-- Description: AI Lead Qualification System — n8n workflow, OpenAI scoring, HubSpot CRM sync, WhatsApp alerts, and 50-case evaluation harness.
+- Raw: #706
+- URL: https://github.com/akadiev12/pulsedata-labs-examples
+- Description: Python examples & n8n workflow templates for Polymarket/Kalshi arbitrage, Live Sports DraftKings Odds, US Federal Grants & Contracts, and Brazil ANVISA + CMED medicine prices.
 - Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
 
-
-## Design Systems / Visual QA
-
-### incluud/color-contrast-checker
-
-- Verdict: **WATCH**
-- Score: 30
-- Stars: 27
-- Raw: #1483
-- URL: https://github.com/incluud/color-contrast-checker
-- Description: WCAG 2.2 color contrast validator with design system integration. Test accessibility compliance, generate OKLCH palettes, export CSS custom properties and Figma-compatible JSON tokens. Build with Astro.
-- Why: design QA fit, design system, design-system, figma, stars>=20, tokens
-
-
-## Device Control / Capture
-
-### nemesismr008/JARVIS-AI-Android
+### bflockchain-spec/dataforge-apify-starters
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 6
-- Raw: #999
-- URL: https://github.com/nemesismr008/JARVIS-AI-Android
-- Description: An Iron Man-inspired AI assistant for Android with Multi-Provider LLM routing (Free AI, Gemini, ChatGPT, Claude, Grok, DeepSeek, Qwen), Root & Non-Root In-App Wireless ADB automation, Screen Vision Agent, and EN/Bengali Voice.
-- Why: adb automation, compound device control/capture fit
-
-
-## Infographics / Visual Storytelling
-
-### JLSteenwyk/iris
-
-- Verdict: **WATCH**
-- Score: 28
-- Stars: 30
-- Raw: #61
-- URL: https://github.com/JLSteenwyk/iris
-- Description: Iris · The art of scientific visualization. 17 agent skills for scientific figures, illustrations, graphical abstracts, infographics and color accessibility.
-- Why: agent-native workflow, infographic, infographics, infographics/visual storytelling fit, stars>=20
-
-### livediagram-app/liveworkspace.app
-
-- Verdict: **WATCH**
-- Score: 23
-- Stars: 10
-- Raw: #59
-- URL: https://github.com/livediagram-app/liveworkspace.app
-- Description: liveworkspace.app mono repository containing all of its Apps
-- Why: diagram, infographic, infographics, infographics/visual storytelling fit
+- Stars: 0
+- Raw: #713
+- URL: https://github.com/bflockchain-spec/dataforge-apify-starters
+- Description: Python starters & n8n workflow templates for DataForge APIs Apify Actors (SEC EDGAR, Shopify, ATS Jobs, B2B Intel, Podcast Leads).
+- Why: automation ops/tooling fit, automation reusable implementation, n8n, n8n identity fit, workflow/event integration fit
 
 
 ## Lancelot / Agent Infrastructure
 
-### deepthiravipati89/cf_ai_edgeguard
-
-- Verdict: **KEEP**
-- Score: 35
-- Stars: 0
-- Raw: #583
-- URL: https://github.com/deepthiravipati89/cf_ai_edgeguard
-- Description: AI-powered Application Security & Edge Diagnostics Copilot built on Cloudflare Agents SDK, Workers AI (Llama 3.3), Durable Objects (SQLite), and Cloudflare Workflows
-- Why: lancelot high fit
-
-### jasondiaz-dev/incident-guide
-
-- Verdict: **KEEP**
-- Score: 35
-- Stars: 0
-- Raw: #591
-- URL: https://github.com/jasondiaz-dev/incident-guide
-- Description: An AI teammate for incident commanders: keeps one incident record across Slack, Jira and the web chat, finds when errors started from Cloudflare metrics, ranks suspect changes and drafts the postmortem. Workers AI, Agents SDK, Durable Objects, Workflows.
-- Why: lancelot high fit
-
-### rule-codes/agent-skills
-
-- Verdict: **KEEP**
-- Score: 35
-- Stars: 0
-- Raw: #612
-- URL: https://github.com/rule-codes/agent-skills
-- Description: Use this package when you need to check a skill's SKILL.md document, in the format of the Agent Skills specification published at agentskills.io, before you load or publish it.
-- Why: lancelot high fit
-
-### thebaynal/agent-skill-hub
+### aedriansagap/agent-skills
 
 - Verdict: **KEEP**
 - Score: 35
 - Stars: 0
 - Raw: #609
-- URL: https://github.com/thebaynal/agent-skill-hub
-- Description: Local-first hub to search, audit, diff, edit, and sync Agent Skills (SKILL.md) across Claude Code, OpenAI Codex, and Google Antigravity — powered by one shared stdio MCP server, CLI, and Web UI.
+- URL: https://github.com/aedriansagap/agent-skills
+- Description: Production-grade AI Agent Skills (agentskills.io standard) for Expo/React Native APK releases, offline caching, GitHub Actions CI hardening, monolith refactoring, and skill validation.
 - Why: lancelot high fit
 
-### Hootsworth/shiny-fishstick
+### poncema4/ember
 
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 1
-- Raw: #638
-- URL: https://github.com/Hootsworth/shiny-fishstick
-- Description: A semantic web compiler for AI agents. Crawls any website and compiles it into a typed, reliable SDK and Model Context Protocol (MCP) server so browser agents don't have to parse raw HTML or guess selectors.
-- Why: lancelot keep fit
-
-### ayushstwt/agentworks-mcp-hub
-
-- Verdict: **WATCH**
-- Score: 18
+- Verdict: **KEEP**
+- Score: 35
 - Stars: 0
-- Raw: #630
-- URL: https://github.com/ayushstwt/agentworks-mcp-hub
-- Description: Open-source, self-hosted control plane for AI agents: register MCP servers, set tool permissions, require human approval for risky actions, and trace every run. Spring Boot + Spring AI.
-- Why: lancelot keep fit
-- Caution: spring boot
+- Raw: #664
+- URL: https://github.com/poncema4/ember
+- Description: Ember: a small, local security model that checks AI agent inputs (prompt injection, MCP tool poisoning) and reviews code for vulnerabilities. Runs offline with Ollama, works with any model. MIT.
+- Why: lancelot high fit
 
-### gungtra/frontend-dev-mcp
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 0
-- Raw: #627
-- URL: https://github.com/gungtra/frontend-dev-mcp
-- Description: 🧠 Gemini-backed MCP server for Claude Code: 18 tools and 9 agents for UI generation, code/UX/a11y review, second opinions, Flutter test authoring and Jenkins CI triage.
-- Why: lancelot keep fit
-
-### Ravikisha/dbrowser
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 0
-- Raw: #639
-- URL: https://github.com/Ravikisha/dbrowser
-- Description: AI browser agent and MCP server that costs a fraction of a cent per task. A small decision model picks each click, a big LLM is only the fallback. Chrome extension, CLI, REST API. Built on Playwright + Gemini.
-- Why: lancelot keep fit
-
-### 0x4m4/hexstrike-ai
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 15863
-- Raw: #1789
-- URL: https://github.com/0x4m4/hexstrike-ai
-- Description: HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
-- Why: lancelot keep fit, stars>=1000
-- Caution: ctf
-
-### openclaw/Peekaboo
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 5644
-- Raw: #1801
-- URL: https://github.com/openclaw/Peekaboo
-- Description: Peekaboo is a macOS CLI & optional MCP server that enables AI agents to capture screenshots of applications, or the entire system, with optional visual question answering through local or remote AI models.
-- Why: lancelot keep fit, stars>=1000
-
-### modelcontextprotocol/swift-sdk
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 1654
-- Raw: #1818
-- URL: https://github.com/modelcontextprotocol/swift-sdk
-- Description: The official Swift SDK for Model Context Protocol servers and clients. Maintained in collaboration with Apple
-- Why: lancelot keep fit, stars>=1000
-- Caution: ios
-
-### hridaya423/kelvin
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 576
-- Raw: #1828
-- URL: https://github.com/hridaya423/kelvin
-- Description: PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.
-- Why: lancelot keep fit, stars>=100
-
-### abdulfadhilm/mcp-server-security
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 0
-- Raw: #632
-- URL: https://github.com/abdulfadhilm/mcp-server-security
-- Description: Permission checks and human approval for MCP tool execution.
-- Why: lancelot keep fit
-
-### charlesqing/docmost-mcp-server
+### Aryanch1/MCP-Tool-Permission-Scoper
 
 - Verdict: **WATCH**
 - Score: 18
 - Stars: 0
 - Raw: #625
-- URL: https://github.com/charlesqing/docmost-mcp-server
-- Description: MCP server for self-hosted Docmost Community Edition - 56 tools, stdio + Streamable HTTP, safety hardening, no Enterprise license needed.
+- URL: https://github.com/Aryanch1/MCP-Tool-Permission-Scoper
+- Description: Scopes MCP tool permissions per agent: read versus write, per resource, with approval gates for risky actions.
 - Why: lancelot keep fit
+
+### ToniAdreal/agent-tools-mcp
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 0
+- Raw: #620
+- URL: https://github.com/ToniAdreal/agent-tools-mcp
+- Description: Zero-dependency MCP server (TypeScript): task/escrow tools, URI resources, and prompt templates for AI agents, with API-key auth, audit log, and rate limiting
+- Why: lancelot keep fit
+
+### faulkj/fhirHydrant
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 18
+- Raw: #619
+- URL: https://github.com/faulkj/fhirHydrant
+- Description: Open-source Node.js FHIR MCP server with SMART Backend Services, metadata-aware search/CRUD tools, compact responses, FHIRPath filtering, safe pagination, audit events, and terminology lookup.
+- Why: lancelot keep fit
+
+### Eliot5566/skill-gate
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 1
+- Raw: #601
+- URL: https://github.com/Eliot5566/skill-gate
+- Description: The install gatekeeper for Agent Skills: security + token budget + trigger collisions, checked before a skill touches your agent. VirusTotal + Lighthouse for SKILL.md.
+- Why: lancelot keep fit
+
+
+## Mixing / Mastering / Audio Engineering
+
+### trockenmoos-droid/traunwerk
+
+- Verdict: **WATCH**
+- Score: 23
+- Stars: 6
+- Raw: #243
+- URL: https://github.com/trockenmoos-droid/traunwerk
+- Description: TRAUNWERK — granular drum machine (VST3/AU/LV2). trockenmoos audio plugins.
+- Why: audio plugin, lv2, mixing/mastering/audio engineering fit, vst
 
 
 ## OSINT / Investigations
 
-### HiveForensics-AI/knolo-core
+### Toolbloxindex/ROUTEKEY
 
 - Verdict: **WATCH**
-- Score: 18
-- Stars: 531
-- Raw: #1830
-- URL: https://github.com/HiveForensics-AI/knolo-core
-- Description: The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
-- Why: forensics, osint/investigations fit, stars>=100
+- Score: 20
+- Stars: 28
+- Raw: #1676
+- URL: https://github.com/Toolbloxindex/ROUTEKEY
+- Description: Global GPS-free driving video geolocation from OpenStreetMap road geometry.
+- Why: geoint, geolocation, osint/investigations fit, stars>=20
 
 
 ## Speech / TTS & Voice
 
-### TinyTrashLabs/gloam-voice-studio
+### ysharma3501/LuxTTS
 
 - Verdict: **WATCH**
 - Score: 18
-- Stars: 11
-- Raw: #1026
-- URL: https://github.com/TinyTrashLabs/gloam-voice-studio
-- Description: Native macOS voice-cloning studio for Apple Silicon — fast, private on-device TTS with MLX and an optional OpenAI-compatible API server.
-- Why: compound deployable speech/TTS fit, text-to-speech, tts
-
-
-## System Architecture / Engineering Patterns
-
-### amirAghayari/E-Commerce-Order-Fulfillment-Engine
-
-- Verdict: **WATCH**
-- Score: 18
-- Stars: 8
-- Raw: #1501
-- URL: https://github.com/amirAghayari/E-Commerce-Order-Fulfillment-Engine
-- Description: Event-driven NestJS backend for the full order lifecycle: pricing, inventory reservation, idempotent payments, shipping and loyalty, with a transactional outbox and BullMQ expirations.
-- Why: high-value architecture pattern, system architecture / engineering patterns fit, transactional outbox
+- Stars: 5831
+- Raw: #1019
+- URL: https://github.com/ysharma3501/LuxTTS
+- Description: A high-quality rapid TTS voice cloning model that reaches speeds of 150x realtime.
+- Why: compound deployable speech/TTS fit, stars>=1000, tts, voice cloning
 
 
 ## Video Production / Editing
 
-### Vanszs/Tiktok-Agentic-Video
+### XuHo-IT/Content-Agent-Kit
 
 - Verdict: **WATCH**
-- Score: 28
-- Stars: 57
-- Raw: #1334
-- URL: https://github.com/Vanszs/Tiktok-Agentic-Video
-- Description: Multi-Agent AI System that generates, produces & publishes TikTok,Instagram, Shopee Affiliate videos — fully automated. 7 AI Agents powered by LangGraph, Kling AI, ElevenLabs & MCP Protocol. Beauty & Personal Care niche, 100 videos/month, ~0/mo.
-- Why: agent-native workflow, ffmpeg, stars>=20, video, video production fit
+- Score: 31
+- Stars: 13
+- Raw: #1329
+- URL: https://github.com/XuHo-IT/Content-Agent-Kit
+- Description: Nói với AI bằng tiếng Việt → tìm chủ đề hot, soi đối thủ, viết bài, dựng video 9:16 với 130 template (có video kể chuyện, giọng đọc tiếng Việt), duyệt rồi mới đăng; kèm bộ công cụ chạy quảng cáo Facebook cho shop. Cài làm skill cho Claude Code hoặc dùng với Antigravity. Phần lớn miễn phí, MIT.
+- Why: agent-native workflow, ffmpeg, template, video, video production fit
 
-### ChrisPZone/ffmpegnodes
+
+## Web Intelligence / SEO & AI Visibility
+
+### crawlseo/crawlseo
 
 - Verdict: **WATCH**
-- Score: 20
-- Stars: 70
-- Raw: #1316
-- URL: https://github.com/ChrisPZone/ffmpegnodes
-- Description: Build ffmpeg commands as node graphs, or paste one in to edit it visually. Live frame previews, batch processing, NVENC/CUDA/Vulkan, HDR10+ and reusable stream rules. Windows, macOS, Linux.
-- Why: ffmpeg, stars>=20, video, video production fit
+- Score: 18
+- Stars: 747
+- Raw: #1243
+- URL: https://github.com/crawlseo/crawlseo
+- Description: Open-source, self-hosted SEO and AI visibility monitoring: Google Search Console data, Google AI Overviews and AI Mode clicks, a site crawler with structured data, social tag and llms.txt checks, Core Web Vitals, hidden queries, and a read-only MCP server for Claude, Cursor and other MCP clients. MIT.
+- Why: ai visibility, compound seo/ai-visibility fit, seo, stars>=100
+
+### trackee-API/skills
+
+- Verdict: **WATCH**
+- Score: 18
+- Stars: 6
+- Raw: #1242
+- URL: https://github.com/trackee-API/skills
+- Description: Trackee agent skills for AI visibility and SEO tracking via MCP and REST.
+- Why: ai visibility, compound seo/ai-visibility fit, seo
