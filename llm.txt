@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-21T08:29:03
+Generated: 2026-12-21T13:40:18
 Date: 2026-12-21
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,7 +8,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1462
+- Total curated cards: 1468
 - Buckets: 105
 
 ## Bucket summary
@@ -16,7 +16,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Agent Harness / Experimental: 1
 - Agent Infrastructure / Architecture: 11
 - Agent Infrastructure / Browser Automation: 3
-- Agent Infrastructure / Communications: 4
+- Agent Infrastructure / Communications: 5
 - Agent Infrastructure / Credentials: 2
 - Agent Infrastructure / Personal AI: 3
 - Agent Memory / Context: 120
@@ -32,7 +32,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Automation / Event Workflows: 53
 - Broadcast / Playout / Automation: 7
 - Creative / Documentation: 1
-- Creative / Game Development: 3
+- Creative / Game Development: 4
 - Creative / Motion Design: 3
 - Creative / Vector Graphics: 5
 - Creative / Video Editing: 3
@@ -47,14 +47,14 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Development / Skill Management: 4
 - Development / Verification: 5
 - Device Control / Capture: 17
-- Device Integration / Local-First Systems: 2
+- Device Integration / Local-First Systems: 3
 - Document Parsing / Ingestion: 30
 - Editorial / Writing QA: 1
 - Font Creation / Typography Tools: 20
 - Full-Song AI / Suno Alternatives: 15
 - Infographics / Visual Storytelling: 54
 - Infrastructure / Networking: 12
-- Infrastructure / Remote Workstation: 5
+- Infrastructure / Remote Workstation: 6
 - Infrastructure / Server Management: 7
 - Infrastructure / Software Distribution: 1
 - Interactive Reports / Data Apps: 14
@@ -62,7 +62,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Lancelot / Agent Infrastructure: 231
 - Learning / Agent Harness: 1
 - LLM Engineering / RAG & Retrieval: 6
-- LLM Engineering / Reasoning & Evals: 11
+- LLM Engineering / Reasoning & Evals: 12
 - Local AI / Desktop Assistant: 3
 - Local AI / Edge Inference: 5
 - Local AI / Inference Infrastructure: 8
@@ -74,7 +74,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Media Kits / Brand Automation: 3
 - Media Relations / Outreach Automation: 2
 - Media Tools / Mobile Image Workbench: 1
-- Mixing / Mastering / Audio Engineering: 16
+- Mixing / Mastering / Audio Engineering: 17
 - Monitoring / Change Intelligence: 3
 - Music Generation / AI Music: 11
 - Newsroom / Data Journalism: 20
@@ -457,7 +457,7 @@ Audit only within the pilot; no production access.
 
 ## BUCKET: Agent Infrastructure / Communications
 
-Cards: 4
+Cards: 5
 
 ### ancsemi/Haven
 
@@ -519,6 +519,27 @@ Noosphere infrastructure; secure remote access; AI gateway.
 
 NEXT:
 COMPARE with current Tailscale + Cloudflare Tunnel on a small isolated service; inspect policy, audit, NAT traversal and AI gateway boundaries.
+
+---
+
+### AgentPhone-AI/skills
+
+URL: https://github.com/AgentPhone-AI/skills
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 958
+
+WHAT:
+The repository holds only a skill, an MCP config and API references for AgentPhone, a paid hosted service: US and Canadian numbers, calls and SMS for agents through REST or MCP. **The README says MIT, but there is no LICENSE file and GitHub detects none; the service itself is proprietary.** Pricing on 2026-12-21: $3 per number every 30 days, calls 13¢ a minute (22¢ with the hosted agent), SMS 2¢ a segment, and $5 of starting credit that is not a price. Outbound US SMS needs 10DLC carrier registration with a documented consent flow, outbound calls need a separate funding check, and iMessage lines are capped at 50 new contacts a day. **Not a tool for receiving other services' verification codes or getting around verification**, even though the vendor's own site advertises a verification inbox.
+
+FIT:
+A quick way to test phone and SMS steps in agent workflows, with clear per-use prices.
+
+PROJECT:
+Agent communications, mobile agents.
+
+NEXT:
+Pilot only with owner approval and $0 beyond the starting credit. Inbound and test numbers only; no outbound messages to people who have not agreed.
 
 ---
 
@@ -9826,7 +9847,7 @@ NEXT:
 
 ## BUCKET: Creative / Game Development
 
-Cards: 3
+Cards: 4
 
 ### HKUDS/Game-Anything
 
@@ -9890,6 +9911,27 @@ UZ Simulator / WSB.
 
 NEXT:
 Изучить один шаблон и проверку детерминированной логики на синтетических данных.
+
+---
+
+### Bndrwe/bob
+
+URL: https://github.com/Bndrwe/bob
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 2632
+
+WHAT:
+Bob is a single static Linux x86-64 binary of about 1.1 MB for 3D modeling, lighting and rendering, driven by short scripts that an agent writes. Every part comes back with checks an agent can read: closed solid, holes, volume, size and parts that almost touch. Output is PNG, GIF or video and GLB, STL or OBJ, and there is an MCP server. The release binary renders on the CPU only; macOS and Windows run it through Docker or WSL. The speedups over Blender and Sculta are the author's own benchmark on 31 small parts, where Blender's 438 ms cold start dominates; they measure startup, not modeling quality. Its language follows Sculta, which was formerly Forma. MIT. The repository dates from 2026-12-18.
+
+FIT:
+A model an agent can check by numbers before anyone looks at a picture, exported as GLB for Blender.
+
+PROJECT:
+Media Factory, 3D for explainers; Skill Fabrique candidate.
+
+NEXT:
+Pilot on an isolated local machine after approval, from the release binary checked against SHA256SUMS, not the curl | sh installer. Import the official skill only after a security review, pinned to a commit.
 
 ---
 
@@ -13726,7 +13768,7 @@ AUDIT/reference only. No installs on the owner's personal phone, no API keys.
 
 ## BUCKET: Device Integration / Local-First Systems
 
-Cards: 2
+Cards: 3
 
 ### thtbee/nectarlink
 
@@ -13746,6 +13788,27 @@ Circus/Camelot/Android integration; Noosphere device fabric; local-first remote 
 
 NEXT:
 Trial between one Android device and Circus/Camelot. Test pairing, capability permission boundaries, clipboard/files and one remote-control path; inspect protocol/versioning and how permissions survive reconnects.
+
+---
+
+### continoid/continoid
+
+URL: https://github.com/continoid/continoid
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 42
+
+WHAT:
+Continoid links an Android phone and a Mac over the local network: clipboard, notifications and one-time codes, calls and SMS, files, and remote control of either screen. A Rust core handles connections away from home through Tailscale or an optional self-hosted encrypted relay. The apps are Kotlin and Swift; the Mac build is ad hoc signed without an Apple Developer ID. Some features rely on bundled model terms (Gemma, among others) listed in `licences/`. AGPL-3.0-only; the name and icon are trademarks. **There is no Linux version; a Linux port is our hypothesis, not a plan of the author.** The repository dates from 2026-12-16.
+
+FIT:
+A reference for phone-to-desktop control kept local, with a relay we could host ourselves.
+
+PROJECT:
+Mobile agents, comparison with OpenPhoneUse.
+
+NEXT:
+Read the protocol and relay design. No install: it handles codes and messages.
 
 ---
 
@@ -18162,7 +18225,7 @@ Watch.
 
 ## BUCKET: Infrastructure / Remote Workstation
 
-Cards: 5
+Cards: 6
 
 ### anomalyco/opencode-rune
 
@@ -18245,6 +18308,27 @@ Circus and Camelot graphical access; remote media workstation; hardware KVM comp
 
 NEXT:
 Test on a separate trusted network/profile; measure latency, video quality, reconnect, peripheral behavior and host resource use.
+
+---
+
+### googlecolab/google-colab-cli
+
+URL: https://github.com/googlecolab/google-colab-cli
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 4867
+
+WHAT:
+The official Colab CLI from the googlecolab organization starts CPU, GPU or TPU runtimes, runs local scripts or notebooks, moves files, opens SSH over WebSocket and tears the runtime down after `colab run`. Linux and macOS only. Sign-in is OAuth or Application Default Credentials, and tokens are stored under `~/.config/colab-cli`. Which GPUs, how long and how many compute units depend on the account's Colab plan and quotas, not on the CLI. It ships a `colab-operator` skill and a plugin for Google Antigravity. Apache-2.0. Colab's own FAQ forbids SSH shells and remote desktops on free runtimes without a positive compute unit balance, so `colab ssh` needs paid units.
+
+FIT:
+A scripted route to GPU time for short jobs that our hosts cannot run.
+
+PROJECT:
+ComputeRadar, ModelFit.
+
+NEXT:
+Pilot only on a test account with no real data. Skill Fabrique: `colab-operator` after Loki's review. No paid compute units without approval.
 
 ---
 
@@ -25526,7 +25610,7 @@ STUDY; benchmarks only on public datasets.
 
 ## BUCKET: LLM Engineering / Reasoning & Evals
 
-Cards: 11
+Cards: 12
 
 ### dezoito/ollama-grid-search
 
@@ -25672,6 +25756,27 @@ CROWDTRAIN-001 (#56), ModelFit (#43).
 
 NEXT:
 Research only: no installer, no training, no downloads, no public pool.
+
+---
+
+### jacksonjp0311-gif/cortex-artificial-cognition
+
+URL: https://github.com/jacksonjp0311-gif/cortex-artificial-cognition
+VERDICT: KEEP / STRATEGIC
+SCORE: —
+STARS: 147
+
+WHAT:
+CORTEX Studio is a local interpretability workbench: logit lens, ablations, activation telemetry and weight edits for local models such as Qwen through GGUF, PyTorch, Ollama or LM Studio, with adapters for other models. It keeps hashed tensors and null controls, and runs static scans. The README carries many self-reported results and an author-maintained progress rubric; none are independent. Its own charter rules out claims about minds or consciousness. **Read it as a narrow tool for specific tasks, not as evidence of general reasoning.** Code MIT, anatomy atlas CC BY-SA 4.0. Created 2026-12-09.
+
+FIT:
+Inspecting what a local model does inside, with controls, is useful when we choose local models.
+
+PROJECT:
+ModelFit, research reference.
+
+NEXT:
+Read the adapters and the null-control method. No run on our hosts; the large local models do not fit them.
 
 ---
 
@@ -27071,7 +27176,7 @@ TRY FOSS build на Android: Telegram screenshot, EXIF original, scan, HEIC/JXL,
 
 ## BUCKET: Mixing / Mastering / Audio Engineering
 
-Cards: 16
+Cards: 17
 
 ### BobClawblaw/torqwave
 
@@ -27402,6 +27507,27 @@ Mixing / Mastering / Audio Engineering
 
 NEXT:
 проверить README, лицензию, активность и сделать smoke-test
+
+---
+
+### marcoarment/flame
+
+URL: https://github.com/marcoarment/flame
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 810
+
+WHAT:
+FLAME is Forecast's modified LAME MP3 encoder for podcasts. Output stays standard CBR MP3. The author claims FLAME at 96 kbit/s matches stock LAME at 128, from ViSQOL, CDPAM, spectral and noise-to-mask measures on their own sample set; we have not reproduced it. Some MP3 features are off by default because FFmpeg and Chrome decoders mishandle them. The README says most of the changes and documentation were written by AI. C, no releases. LGPL-2.0-or-later; GitHub shows no license because COPYING is the LGPL text.
+
+FIT:
+Smaller files for speech and radio archives, if the quality holds in a blind test of our own.
+
+PROJECT:
+Radio / audio operations, archive encoding.
+
+NEXT:
+Blind A/B and ABX plan with Diderot on public-domain and synthetic material. Never re-encode archival originals.
 
 ---
 
@@ -38033,19 +38159,19 @@ NEXT:
 URL: https://github.com/heygen-com/hyperframes
 VERDICT: KEEP
 SCORE: 49
-STARS: 58931
+STARS: 111327
 
 WHAT:
 Toolkit для создания motion graphics как HTML compositions с последующим video render.
 
 FIT:
-—
+An Apache-2.0 framework, CLI and agent skills that turn HTML into video and render locally on Linux, so programmatic video needs no paid plan. **HyperFrames Studio, the web editor and desktop app, is not open source**; its hosted models and built-in agent run on credits (Free: at least 5,000 one-off credits; Pro: $25 a month, 25,000 credits). The desktop app can also drive our own agent, billed by that agent's plan. Facts from hyperframes.studio/about (dated 2026-12-16), read 2026-12-21.
 
 PROJECT:
-—
+Media Factory / Video: explainers, data-driven clips and motion cards rendered from HTML by our agents.
 
 NEXT:
-—
+Keep to the open-source core and local rendering; no Studio sign-in or paid credits without approval. Official skills go to the Skill Fabrique only after a security review, pinned to a commit.
 
 ---
 
