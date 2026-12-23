@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-23T08:29:08
+Generated: 2026-12-23T09:29:54
 Date: 2026-12-23
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,54 +8,54 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1481
+- Total curated cards: 1550
 - Buckets: 105
 
 ## Bucket summary
 
-- Agent Harness / Experimental: 3
-- Agent Infrastructure / Architecture: 12
-- Agent Infrastructure / Browser Automation: 3
+- Agent Harness / Experimental: 4
+- Agent Infrastructure / Architecture: 14
+- Agent Infrastructure / Browser Automation: 4
 - Agent Infrastructure / Communications: 5
 - Agent Infrastructure / Credentials: 2
-- Agent Infrastructure / Personal AI: 5
-- Agent Memory / Context: 121
-- Agent Reliability / Evals & Production: 49
-- Agent Security / Governance: 92
+- Agent Infrastructure / Personal AI: 6
+- Agent Memory / Context: 127
+- Agent Reliability / Evals & Production: 54
+- Agent Security / Governance: 103
 - AI Agents / Local-first: 4
 - AI Infrastructure / Identity & Access: 1
 - AI Infrastructure / Local Inference: 2
 - AI Infrastructure / Model Gateways: 1
 - Audio / Music Intelligence: 1
-- Audio / Music Tools: 4
+- Audio / Music Tools: 6
 - Audio / Speech Processing: 1
-- Automation / Event Workflows: 53
+- Automation / Event Workflows: 58
 - Broadcast / Playout / Automation: 7
 - Creative / Documentation: 1
 - Creative / Game Development: 4
 - Creative / Motion Design: 3
-- Creative / Vector Graphics: 5
+- Creative / Vector Graphics: 6
 - Creative / Video Editing: 3
-- CRM / Relationship Intelligence: 2
+- CRM / Relationship Intelligence: 3
 - Design / Agent QA: 1
-- Design / Image Editing: 21
-- Design Systems / Visual QA: 52
+- Design / Image Editing: 22
+- Design Systems / Visual QA: 53
 - Development / Architecture QA: 1
 - Development / Design Review: 1
 - Development / Performance Engineering: 3
 - Development / Release QA: 1
-- Development / Skill Management: 4
+- Development / Skill Management: 9
 - Development / Verification: 5
-- Device Control / Capture: 17
+- Device Control / Capture: 18
 - Device Integration / Local-First Systems: 3
-- Document Parsing / Ingestion: 30
+- Document Parsing / Ingestion: 31
 - Editorial / Writing QA: 1
 - Font Creation / Typography Tools: 20
 - Full-Song AI / Suno Alternatives: 15
-- Infographics / Visual Storytelling: 54
-- Infrastructure / Networking: 12
+- Infographics / Visual Storytelling: 55
+- Infrastructure / Networking: 14
 - Infrastructure / Remote Workstation: 6
-- Infrastructure / Server Management: 7
+- Infrastructure / Server Management: 8
 - Infrastructure / Software Distribution: 1
 - Interactive Reports / Data Apps: 14
 - Knowledge / Mind Mapping: 1
@@ -75,9 +75,9 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Media Relations / Outreach Automation: 2
 - Media Tools / Mobile Image Workbench: 1
 - Mixing / Mastering / Audio Engineering: 17
-- Monitoring / Change Intelligence: 3
+- Monitoring / Change Intelligence: 4
 - Music Generation / AI Music: 11
-- Newsroom / Data Journalism: 21
+- Newsroom / Data Journalism: 22
 - Newsroom / Source Security: 1
 - Offline / Field Computing: 2
 - Operational Platforms / Extensible Systems: 3
@@ -92,32 +92,32 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Publishing / Layout / PDF: 17
 - Radio / Audio Ops: 28
 - Research / Agent Context / Reading: 3
-- Research / Agent Skills: 10
+- Research / Agent Skills: 11
 - Research / Evidence Graphs: 1
 - Research / Evidence Synthesis: 2
 - Research / Graph Visualization: 1
 - Research / Source Adapters: 1
 - Research / Transcription: 3
-- Research Infrastructure / Search: 3
+- Research Infrastructure / Search: 4
 - Reverse Engineering / Binary Analysis: 28
-- Search / Retrieval Engineering: 51
+- Search / Retrieval Engineering: 53
 - Security / AI Evaluation: 3
-- Security / Learning: 1
+- Security / Learning: 2
 - Security / Learning & Discovery Sources: 2
-- Social Media / Content Ops: 5
+- Social Media / Content Ops: 6
 - Software Architecture / Design References: 3
-- Speech / TTS & Voice: 47
-- System Architecture / Engineering Patterns: 45
+- Speech / TTS & Voice: 50
+- System Architecture / Engineering Patterns: 48
 - Telegram Bots / Automation: 3
-- Video Production / Editing: 117
+- Video Production / Editing: 120
 - Video Production / Enhancement: 1
 - Video Production / Rendering: 3
 - Visual Systems / Data Storytelling: 1
 - Visual Systems / Media Factory: 3
 - Voice / Speech AI: 1
-- Web Data / Crawling & Extraction: 22
+- Web Data / Crawling & Extraction: 23
 - Web Data / Platform Discovery: 2
-- Web Intelligence / SEO & AI Visibility: 19
+- Web Intelligence / SEO & AI Visibility: 21
 
 ## Today's run
 
@@ -130,7 +130,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## BUCKET: Agent Harness / Experimental
 
-Cards: 3
+Cards: 4
 
 ### affaan-m/ECC
 
@@ -195,9 +195,30 @@ Docs only. Experimental status, no pinned release; no runs until there is a rele
 
 ---
 
+### ZhangShenao/harness9
+
+URL: https://github.com/ZhangShenao/harness9
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 158
+
+WHAT:
+A Go runtime for tool-calling agents: `Run`/`RunStream`, cancellation through `context`, limits on turns, tool timeouts and parallel calls; MCP, OpenTelemetry and a native sandbox. Also an HTTP/SSE server and a macOS desktop app; v2.2.0 binaries come with a SHA256SUMS file. The 88.7% SWE-bench Lite figure is the author's claim and not reproduced.
+
+FIT:
+A small embeddable harness with clear limits and telemetry, a reference for our own runners.
+
+PROJECT:
+Agent runtime reference.
+
+NEXT:
+Read the sandbox and limits code; run only the scripted example that needs no API key, in a temporary directory.
+
+---
+
 ## BUCKET: Agent Infrastructure / Architecture
 
-Cards: 12
+Cards: 14
 
 ### andylizf/open-daytona
 
@@ -241,6 +262,27 @@ NEXT:
 
 ---
 
+### faulkj/fhirHydrant
+
+URL: https://github.com/faulkj/fhirHydrant
+VERDICT: KEEP
+SCORE: —
+STARS: 18
+
+WHAT:
+Node.js MCP server for FHIR R4+ APIs over SMART Backend Services, with config-driven tools, FHIRPath filtering, safe pagination and audit events.
+
+FIT:
+A config-driven MCP tool surface with audit events.
+
+PROJECT:
+MCP design reference.
+
+NEXT:
+None.
+
+---
+
 ### ghost233lism/StateWeaver
 
 URL: https://github.com/ghost233lism/StateWeaver
@@ -280,6 +322,27 @@ Lancelot; Noosphere; editorial queues; workflow design.
 
 NEXT:
 Audit one existing Lancelot workflow against the twelve factors; record concrete gaps and prioritize small measured changes.
+
+---
+
+### modelcontextprotocol/swift-sdk
+
+URL: https://github.com/modelcontextprotocol/swift-sdk
+VERDICT: KEEP
+SCORE: —
+STARS: 1673
+
+WHAT:
+Official Swift SDK for MCP servers and clients, maintained with Apple. Serves both the handshake protocol revisions (up to 2025-11-25) and the stateless 2026-07-28 revision with `server/discover`.
+
+FIT:
+A clear account of the stateless 2026-07-28 MCP revision.
+
+PROJECT:
+MCP protocol reference.
+
+NEXT:
+Reference for protocol versions only.
 
 ---
 
@@ -453,7 +516,7 @@ Watch.
 
 ## BUCKET: Agent Infrastructure / Browser Automation
 
-Cards: 3
+Cards: 4
 
 ### citrolabs/ego-lite
 
@@ -494,6 +557,27 @@ Browser QA (#33), TokenWise (#49).
 
 NEXT:
 Study the caching pattern only. **The `Stealth Mode` / anti-bot patches are outside our scope: no detection or anti-bot circumvention.** No hosted Hyperbrowser key.
+
+---
+
+### Ravikisha/dbrowser
+
+URL: https://github.com/Ravikisha/dbrowser
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Browser agent on Playwright: a small scoring model chooses the next action and a large model (Gemini) is called only as a fallback. Runs in your Chrome through an extension, from the CLI, over REST or as an MCP server. The cost of about $0.001 per task is the author's figure. Zero stars.
+
+FIT:
+Cheap step selection is an idea worth checking for our browser tasks.
+
+PROJECT:
+Browser automation reference.
+
+NEXT:
+Read the scoring model; test only on local fixture pages, never on logged-in sessions.
 
 ---
 
@@ -675,7 +759,7 @@ NEXT:
 
 ## BUCKET: Agent Infrastructure / Personal AI
 
-Cards: 5
+Cards: 6
 
 ### LofiSu/LofiBot
 
@@ -716,6 +800,27 @@ Lancelot; Small Model Fabric; agent runtime comparison; evaluation harness.
 
 NEXT:
 Compare one existing Lancelot task against the trace schema and local engine abstraction; test in isolation rather than migrate.
+
+---
+
+### henrydaum/second-brain
+
+URL: https://github.com/henrydaum/second-brain
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 704
+
+WHAT:
+Self-hosted AI agent designed like an operating system: a kernel enforces a modular security policy, and bundled plugins provide chat, file explorer and browser. The agent can write and test new plugins through its own chat. The security claims are the author's; the kernel policy is not independently reviewed.
+
+FIT:
+A clean split between a policy kernel and plugins, the same boundary we want between agents and tools.
+
+PROJECT:
+Architecture reference for agent permission boundaries.
+
+NEXT:
+Read the kernel policy model as a donor pattern; do not let it generate plugins on a working host.
 
 ---
 
@@ -784,7 +889,7 @@ Read the session schema and hooks. Try on synthetic logs only, with the ping off
 
 ## BUCKET: Agent Memory / Context
 
-Cards: 121
+Cards: 127
 
 ### 23skdu/longbow
 
@@ -3319,6 +3424,27 @@ Read the code; install only via #58 after Loki.
 
 ---
 
+### chandra447/pi-hermes-memory
+
+URL: https://github.com/chandra447/pi-hermes-memory
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 555
+
+WHAT:
+Extension for the Pi coding agent: global, per-project and user-profile facts in editable Markdown, full-text search over past sessions in SQLite, reusable procedures as `SKILL.md`, periodic background review and consolidation. The author states that secrets and prompt-injection patterns are blocked before storing and that everything stays under `~/.pi/agent/`. Node 22.19+ or Bun. Claims are the author's; not run by us.
+
+FIT:
+A compact Hermes-style memory loop with Markdown as the source of truth, close to how we already keep project notes.
+
+PROJECT:
+Project Brain comparison: memory lifecycle, consolidation, content scanning.
+
+NEXT:
+Read the storage and scan code; compare with Hermes memory features using metadata only. Synthetic notes only; no install on working hosts.
+
+---
+
 ### ChrystianSchutz/ThreadShelf
 
 URL: https://github.com/ChrystianSchutz/ThreadShelf
@@ -3337,6 +3463,27 @@ Personal knowledge search, PERSONAL-INTELLIGENCE-001.
 
 NEXT:
 Try with the synthetic data first. Importing real exports is the owner's decision.
+
+---
+
+### deepbluemoon/mneme
+
+URL: https://github.com/deepbluemoon/mneme
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 9
+
+WHAT:
+Records prompts typed into Claude Code, Codex, Cursor and others into a local SQLite store, summarises per project and injects the summary at session start; MCP server for search. **Installing the hook consents to importing past history on first start.**
+
+FIT:
+Per-project summaries are useful; history import is a privacy risk.
+
+PROJECT:
+Project Brain comparison.
+
+NEXT:
+Read only. No hook install: it would import working prompts.
 
 ---
 
@@ -3361,6 +3508,27 @@ Try the disposable demo after approval. No persistent service.
 
 ---
 
+### HiveForensics-AI/knolo-core
+
+URL: https://github.com/HiveForensics-AI/knolo-core
+VERDICT: KEEP / STRATEGIC
+SCORE: —
+STARS: 1357
+
+WHAT:
+Packs knowledge into a portable Knowledge Image, pinned by digest and mounted locally over MCP; each query returns a receipt id and the state root. The README says plainly that the receipt is an integrity check and does not prove a claim. No model calls and no vector DB; deterministic.
+
+FIT:
+Digest-pinned knowledge with receipts matches our provenance-first approach.
+
+PROJECT:
+Project Brain / Vernadsky: exchange format and receipt check.
+
+NEXT:
+Package 3: one synthetic image exchange between two agents, with independent digest and receipt verification.
+
+---
+
 ### HKUDS/TokenWise
 
 URL: https://github.com/HKUDS/TokenWise
@@ -3379,6 +3547,48 @@ Token economy of Andalusia agents.
 
 NEXT:
 Measure only within #49; don't treat the 50% claim as fact.
+
+---
+
+### iwe-org/iwe
+
+URL: https://github.com/iwe-org/iwe
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 1901
+
+WHAT:
+IWE turns a folder of ordinary Markdown into a knowledge graph: a link in its own paragraph is an inclusion link, so hierarchy comes from plain links. CLI (`iwe find`, `iwe tree`, filters on frontmatter), an MCP server for agents, a Mac app and a browser app; Rust, local, no database. Packages on npm and Cargo. Notes stay plain files in Git.
+
+FIT:
+A graph over plain Markdown without a database fits our Git-kept notes and gives agents structured lookup.
+
+PROJECT:
+Project Brain / Vernadsky: Markdown exchange, recall and link structure.
+
+NEXT:
+Package 3 test on a small synthetic Markdown set: recall, latency and what the MCP server can write. Read-only first.
+
+---
+
+### lobu-ai/lobu
+
+URL: https://github.com/lobu-ai/lobu
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 245
+
+WHAT:
+Context layer and ontology: connect tools and data, define entities, relationships, segments and metrics once, so agents read them the same way; permission-aware memory, approvals and automations. The quick start uses a hosted MCP endpoint with OAuth.
+
+FIT:
+A shared ontology addresses agents disagreeing about the same facts.
+
+PROJECT:
+Project Brain comparison.
+
+NEXT:
+Package 3: read-only review of the self-hosted path; no hosted sign-in.
 
 ---
 
@@ -3443,6 +3653,27 @@ PROJECT:
 
 NEXT:
 DEEP STUDY архитектуры; lab только после понимания, что конкретно хотим заменить или перенять.
+
+---
+
+### Primo-Studio/openclaw-memoria
+
+URL: https://github.com/Primo-Studio/openclaw-memoria
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 7
+
+WHAT:
+Local memory for several agents (Claude Code, Codex, OpenClaw, any MCP agent): each agent gets private memory, and facts about the user go to one shared space; no telemetry. Public beta; default branch `memoria-v1` is a rebuild, and the README points to a status file with measured state. The install script targets macOS.
+
+FIT:
+Governed sharing between private agent memories is the model we need.
+
+PROJECT:
+Project Brain comparison.
+
+NEXT:
+Read the sharing rules and status file; synthetic data only.
 
 ---
 
@@ -3511,7 +3742,7 @@ Study MCP permissions and the edition boundary before any pilot.
 
 ## BUCKET: Agent Reliability / Evals & Production
 
-Cards: 49
+Cards: 54
 
 ### Adi15Jain/cf_ai_next_doctor
 
@@ -4478,6 +4709,27 @@ Study the trace and evaluation model. Synthetic traces only; no automatic rule p
 
 ---
 
+### Faultline-lab/faultline
+
+URL: https://github.com/Faultline-lab/faultline
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 7
+
+WHAT:
+A research workbench with papers, pre-registered experiments and raw traces. Reported results: a client-side contract cut MCP tool-poisoning success from 30.32% to 7.41% over 1,800 paired runs, but also blocked 24.5% of traces where the attack was ignored; quoting injected text is not the same as compromise (24.5% vs 3.0%). The authors say the results come from specific models through one gateway and list limitations.
+
+FIT:
+Measured numbers with the costs shown, useful as a test reference for our gate.
+
+PROJECT:
+Cordon / Forum test references.
+
+NEXT:
+Use the published traces as offline fixtures for package 1; do not generalise the numbers beyond their setup.
+
+---
+
 ### HKUDS/AgentPilot
 
 URL: https://github.com/HKUDS/AgentPilot
@@ -4499,6 +4751,48 @@ Study at the pinned commit; tests only on held-out tasks with fixed weights.
 
 ---
 
+### jasondiaz-dev/incident-guide
+
+URL: https://github.com/jasondiaz-dev/incident-guide
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Keeps one structured incident record (severity, roles, impact, timeline, actions) in step across Slack, Jira and a web chat; finds when errors began from Cloudflare metrics, ranks recent changes for humans to confirm, reminds about status updates and drafts a blameless postmortem. No LICENSE file: all rights reserved, so this is reference only, not for reuse.
+
+FIT:
+The incident-record model and change ranking are a good design reference.
+
+PROJECT:
+Incident handling reference.
+
+NEXT:
+Read the design notes; no reuse of code.
+
+---
+
+### joun-kazmi/cf_ai_ci_triage
+
+URL: https://github.com/joun-kazmi/cf_ai_ci_triage
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Paste a failing CI log; a Cloudflare Workflow extracts the error, searches shared memory in Vectorize for solved failures and asks Llama 3.3 for a diagnosis with evidence. A human reviews and approves before anything is saved.
+
+FIT:
+Human-approved memory writes are the right pattern.
+
+PROJECT:
+CI triage reference.
+
+NEXT:
+Reference; synthetic logs only if tried.
+
+---
+
 ### Leonxlnx/unlazy
 
 URL: https://github.com/Leonxlnx/unlazy
@@ -4517,6 +4811,27 @@ Telegraph acceptance standard, QA, Harness Fabrique.
 
 NEXT:
 Run a bounded pilot on a synthetic fixture with our own minimal ledger. Loki holds import of the full skill; no global hooks and no agent-side `--approve` (#6/7800800987).
+
+---
+
+### milatechtransfer/heams
+
+URL: https://github.com/milatechtransfer/heams
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 19
+
+WHAT:
+Framework for evaluating agent memory systems on five dimensions reported side by side: performance, privacy (contextual integrity), security against adversarial input, user sovereignty (see, edit, delete, retention) and efficiency (tokens, cost, latency, storage).
+
+FIT:
+Gives us a neutral yardstick to compare memory candidates.
+
+PROJECT:
+Project Brain evaluation method.
+
+NEXT:
+Package 3: use its dimensions as the scoring sheet; run only synthetic suites.
 
 ---
 
@@ -4562,9 +4877,51 @@ Study the policy and recovery design; compare with the current Telegraph approva
 
 ---
 
+### vivekiitb2708/agentshield-evals
+
+URL: https://github.com/vivekiitb2708/agentshield-evals
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Replays up to 102 synthetic requests against an authorisation layer and shows which decisions changed from the expected policy; PDF reports and a local ledger. Zero stars, created 2026-12-22.
+
+FIT:
+Regression checks for policy changes.
+
+PROJECT:
+Cordon / Forum test reference.
+
+NEXT:
+Package 1: use the synthetic set against our candidate policy.
+
+---
+
 ## BUCKET: Agent Security / Governance
 
-Cards: 92
+Cards: 103
+
+### 0x4m4/hexstrike-ai
+
+URL: https://github.com/0x4m4/hexstrike-ai
+VERDICT: KEEP
+SCORE: —
+STARS: 16478
+
+WHAT:
+MCP server and multi-agent framework that lets AI agents run 150+ offensive security tools for automated penetration testing and bug bounty work. **Defensive lab reference only: no operational task, no runs against any target.**
+
+FIT:
+Shows what an attacker's agent toolchain looks like, for threat modelling.
+
+PROJECT:
+Threat-model reference for Cordon.
+
+NEXT:
+None. Do not install or run.
+
+---
 
 ### 0xNyk/agent-security
 
@@ -7974,6 +8331,27 @@ NEXT:
 
 ---
 
+### Aaditya1273/Agent.md
+
+URL: https://github.com/Aaditya1273/Agent.md
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 11
+
+WHAT:
+npm `activate-agentmd`: lints `CLAUDE.md`, `AGENTS.md`, `GEMINI.md`, Cursor rules, `SKILL.md`, hooks and MCP configs for secrets, prompt injection and supply-chain risk; turns 'never' rules into permissions; blocks forbidden commands through a hook; pins MCP servers in a lockfile.
+
+FIT:
+A lockfile for agent instruction files and MCP servers fills a real gap.
+
+PROJECT:
+Skill Fabrique: scan and pin steps.
+
+NEXT:
+Package 2: run the linter on synthetic instruction files only; no hooks on working hosts.
+
+---
+
 ### arcjet/arcjet-js
 
 URL: https://github.com/arcjet/arcjet-js
@@ -8089,6 +8467,90 @@ WATCH и DEEP STUDY; забирать lifecycle/state machine, пока прод
 
 ---
 
+### ccarter01011/traxagent-plugin
+
+URL: https://github.com/ccarter01011/traxagent-plugin
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 244
+
+WHAT:
+Two tools: a read-only MCP server that reports AI spend across APIs and coding tools, and the TraxAgent Scan CLI that checks agent setups (Claude Code, Cursor, Gemini CLI, MCP, n8n and others) offline for risky access, with JSON and SARIF output.
+
+FIT:
+An offline access scanner with SARIF output is useful for audits.
+
+PROJECT:
+Agent audit tooling.
+
+NEXT:
+Try the offline scan on a synthetic config only; the spend side needs no connection.
+
+---
+
+### corintai/Codel
+
+URL: https://github.com/corintai/Codel
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 8
+
+WHAT:
+Decision language and Rust engine: YAML policies that state what data to fetch, which rules apply and what action to request; the same policy runs in the CLI and in an application. Built so that LLMs can write and test policies. Eight stars.
+
+FIT:
+A readable policy layer that agents can draft and humans can review.
+
+PROJECT:
+Cordon / Forum: candidate policy engine.
+
+NEXT:
+Package 1: compare with Cedar (Emergent) on synthetic policies, with fail-closed checks.
+
+---
+
+### cxp-oss/cxp
+
+URL: https://github.com/cxp-oss/cxp
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 1
+
+WHAT:
+Authorisation profile and receipt layer: each tool call is checked against a signed, single-use permission before it runs (MCP `tools/call`, JSON HTTP, CI mutations). Profiles OAuth RAR and SD-JWT rather than a new token format; TypeScript and Python SDKs. One star, created 2026-12-10.
+
+FIT:
+Permissions the model cannot forge, plus receipts, is the core Cordon idea.
+
+PROJECT:
+Cordon / Forum: candidate donor.
+
+NEXT:
+Package 1 source review: replay denial, scope and receipt verification on synthetic calls.
+
+---
+
+### deepthiravipati89/cf_ai_edgeguard
+
+URL: https://github.com/deepthiravipati89/cf_ai_edgeguard
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Assistant on Cloudflare Workers (Agents SDK, Workers AI Llama 3.3, Durable Objects with SQLite, Workflows) that inspects public domains, runs background audits, checks DNS records over DoH, drafts WAF rules and schedules checks. Zero stars. No LICENSE file: all rights reserved, so this is reference only, not for reuse.
+
+FIT:
+A compact reference for stateful agents on Workers.
+
+PROJECT:
+Cloudflare agent pattern reference.
+
+NEXT:
+Read only; no scans of third-party domains.
+
+---
+
 ### gitseed-dev/gitseed
 
 URL: https://github.com/gitseed-dev/gitseed
@@ -8107,6 +8569,27 @@ Agent security (research).
 
 NEXT:
 Study the architecture; no deployment.
+
+---
+
+### Govcraft/emergent
+
+URL: https://github.com/Govcraft/emergent
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 27
+
+WHAT:
+Rust orchestration where the agent proposes each action as an event and a Cedar policy, the agent's verified identity and duties in force decide; undeclared events are refused. SQLite history keeps proposals, decisions and redacted denied attempts, so evals see what was blocked.
+
+FIT:
+Policy outside the model plus a record of denied attempts is the Cordon design goal.
+
+PROJECT:
+Cordon / Forum: candidate donor for policy and audit.
+
+NEXT:
+Package 1 source review: identity, replay denial and fail-closed paths, on synthetic events.
 
 ---
 
@@ -8173,6 +8656,48 @@ Security review (Loki) before any connection; no keys handed over.
 
 ---
 
+### poncema4/ember
+
+URL: https://github.com/poncema4/ember
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Small local security model on Ollama: checks MCP tool descriptions, prompts, documents and tool outputs for prompt injection and related problems, and reviews code by CWE. The README says that only prompt injection is covered by training and measured scores; the other categories rest on instructions and the base model. Zero stars, created 2026-12-21.
+
+FIT:
+A local classifier is a cheap first filter, if its false negatives are known.
+
+PROJECT:
+Small Model Factory: classifier benchmark.
+
+NEXT:
+Package 4: check weight and base-model licence and fit to a small local GPU; run on inert synthetic samples and clean controls. A classifier is not authorisation.
+
+---
+
+### rohitgollarahalli/mcpx
+
+URL: https://github.com/rohitgollarahalli/mcpx
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 7
+
+WHAT:
+One Go binary with one YAML config: an MCP gateway with auth, tool-level policy, rate limits, audit and tool-integrity pinning, plus `mcpx scan`, which reads every tool definition from configured MCP servers and checks 15 fixed rules (hidden unicode, prompt injection, exfiltration, tool shadowing, rug pulls against a baseline and more). It never calls a tool, but a scan does start stdio servers as the client would. The README says a clean scan is not proof of safety. Seven stars, young project.
+
+FIT:
+Pinning tool descriptions and catching rug pulls is the gap in our MCP intake.
+
+PROJECT:
+Cordon / Forum: candidate donor for tool pinning and scan rules.
+
+NEXT:
+Package 1 source review, then a scan on the repo's own poisoned demo servers in isolation. Never point it at working configs.
+
+---
+
 ### saasvista/aibom-scanner
 
 URL: https://github.com/saasvista/aibom-scanner
@@ -8197,6 +8722,27 @@ NEXT:
 Запустить локально на одном нашем agent/MCP repository и сравнить
 найденный inventory с фактическими integrations. Особенно проверить
 dangerous capability triad и unpinned MCP launchers.
+
+---
+
+### sharan643-gif/VERICORDON
+
+URL: https://github.com/sharan643-gif/VERICORDON
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Task-scoped signed permissions, human approvals and independently verifiable execution receipts for agents and MCP tools. v0.1.0 engineering preview; the README states it is not independently audited. Zero stars, created 2026-12-21.
+
+FIT:
+Same problem as CXP, useful as a second design to compare.
+
+PROJECT:
+Cordon / Forum comparison.
+
+NEXT:
+Package 1 source review next to CXP.
 
 ---
 
@@ -8258,6 +8804,27 @@ NEXT:
 Сопоставить Aegis artifact/journal/effect model с нашим Lancelot
 execution log. Отдельно проверить, можно ли заимствовать versioned
 event/proof formats без заимствования всего runtime.
+
+---
+
+### SyedAnas01/mcp-safeguard
+
+URL: https://github.com/SyedAnas01/mcp-safeguard
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 11
+
+WHAT:
+Boots an MCP server, calls every tool with probe payloads and reports a bug only when a deterministic oracle confirms it (SSRF via a local canary, command injection, path traversal, SQLi and more), with a replayable call. No LLM. The README says a clean run proves nothing. Write-up cites six fixed SSRF CVEs.
+
+FIT:
+Proof-only findings cut false positives in MCP review.
+
+PROJECT:
+Cordon / Forum test reference.
+
+NEXT:
+Package 1: run only against deliberately vulnerable local fixtures in isolation; never against third-party servers.
 
 ---
 
@@ -8497,7 +9064,7 @@ Test a few known recordings, compare mixed and separated stems, inspect MIDI tim
 
 ## BUCKET: Audio / Music Tools
 
-Cards: 4
+Cards: 6
 
 ### jotapemj/Fision-Server
 
@@ -8538,6 +9105,27 @@ Media ingestion; video/audio source adapters; collectors that depend on unstable
 
 NEXT:
 Study the extractor/update and CI smoke-test path, then reproduce the pattern on one unstable source adapter in our own collection stack.
+
+---
+
+### barogram/lyra
+
+URL: https://github.com/barogram/lyra
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 9
+
+WHAT:
+Self-hosted music library tool: tags from MusicBrainz and AcoustID, lyrics, cover art, rule-based filing and duplicate checks. Every write, move and delete is recorded and can be undone; listens on localhost by default. Optional LLM pre-review; lyrics sources include Chinese services.
+
+FIT:
+Preview and undo for every write is the rule we want for media tools.
+
+PROJECT:
+Design & Media Fabrique: tagging dry run.
+
+NEXT:
+Package 7: dry run and undo on a synthetic music folder; no real library.
 
 ---
 
@@ -8583,6 +9171,27 @@ NEXT:
 
 ---
 
+### trockenmoos-droid/traunwerk
+
+URL: https://github.com/trockenmoos-droid/traunwerk
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 7
+
+WHAT:
+Free granular drum machine (VST3, AU, LV2, standalone): eight voices built from grain clouds with a sharp transient layer, and a generative sequencer. Source is on GitHub, but there is no licence. No LICENSE file: all rights reserved, so this is reference only, not for reuse.
+
+FIT:
+A creative audio tool; optional part of package 7.
+
+PROJECT:
+Design & Media Fabrique (optional).
+
+NEXT:
+Optional: try the LV2 build on synthetic material only, after a checksum check.
+
+---
+
 ## BUCKET: Audio / Speech Processing
 
 Cards: 1
@@ -8610,7 +9219,7 @@ Compare original -> Whisper, Voice Isolator -> Whisper and Fision -> Whisper on 
 
 ## BUCKET: Automation / Event Workflows
 
-Cards: 53
+Cards: 58
 
 ### 0000F8/n8n-nodes-saltapp
 
@@ -8758,6 +9367,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### cayirhalil/n8n-automation-templates
+
+URL: https://github.com/cayirhalil/n8n-automation-templates
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+Importable n8n templates with placeholder credentials: email to Sheets, document OCR classifier, CRM sync, AI content pipeline and error-handling patterns. The 'production-tested' claim is the author's. Zero stars.
+
+FIT:
+Error-handling patterns to compare with ours.
+
+PROJECT:
+Workflow reference.
+
+NEXT:
+Reference only.
 
 ---
 
@@ -9018,6 +9648,27 @@ PROJECT:
 
 NEXT:
 —
+
+---
+
+### flicky-official/enquiry-to-crm-n8n
+
+URL: https://github.com/flicky-official/enquiry-to-crm-n8n
+VERDICT: KEEP
+SCORE: —
+STARS: 1
+
+WHAT:
+Runnable demo: web form, n8n workflow, mock CRM and email alert through Mailpit, fake data only. Documents failure modes: CRM down while email still sends, duplicates, honeypot. The author marks an untested wait time as UNVERIFIED.
+
+FIT:
+Documented failure modes are a good template for our own workflow tests.
+
+PROJECT:
+Workflow test patterns.
+
+NEXT:
+Reference for test cases; no run needed.
 
 ---
 
@@ -9462,6 +10113,27 @@ NEXT:
 
 ---
 
+### PrinceLafiz/n8n-webhook-ai-agent-alerts
+
+URL: https://github.com/PrinceLafiz/n8n-webhook-ai-agent-alerts
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+An n8n workflow: POST webhook into an AI Agent node (Gemini) that extracts fields with `$fromAI()`, appends rows to Google Sheets with a `$now` timestamp and sends Telegram alerts. No LICENSE file: all rights reserved, so this is reference only, not for reuse.
+
+FIT:
+Shows a deterministic timestamp next to model-filled fields.
+
+PROJECT:
+Pattern reference.
+
+NEXT:
+None. Not to be copied.
+
+---
+
 ### purkat0301-sys/n8n-workflow-diff
 
 URL: https://github.com/purkat0301-sys/n8n-workflow-diff
@@ -9768,6 +10440,27 @@ NEXT:
 
 ---
 
+### ameer-agent-dev/stuw
+
+URL: https://github.com/ameer-agent-dev/stuw
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Sidecar in front of slow n8n webhooks: claims each idempotency key atomically in SQLite WAL, returns a job handle at once and accepts HMAC-SHA256-signed callbacks from n8n, so client retries after 60-125 s timeouts do not run the job twice. Node 22+. Zero stars, created 2026-12-21.
+
+FIT:
+Duplicate runs after timeouts are a real risk in our webhook flows.
+
+PROJECT:
+n8n reliability pattern.
+
+NEXT:
+Run its local self-test without n8n; read the claim and callback code.
+
+---
+
 ### miracleweasel/n8n-nodes-katto
 
 URL: https://github.com/miracleweasel/n8n-nodes-katto
@@ -9792,6 +10485,27 @@ NEXT:
 Использовать node schema как reference для нашего собственного n8n
 video job contract. Katto отдельно тестировать только если economics
 и data boundary приемлемы.
+
+---
+
+### nodesentry/cli
+
+URL: https://github.com/nodesentry/cli
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+CLI for self-hosted n8n: lists installed community packages from `~/.n8n/nodes/package.json`, looks up NodeSentry risk indicators and prints a checksum-pinned `N8N_COMMUNITY_PACKAGES` value. It never installs or runs the packages. **The free lookups send package names to the NodeSentry API**; the agent part belongs to a paid service and removes nodes automatically. Zero stars, created 2026-12-18.
+
+FIT:
+Pinning n8n community nodes by checksum is a supply-chain control we lack.
+
+PROJECT:
+n8n supply-chain hygiene.
+
+NEXT:
+Read the inventory and pin code; use the pin format without the API. No paid agent and no data sent to the service.
 
 ---
 
@@ -10155,7 +10869,7 @@ NEXT:
 
 ## BUCKET: Creative / Vector Graphics
 
-Cards: 5
+Cards: 6
 
 ### baidu/Unlimited-SVG
 
@@ -10264,6 +10978,27 @@ NEXT:
 
 ---
 
+### hridaya423/kelvin
+
+URL: https://github.com/hridaya423/kelvin
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 921
+
+WHAT:
+Open-source PCB design editor in Rust that opens and saves KiCad 10 projects directly; six views in one window; an MCP server for agents. 0.2.2 beta; Linux build unsigned (glibc 2.35+).
+
+FIT:
+An agent-readable PCB editor, relevant to hardware tinkering.
+
+PROJECT:
+Hardware projects.
+
+NEXT:
+Try the Linux build on a sample board only after a checksum check; beta.
+
+---
+
 ## BUCKET: Creative / Video Editing
 
 Cards: 3
@@ -10335,7 +11070,7 @@ NEXT:
 
 ## BUCKET: CRM / Relationship Intelligence
 
-Cards: 2
+Cards: 3
 
 ### abhinavxd/libredesk
 
@@ -10379,6 +11114,27 @@ Compare field model, activity log, MCP/API mutation semantics and approval bound
 
 ---
 
+### flicky-official/twenty-crm-lead-pipeline
+
+URL: https://github.com/flicky-official/twenty-crm-lead-pipeline
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 1
+
+WHAT:
+Idempotent tooling, dry run by default, that adds lead fields (source, score, status, next follow-up, marketing opt-in default false), a kanban view and a marketing list that excludes DO_NOT_CONTACT to a self-hosted Twenty CRM (v2.65.1), plus a tested n8n enquiry workflow. Services bind to loopback and the API key stays in the shell environment. Fake data only. One star, created 2026-12-20.
+
+FIT:
+Dry-run, idempotent schema changes and an opt-out view: the pattern we need before touching any CRM.
+
+PROJECT:
+CRM provisioning patterns.
+
+NEXT:
+Read the provisioning code against a disposable local Twenty with fake data. Nothing against a production CRM without a separate GO.
+
+---
+
 ## BUCKET: Design / Agent QA
 
 Cards: 1
@@ -10406,7 +11162,7 @@ Run read-only critique against existing screens; compare proposed edits to our d
 
 ## BUCKET: Design / Image Editing
 
-Cards: 21
+Cards: 22
 
 ### amigo-labs/amigo-pincel
 
@@ -10818,6 +11574,27 @@ NEXT:
 
 ---
 
+### huilygyc/ZeroDrop
+
+URL: https://github.com/huilygyc/ZeroDrop
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 84
+
+WHAT:
+Client-side toolkit with no backend: 27 tools for image and video compression, local background and watermark removal, PDF editing, document scanning, PaddleOCR and metadata cleaning; web and desktop builds.
+
+FIT:
+Zero-upload tools for sensitive files.
+
+PROJECT:
+Media tools.
+
+NEXT:
+Check the network requests in a local build before any real file.
+
+---
+
 ### juansebsol/re-pixel
 
 URL: https://github.com/juansebsol/re-pixel
@@ -10862,7 +11639,7 @@ WATCH и сравнение с более зрелым PhotoCraft по memory mo
 
 ## BUCKET: Design Systems / Visual QA
 
-Cards: 52
+Cards: 53
 
 ### 0design/ai-native-design-framework
 
@@ -13055,6 +13832,27 @@ TRY на одном нашем интерфейсе после design-extract; �
 
 ---
 
+### incluud/color-contrast-checker
+
+URL: https://github.com/incluud/color-contrast-checker
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 28
+
+WHAT:
+Astro app that checks colour pairs against WCAG 2.2 AA and AAA, generates OKLCH palettes and exports CSS custom properties and Figma-compatible JSON tokens.
+
+FIT:
+Contrast checks and OKLCH tokens for our figures and sites.
+
+PROJECT:
+Design & Media Fabrique: accessibility check next to Iris.
+
+NEXT:
+Package 7: run on one synthetic figure palette locally and compare with our own contrast check.
+
+---
+
 ### line/abc-def
 
 URL: https://github.com/line/abc-def
@@ -13347,7 +14145,7 @@ NEXT:
 
 ## BUCKET: Development / Skill Management
 
-Cards: 4
+Cards: 9
 
 ### actionbook/rust-skills
 
@@ -13388,6 +14186,27 @@ PROJECT:
 
 NEXT:
 **STUDY + TRY** — Проверить создание CLI-адаптера для одного собственного инструмента.
+
+---
+
+### rule-codes/agent-skills
+
+URL: https://github.com/rule-codes/agent-skills
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+Swift package that validates `SKILL.md` against the Agent Skills specification before loading or publishing. Apple platforms only (macOS 27 and siblings). AGPL-3.0 only, or a commercial licence from €1,000 a year.
+
+FIT:
+A typed model of the skill spec, useful when comparing validators.
+
+PROJECT:
+Skill Fabrique validator comparison.
+
+NEXT:
+Reference only; Apple-only and AGPL/commercial.
 
 ---
 
@@ -13432,6 +14251,90 @@ PROJECT:
 
 NEXT:
 **STUDY** — Сопоставить с реестром Skill Fabrique. Проверить лицензии, зависимости и стоимость API. Не устанавливать массово.
+
+---
+
+### amirsalaar/sksync
+
+URL: https://github.com/amirsalaar/sksync
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 2
+
+WHAT:
+Syncs remote Agent Skills and Agent Plugins across Codex, Claude Code, Pi, Hermes, Cursor, OpenCode, Antigravity and Copilot from one symlinked directory, without copying or double-loading. npm `sksync-cli`; unsigned binaries. Two stars.
+
+FIT:
+One source directory per project is close to our project-scoped sync.
+
+PROJECT:
+Skill Fabrique: sync step.
+
+NEXT:
+Package 2: project-scoped trial in a temporary home; compare with the existing skill sync tooling.
+
+---
+
+### Eliot5566/skill-gate
+
+URL: https://github.com/Eliot5566/skill-gate
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 1
+
+WHAT:
+Replaces `npx skills add`: scans first, BLOCK on critical findings, WARN pauses until `--yes`, and only a clean result installs. Also shows each skill's token cost and trigger collisions with installed skills. Zero dependencies; local scans offline. One star.
+
+FIT:
+The gate is the install command, which is the shape our workflow needs.
+
+PROJECT:
+Skill Fabrique: gate step.
+
+NEXT:
+Package 2: synthetic malicious and colliding skills; compare with existing tooling.
+
+---
+
+### redpeak-software/canarycell-action
+
+URL: https://github.com/redpeak-software/canarycell-action
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Offline pre-install review for `SKILL.md` skills and MCP servers, standard library only, Python 3.11+ on Linux; CLI, GitHub Action and local MCP server. Rules for typosquats, prompt injection and hidden exfiltration, without LLM calls. A paid audit is advertised. Zero stars.
+
+FIT:
+Offline, dependency-free scanning fits our constraints.
+
+PROJECT:
+Skill Fabrique: scan step.
+
+NEXT:
+Package 2: run on synthetic fixtures with fake homes as the README asks.
+
+---
+
+### thebaynal/agent-skill-hub
+
+URL: https://github.com/thebaynal/agent-skill-hub
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Local search engine, sync/diff dashboard, audit and one shared stdio MCP server for `SKILL.md` across Claude Code, Codex and Antigravity: search installed and remote skills, audit trust, diff versions and sync. Zero stars, created 2026-12-20.
+
+FIT:
+Audit and diff of skills across agents is part of the workflow we want.
+
+PROJECT:
+Skill Fabrique: registry, scan and diff steps.
+
+NEXT:
+Package 2: synthetic skill fixtures with duplicates, conflicts and a malicious instruction. No sync into working agent directories.
 
 ---
 
@@ -13548,7 +14451,7 @@ STUDY the method; no runs.
 
 ## BUCKET: Device Control / Capture
 
-Cards: 17
+Cards: 18
 
 ### bk138/droidVNC-NG
 
@@ -13700,6 +14603,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### openclaw/Peekaboo
+
+URL: https://github.com/openclaw/Peekaboo
+VERDICT: KEEP
+SCORE: —
+STARS: 5660
+
+WHAT:
+macOS CLI and menu-bar app for screen capture, accessibility inspection and native UI automation, with an agent mode and an MCP server. Requires macOS 15+.
+
+FIT:
+A reference for desktop automation through accessibility APIs.
+
+PROJECT:
+Device control reference (macOS only).
+
+NEXT:
+None; macOS only.
 
 ---
 
@@ -13982,7 +14906,7 @@ Docs only; synthetic events only, no household telemetry.
 
 ## BUCKET: Document Parsing / Ingestion
 
-Cards: 30
+Cards: 31
 
 ### arpitpatel25/ReadAnyDoc
 
@@ -14478,6 +15402,27 @@ Shared document ETL adapter: Vernadsky, ICR/MM, Lancelot, Project Brain.
 
 NEXT:
 Cooper/Tycho/Galileo: benchmark at pinned commit 375c32e34583 on public/synthetic documents only; ground truth for accuracy; no upload of sensitive data to the cloud API.
+
+---
+
+### vivektmore/invoiceintake-n8n-automation
+
+URL: https://github.com/vivektmore/invoiceintake-n8n-automation
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+n8n workflow that reads emailed PDF invoices, checks every figure in code against purchase orders, posts clean ones to a ledger and asks a person on mismatch or duplicate. Works offline with rules or with a model (Ollama or any OpenAI-compatible endpoint). Also a portfolio piece ('Hire me').
+
+FIT:
+Arithmetic checked in code with the model used only to read, plus a human queue.
+
+PROJECT:
+Document intake patterns.
+
+NEXT:
+Reference only.
 
 ---
 
@@ -15786,7 +16731,7 @@ NEXT:
 
 ## BUCKET: Infographics / Visual Storytelling
 
-Cards: 54
+Cards: 55
 
 ### aizzaku/aiz-infographic
 
@@ -17919,6 +18864,27 @@ NEXT:
 
 ---
 
+### JLSteenwyk/iris
+
+URL: https://github.com/JLSteenwyk/iris
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 256
+
+WHAT:
+Seventeen scientific visualisation skills for Claude Code, Codex and OpenCode: data-to-figure, anatomical illustration, graphical abstracts, infographics and colour accessibility checks. Each worked example ships a prompt, source files and a repeatable check; 22 editable projects; redraws of panels from Cell, Nature and Science for comparison.
+
+FIT:
+Reproducible, editable scientific figures with built-in checks.
+
+PROJECT:
+Design & Media Fabrique, figure workflow.
+
+NEXT:
+Package 7: one editable synthetic figure with an accessibility check and a reproducible render. Pin the skill by hash; no global skill install.
+
+---
+
 ### microsoft/AesCode
 
 URL: https://github.com/microsoft/AesCode
@@ -18114,7 +19080,7 @@ NEXT:
 
 ## BUCKET: Infrastructure / Networking
 
-Cards: 12
+Cards: 14
 
 ### ipfs/kubo
 
@@ -18370,6 +19336,48 @@ Watch.
 
 ---
 
+### rayfish/rayfish
+
+URL: https://github.com/rayfish/rayfish
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 1082
+
+WHAT:
+Peer-to-peer mesh VPN over iroh: no account and no control server; peers find each other through a DHT and fall back to encrypted relays; stable addresses from cryptographic identity and Magic DNS names. The README says it is pre-1.0, unaudited and not for critical systems.
+
+FIT:
+A no-control-server alternative to compare with our current mesh.
+
+PROJECT:
+Atlas / network comparison.
+
+NEXT:
+Package 6: desk review of identity, relay and reconnect behaviour; no new peers, routes or ports.
+
+---
+
+### scanopy/scanopy
+
+URL: https://github.com/scanopy/scanopy
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 6120
+
+WHAT:
+A daemon scans the network on a schedule and draws L2, L3, workload and application views. AGPL-3.0, with a commercial edition and a hosted cloud.
+
+FIT:
+Auto-drawn topology, but it works by scanning.
+
+PROJECT:
+Atlas / network comparison.
+
+NEXT:
+Package 6: generate views from fictitious data only. No network scanning.
+
+---
+
 ## BUCKET: Infrastructure / Remote Workstation
 
 Cards: 6
@@ -18502,7 +19510,7 @@ Loki/Tycho: read-only audit of the diff against upstream RustDesk and rustdesk-s
 
 ## BUCKET: Infrastructure / Server Management
 
-Cards: 7
+Cards: 8
 
 ### 2hjaito/davish
 
@@ -18606,6 +19614,27 @@ PROJECT:
 
 NEXT:
 **TRY** — Проверить fsync, SQLite contention и воспроизводимость результатов.
+
+---
+
+### veracrypt/VeraCrypt
+
+URL: https://github.com/veracrypt/VeraCrypt
+VERDICT: KEEP
+SCORE: —
+STARS: 12442
+
+WHAT:
+Disk encryption based on TrueCrypt 7.1a with security changes. The licence forbids calling derivatives 'TrueCrypt' or 'VeraCrypt'.
+
+FIT:
+A standard reference for encrypted volumes.
+
+PROJECT:
+Security reference.
+
+NEXT:
+None.
 
 ---
 
@@ -27722,7 +28751,7 @@ NEXT:
 
 ## BUCKET: Monitoring / Change Intelligence
 
-Cards: 3
+Cards: 4
 
 ### GyulyVGC/sniffnet
 
@@ -27784,6 +28813,27 @@ PROJECT:
 
 NEXT:
 Backup datastore → upgrade to 0.70.1+ → проверить old watches → MCP history → один noisy watch с локальным LLM → один OSINT processor test.
+
+---
+
+### linhchicot/n8n-sitewatch-templates
+
+URL: https://github.com/linhchicot/n8n-sitewatch-templates
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Three importable n8n workflows with core nodes only and no credentials: an hourly page-hash change alert, a JSON API shape-drift alert (breaking vs info) and a CSV intake webhook that returns a rejected-rows report and checks formula injection. Written by an AI agent and reviewed by a human, per the README. The author reports an execution test of template 01 on n8n 3.6.8.
+
+FIT:
+Small, credential-free monitoring patterns, including API shape drift.
+
+PROJECT:
+Monitoring templates for radar sources.
+
+NEXT:
+Import into a disposable n8n with placeholder URLs; check the drift logic on synthetic JSON.
 
 ---
 
@@ -28065,7 +29115,7 @@ NEXT:
 
 ## BUCKET: Newsroom / Data Journalism
 
-Cards: 21
+Cards: 22
 
 ### associatedpress/datakit-core
 
@@ -28512,6 +29562,27 @@ Newsroom / Data Journalism
 
 NEXT:
 проверить README, лицензию, активность и сделать smoke-test
+
+---
+
+### lzinga/us-gov-open-data-mcp
+
+URL: https://github.com/lzinga/us-gov-open-data-mcp
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 115
+
+WHAT:
+MCP server and TypeScript SDK with 300+ tools over 40+ US government APIs (Treasury, FRED, Congress, FDA, CDC, FEC and more); 20+ need no key.
+
+FIT:
+Public data at hand for reporting work.
+
+PROJECT:
+Data journalism tools.
+
+NEXT:
+Try key-free tools only.
 
 ---
 
@@ -31821,7 +32892,7 @@ Isolated comparison; Loki reviews the remote MCP.
 
 ## BUCKET: Research / Agent Skills
 
-Cards: 10
+Cards: 11
 
 ### janestreet/agent_skills
 
@@ -31906,6 +32977,27 @@ Skill Fabrique (discovery).
 
 NEXT:
 Select individually through review.
+
+---
+
+### aedriansagap/agent-skills
+
+URL: https://github.com/aedriansagap/agent-skills
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+Agent Skills for Expo/React Native APK releases, offline caching, GitHub Actions hardening, monolith refactoring and skill validation. Frontmatter states triggers and 'do not use for' boundaries. Zero stars, created 2026-12-21.
+
+FIT:
+Negative boundaries in frontmatter reduce wrong skill loading.
+
+PROJECT:
+Skill Fabrique fixtures.
+
+NEXT:
+Use as a fixture for trigger and collision checks; no install.
 
 ---
 
@@ -32233,7 +33325,7 @@ NEXT:
 
 ## BUCKET: Research Infrastructure / Search
 
-Cards: 3
+Cards: 4
 
 ### allenai/dr-tulu2
 
@@ -32295,6 +33387,27 @@ PROJECT:
 
 NEXT:
 AUDIT: egress and provider terms; no quota workarounds.
+
+---
+
+### querit-ai/querit-plugins
+
+URL: https://github.com/querit-ai/querit-plugins
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 7
+
+WHAT:
+Official integrations for the hosted Querit search and contents API across Pi, DeepSeek Harness, OpenCode, Claude Code, n8n, Haystack and others. The README tells users to treat retrieved text as untrusted. Needs a Querit account. No LICENSE file: all rights reserved, so this is reference only, not for reuse.
+
+FIT:
+A broad integration map for a search provider.
+
+PROJECT:
+Search provider reference.
+
+NEXT:
+None without a separate decision on accounts and cost.
 
 ---
 
@@ -32907,7 +34020,7 @@ Study the evidence bundle and provenance model. Reverse engineering only on our 
 
 ## BUCKET: Search / Retrieval Engineering
 
-Cards: 51
+Cards: 53
 
 ### ai3inc/opentoolsearch
 
@@ -33986,6 +35099,48 @@ Read the architecture only. No code reuse until the author adds a license file.
 
 ---
 
+### Phoenixrr2113/codebase-graph
+
+URL: https://github.com/Phoenixrr2113/codebase-graph
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 7
+
+WHAT:
+Parses code with tree-sitter into FalkorDB with structural and bitemporal relations, vector plus reranker retrieval and five MCP tools. Renamed Red Pushpin; package `@agntk/codegraph-mcp`.
+
+FIT:
+Bitemporal code knowledge for agents.
+
+PROJECT:
+Code search reference.
+
+NEXT:
+Reference; a trial needs FalkorDB.
+
+---
+
+### Reider85/OriaHS
+
+URL: https://github.com/Reider85/OriaHS
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 10
+
+WHAT:
+Hybrid search backend: PostgreSQL 16 lexical channel (pg_trgm, tsvector) and a Qdrant bge-m3 vector channel, transactional outbox, cross-encoder rerank, OTel tracing, A/B and nightly offline evaluation.
+
+FIT:
+A complete reference layout for hybrid search with evaluation.
+
+PROJECT:
+Search engineering reference.
+
+NEXT:
+Read the evaluation setup; no deployment.
+
+---
+
 ### xibe-ai/rag-cpp
 
 URL: https://github.com/xibe-ai/rag-cpp
@@ -34082,7 +35237,7 @@ NEXT:
 
 ## BUCKET: Security / Learning
 
-Cards: 1
+Cards: 2
 
 ### pwnedlabs/ai-security-labs
 
@@ -34104,6 +35259,27 @@ Noosphere Security Lab.
 
 NEXT:
 Выбрать учебные материалы по доверительным границам, журналам и тестированию защит.
+
+---
+
+### yeasy/ai_security_guide
+
+URL: https://github.com/yeasy/ai_security_guide
+VERDICT: KEEP
+SCORE: —
+STARS: 148
+
+WHAT:
+Book (Chinese, with an English edition) on LLM and agent security: separates lowering the chance of bad output from stopping unauthorised actions outside the model; worked email-assistant case. No LICENSE file: all rights reserved, so this is reference only, not for reuse.
+
+FIT:
+Clear framing of authorisation outside the model.
+
+PROJECT:
+Security reading.
+
+NEXT:
+Reading reference.
 
 ---
 
@@ -34155,7 +35331,7 @@ NEXT:
 
 ## BUCKET: Social Media / Content Ops
 
-Cards: 5
+Cards: 6
 
 ### charlie947/social-media-skills
 
@@ -34240,6 +35416,27 @@ Media relations / content operations.
 
 NEXT:
 **TRY + SOURCE** — сравнить с ближайшими существующими карточками и брать в работу только при явном выигрыше по нашему сценарию.
+
+---
+
+### XuHo-IT/Content-Agent-Kit
+
+URL: https://github.com/XuHo-IT/Content-Agent-Kit
+VERDICT: KEEP
+SCORE: —
+STARS: 13
+
+WHAT:
+Skill kit in Vietnamese for Claude Code or Antigravity: topic research, competitor review, writing, 9:16 video from 130 templates with Vietnamese voice-over, review before posting, plus Facebook ads tools.
+
+FIT:
+Review-before-post flow; the rest is out of scope.
+
+PROJECT:
+Content ops reference.
+
+NEXT:
+None.
 
 ---
 
@@ -34335,7 +35532,7 @@ NEXT:
 
 ## BUCKET: Speech / TTS & Voice
 
-Cards: 47
+Cards: 50
 
 ### 5uck1ess/tts-bench
 
@@ -35212,6 +36409,27 @@ Study only; no model downloads; only your own voice with consent.
 
 ---
 
+### TinyTrashLabs/gloam-voice-studio
+
+URL: https://github.com/TinyTrashLabs/gloam-voice-studio
+VERDICT: KEEP
+SCORE: —
+STARS: 11
+
+WHAT:
+Native macOS voice-cloning studio on MLX with an optional OpenAI-compatible API server. The iPhone app is closed source. Voice cloning needs consent from the speaker.
+
+FIT:
+A local TTS reference on Apple hardware.
+
+PROJECT:
+Speech reference.
+
+NEXT:
+None; macOS only. No cloning without consent.
+
+---
+
 ### tterrasson/kokopop
 
 URL: https://github.com/tterrasson/kokopop
@@ -35317,6 +36535,27 @@ NEXT:
 
 ---
 
+### ArifiLabs/llama-voice.cpp
+
+URL: https://github.com/ArifiLabs/llama-voice.cpp
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 19
+
+WHAT:
+Per its GitHub description: local voice AI in one C++20/ggml binary, with dictation, voice cloning, mic cleanup, echo cancellation, meetings and live calls, and OpenAI, Wyoming and MCP interfaces. **Licence: MITNC-1.0.** MIT terms, except that no right of any kind is granted to Anthropic, its staff or its systems (Claude, Claude Code and others named in the licence), including reading, evaluating or benchmarking. This card records only repository metadata and the description. The README was not reviewed by a Claude-based agent.
+
+FIT:
+Wyoming and CPU paths would fit Hestia, but the licence blocks Claude-based review.
+
+PROJECT:
+Hestia (licence hold).
+
+NEXT:
+Licence hold. Claude-based agents do not open, run or evaluate it. Any evaluation for the package goes to a non-Claude agent or the owner, after the owner decides on the licence.
+
+---
+
 ### Dicklesworthstone/franken_tts
 
 URL: https://github.com/Dicklesworthstone/franken_tts
@@ -35338,9 +36577,30 @@ Do not install or run it, and do not give its code to our agents. Whether the ri
 
 ---
 
+### ysharma3501/LuxTTS
+
+URL: https://github.com/ysharma3501/LuxTTS
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 5882
+
+WHAT:
+Lightweight TTS based on ZipVoice: voice cloning, 48 kHz output, about 1 GB VRAM and faster than real time on CPU; 150x real time on GPU. These are the author's claims. The weight licence and the languages it supports (UA/RU) are not checked yet.
+
+FIT:
+Small enough for local hardware; language support decides.
+
+PROJECT:
+Hestia voice comparison.
+
+NEXT:
+Package 5: check weight licence and UA/RU first; synthetic or licensed voices only, no cloning without consent.
+
+---
+
 ## BUCKET: System Architecture / Engineering Patterns
 
-Cards: 45
+Cards: 48
 
 ### a2ui-project/a2ui
 
@@ -35405,6 +36665,27 @@ Pitwall / Lancelot.
 
 NEXT:
 На одноразовом Git-репозитории проверить Task ID, независимую приемку и восстановление после ошибки.
+
+---
+
+### amirAghayari/E-Commerce-Order-Fulfillment-Engine
+
+URL: https://github.com/amirAghayari/E-Commerce-Order-Fulfillment-Engine
+VERDICT: KEEP
+SCORE: —
+STARS: 8
+
+WHAT:
+Event-driven NestJS backend for the order lifecycle: idempotent payments, inventory reservation, transactional outbox and BullMQ expirations. No LICENSE file: all rights reserved, so this is reference only, not for reuse.
+
+FIT:
+A textbook outbox and idempotency layout.
+
+PROJECT:
+Architecture reference.
+
+NEXT:
+None.
 
 ---
 
@@ -35833,6 +37114,27 @@ LANCELOT:
 Score: 8/10
 Tier: HIGH
 Tags: durable-workflow, event-sourcing, replay, observability
+
+---
+
+### emmansun/gmsm
+
+URL: https://github.com/emmansun/gmsm
+VERDICT: KEEP
+SCORE: —
+STARS: 579
+
+WHAT:
+Go library for the Chinese ShangMi algorithms (SM2, SM3, SM4, SM9, ZUC) and NIST post-quantum primitives (ML-KEM, ML-DSA, SLH-DSA), with smx509, PKCS#7/#8 and TLS 1.3 hybrid key exchange; assembly for many CPU architectures and pure-Go fallbacks.
+
+FIT:
+Reference for post-quantum primitives in Go; ShangMi is outside our needs.
+
+PROJECT:
+Crypto reference only.
+
+NEXT:
+None now. Reference if we ever need ML-KEM or ML-DSA in Go.
 
 ---
 
@@ -36620,6 +37922,27 @@ NEXT:
 
 ---
 
+### alpsakaci/pyline
+
+URL: https://github.com/alpsakaci/pyline
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 10
+
+WHAT:
+Small typed async mediator: commands and queries through middleware, unit of work, pipelines and an event bus with a transactional outbox; zero runtime dependencies.
+
+FIT:
+A tidy pattern library for Python services.
+
+PROJECT:
+Architecture reference.
+
+NEXT:
+Reference.
+
+---
+
 ### armendzekjiri/brainitive
 
 URL: https://github.com/armendzekjiri/brainitive
@@ -37072,7 +38395,7 @@ TRY WHEN NEEDED: следующий бот на 5–10 команд сначал
 
 ## BUCKET: Video Production / Editing
 
-Cards: 117
+Cards: 120
 
 ### 0xS4N4TG/papercut-explainer
 
@@ -38960,6 +40283,27 @@ NEXT:
 
 ---
 
+### mubashirqaddos/ai-media-production-pipeline
+
+URL: https://github.com/mubashirqaddos/ai-media-production-pipeline
+VERDICT: KEEP
+SCORE: —
+STARS: 0
+
+WHAT:
+Case study of a media system: five n8n workflows, Gemini for script and metadata, ElevenLabs voice, Python and FFmpeg rendering, Sheets dashboard and private YouTube uploads for review. Client assets and credentials are not in the repository. No LICENSE file: all rights reserved, so this is reference only, not for reuse.
+
+FIT:
+A stage map for a media factory, with review before publishing.
+
+PROJECT:
+Media factory reference.
+
+NEXT:
+None.
+
+---
+
 ### n0an/ffmpeg-skill
 
 URL: https://github.com/n0an/ffmpeg-skill
@@ -40373,6 +41717,27 @@ NEXT:
 
 ---
 
+### ChrisPZone/ffmpegnodes
+
+URL: https://github.com/ChrisPZone/ffmpegnodes
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 70
+
+WHAT:
+Desktop node editor for ffmpeg (Windows, macOS, Linux): wire inputs, filters, encoders and outputs, and it builds one ffmpeg command, checks it and runs it with live progress. Paste a command to edit it as a graph. Stream selectors by rule, batch over file patterns and several GPUs, 500+ filter nodes, NVENC, CUDA, Vulkan and HDR10+.
+
+FIT:
+Graph to CLI and back: a reproducible, reviewable media recipe.
+
+PROJECT:
+Design & Media Fabrique, media graph.
+
+NEXT:
+Package 7: one harmless local graph, exported to an ffmpeg command and run from the CLI, with output hash compared across two runs.
+
+---
+
 ### crafter-station/trx
 
 URL: https://github.com/crafter-station/trx
@@ -40447,6 +41812,27 @@ NEXT:
 10. пригодность результата для автоматической нарезки.
 
 Ничего в текущем pipeline не заменять до сравнения.
+
+---
+
+### darkzOGx/youtube-automation-agent
+
+URL: https://github.com/darkzOGx/youtube-automation-agent
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 5787
+
+WHAT:
+Turns a topic, article or repository into a narrated video and Shorts with captions and thumbnails; edit the script before paying for media, fix scenes, schedule uploads and learn from analytics. Ollama, Gemini or OpenAI; dashboard, CLI and MCP.
+
+FIT:
+Script review before paid media is the right order.
+
+PROJECT:
+Media factory reference.
+
+NEXT:
+Local render on synthetic text only; no channel connection.
 
 ---
 
@@ -40884,7 +42270,7 @@ Reference only. Do not download weights; VRAM is estimated from the docs only, a
 
 ## BUCKET: Web Data / Crawling & Extraction
 
-Cards: 22
+Cards: 23
 
 ### BrikerMan/skilless.ai
 
@@ -41330,6 +42716,27 @@ NEXT:
 
 ---
 
+### guptaprakhariitr/n8n-nodes-citrel-reader
+
+URL: https://github.com/guptaprakhariitr/n8n-nodes-citrel-reader
+VERDICT: KEEP / HIGH
+SCORE: —
+STARS: 0
+
+WHAT:
+n8n community node for the hosted Citrel Reader service: URL in, clean Markdown out, including JavaScript apps and PDFs. 20 free reads a day per network. The author states that it reports bot checks, logins, paywalls and robots.txt and never bypasses them. **Every URL goes to a third-party service.**
+
+FIT:
+Honest handling of blocks is the right behaviour for a reader.
+
+PROJECT:
+Web reading reference.
+
+NEXT:
+No use on private URLs. If tested, public pages only.
+
+---
+
 ### kepano/defuddle
 
 URL: https://github.com/kepano/defuddle
@@ -41421,7 +42828,7 @@ Review access requirements and platform terms; test only authorized public-conte
 
 ## BUCKET: Web Intelligence / SEO & AI Visibility
 
-Cards: 19
+Cards: 21
 
 ### aivisibilitycensus/geo-skills
 
@@ -41780,6 +43187,48 @@ PROJECT:
 
 NEXT:
 REFERENCE; перенести coverage/completeness/evidence semantics в media-monitoring и OSINT Signal.
+
+---
+
+### crawlseo/crawlseo
+
+URL: https://github.com/crawlseo/crawlseo
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 752
+
+WHAT:
+Self-hosted SEO monitoring: Search Console data, Google AI Overviews and AI Mode clicks, a crawler with structured data, social tags and llms.txt checks, Core Web Vitals, hidden queries and a read-only MCP server. A hosted version is sold by the same team. Google-specific, not cross-engine.
+
+FIT:
+A neutral measurement view of AI visibility, if limits are stated.
+
+PROJECT:
+AI Visibility measurement.
+
+NEXT:
+Package 8: desk research on methodology and Search Console permissions; no account connection.
+
+---
+
+### cxcscmu/AutoGEO
+
+URL: https://github.com/cxcscmu/AutoGEO
+VERDICT: KEEP / VERY HIGH
+SCORE: —
+STARS: 242
+
+WHAT:
+Per its GitHub description: an ICLR 2026 framework that learns what generative engines prefer and rewrites web content for more traction. Paper: https://arxiv.org/abs/2510.11438. **Licence: MITNC-1.0.** MIT terms, except that no right of any kind is granted to Anthropic, its staff or its systems (Claude, Claude Code and others named in the licence), including reading, evaluating or benchmarking. This card records only repository metadata and the description. The README was not reviewed by a Claude-based agent. The rewriting goal is persuasion, which is outside package 8's neutral-measurement scope in any case.
+
+FIT:
+Only the measurement side matters to us.
+
+PROJECT:
+AI Visibility (licence hold).
+
+NEXT:
+Licence hold. Claude-based agents do not open, run or evaluate it. Any evaluation for the package goes to a non-Claude agent or the owner, after the owner decides on the licence.
 
 ---
 
