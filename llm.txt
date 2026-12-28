@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-28T08:29:28
+Generated: 2026-12-28T11:46:44
 Date: 2026-12-28
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,7 +8,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1550
+- Total curated cards: 1631
 - Buckets: 105
 
 ## Bucket summary
@@ -19,9 +19,9 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Agent Infrastructure / Communications: 5
 - Agent Infrastructure / Credentials: 2
 - Agent Infrastructure / Personal AI: 6
-- Agent Memory / Context: 127
-- Agent Reliability / Evals & Production: 54
-- Agent Security / Governance: 103
+- Agent Memory / Context: 129
+- Agent Reliability / Evals & Production: 55
+- Agent Security / Governance: 105
 - AI Agents / Local-first: 4
 - AI Infrastructure / Identity & Access: 1
 - AI Infrastructure / Local Inference: 2
@@ -38,8 +38,8 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Creative / Video Editing: 3
 - CRM / Relationship Intelligence: 3
 - Design / Agent QA: 1
-- Design / Image Editing: 22
-- Design Systems / Visual QA: 53
+- Design / Image Editing: 23
+- Design Systems / Visual QA: 64
 - Development / Architecture QA: 1
 - Development / Design Review: 1
 - Development / Performance Engineering: 3
@@ -50,16 +50,16 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Device Integration / Local-First Systems: 3
 - Document Parsing / Ingestion: 31
 - Editorial / Writing QA: 1
-- Font Creation / Typography Tools: 20
+- Font Creation / Typography Tools: 21
 - Full-Song AI / Suno Alternatives: 15
-- Infographics / Visual Storytelling: 55
-- Infrastructure / Networking: 14
+- Infographics / Visual Storytelling: 58
+- Infrastructure / Networking: 15
 - Infrastructure / Remote Workstation: 6
 - Infrastructure / Server Management: 8
 - Infrastructure / Software Distribution: 1
 - Interactive Reports / Data Apps: 14
 - Knowledge / Mind Mapping: 1
-- Lancelot / Agent Infrastructure: 231
+- Lancelot / Agent Infrastructure: 252
 - Learning / Agent Harness: 1
 - LLM Engineering / RAG & Retrieval: 6
 - LLM Engineering / Reasoning & Evals: 12
@@ -74,10 +74,10 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Media Kits / Brand Automation: 3
 - Media Relations / Outreach Automation: 2
 - Media Tools / Mobile Image Workbench: 1
-- Mixing / Mastering / Audio Engineering: 17
+- Mixing / Mastering / Audio Engineering: 19
 - Monitoring / Change Intelligence: 4
 - Music Generation / AI Music: 11
-- Newsroom / Data Journalism: 22
+- Newsroom / Data Journalism: 23
 - Newsroom / Source Security: 1
 - Offline / Field Computing: 2
 - Operational Platforms / Extensible Systems: 3
@@ -92,7 +92,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Publishing / Layout / PDF: 17
 - Radio / Audio Ops: 28
 - Research / Agent Context / Reading: 3
-- Research / Agent Skills: 11
+- Research / Agent Skills: 15
 - Research / Evidence Graphs: 1
 - Research / Evidence Synthesis: 2
 - Research / Graph Visualization: 1
@@ -100,24 +100,24 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Research / Transcription: 3
 - Research Infrastructure / Search: 4
 - Reverse Engineering / Binary Analysis: 28
-- Search / Retrieval Engineering: 53
+- Search / Retrieval Engineering: 54
 - Security / AI Evaluation: 3
 - Security / Learning: 2
 - Security / Learning & Discovery Sources: 2
 - Social Media / Content Ops: 6
 - Software Architecture / Design References: 3
-- Speech / TTS & Voice: 50
-- System Architecture / Engineering Patterns: 48
-- Telegram Bots / Automation: 3
-- Video Production / Editing: 120
+- Speech / TTS & Voice: 56
+- System Architecture / Engineering Patterns: 49
+- Telegram Bots / Automation: 4
+- Video Production / Editing: 128
 - Video Production / Enhancement: 1
-- Video Production / Rendering: 3
+- Video Production / Rendering: 15
 - Visual Systems / Data Storytelling: 1
 - Visual Systems / Media Factory: 3
 - Voice / Speech AI: 1
 - Web Data / Crawling & Extraction: 23
 - Web Data / Platform Discovery: 2
-- Web Intelligence / SEO & AI Visibility: 21
+- Web Intelligence / SEO & AI Visibility: 23
 
 ## Today's run
 
@@ -889,7 +889,7 @@ Read the session schema and hooks. Try on synthetic logs only, with the ping off
 
 ## BUCKET: Agent Memory / Context
 
-Cards: 127
+Cards: 129
 
 ### 23skdu/longbow
 
@@ -1466,6 +1466,27 @@ Review identity version history and memory acceptance docs; compare with Lancelo
 
 ---
 
+### francisdu53/exia-seed
+
+URL: https://github.com/francisdu53/exia-seed
+VERDICT: KEEP
+SCORE: 18
+STARS: 7
+
+WHAT:
+Long-term memory for AI agents: Karpathy's LLM Wiki indexed by a fuzzy cognitive map instead of vector search. Auditable, deterministic, 11 ms, 123 MB.
+
+FIT:
+Editor pick in batch-4. Caveat: 6★, single author
+
+PROJECT:
+Agent Memory / Context.
+
+NEXT:
+Reference / study.
+
+---
+
 ### garrytan/gbrain
 
 URL: https://github.com/garrytan/gbrain
@@ -1759,6 +1780,27 @@ PROJECT:
 
 NEXT:
 DEEP STUDY the evidence/provenance and bitemporal model; compare its claim semantics with INITE Brain before considering any deployment.
+
+---
+
+### LameGz/Obsidian-Base-Builder
+
+URL: https://github.com/LameGz/Obsidian-Base-Builder
+VERDICT: KEEP
+SCORE: 18
+STARS: 13
+
+WHAT:
+一条命令把 Obsidian 变成中文 PARA 知识库 + AI 智能体记忆中枢：原生 Bases 看板、Claude/Codex/Cursor 会话捕获→蒸馏→复核→BM25召回闭环、零依赖零插件 | Obsidian PARA Vault & Local AI Agent Memory Loop Builder
+
+FIT:
+Editor pick in batch-4. Caveat: no license; Chinese docs
+
+PROJECT:
+Agent Memory / Context.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -3742,7 +3784,7 @@ Study MCP permissions and the edition boundary before any pilot.
 
 ## BUCKET: Agent Reliability / Evals & Production
 
-Cards: 54
+Cards: 55
 
 ### Adi15Jain/cf_ai_next_doctor
 
@@ -4814,6 +4856,27 @@ Run a bounded pilot on a synthetic fixture with our own minimal ledger. Loki hol
 
 ---
 
+### microsoft/eval-guide
+
+URL: https://github.com/microsoft/eval-guide
+VERDICT: WATCH
+SCORE: 18
+STARS: 151
+
+WHAT:
+A plugin for AI agent evaluation. Plan evals, generate test cases, interpret results for Copilot Studio agents. Grounded in Microsoft's Eval Scenario Library & Triage Playbook.
+
+FIT:
+Presented in batch-4, not picked. Caveat: written for Copilot Studio
+
+PROJECT:
+Agent Reliability / Evals & Production.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### milatechtransfer/heams
 
 URL: https://github.com/milatechtransfer/heams
@@ -4900,7 +4963,7 @@ Package 1: use the synthetic set against our candidate policy.
 
 ## BUCKET: Agent Security / Governance
 
-Cards: 103
+Cards: 105
 
 ### 0x4m4/hexstrike-ai
 
@@ -5561,6 +5624,27 @@ PROJECT:
 
 NEXT:
 TRY on one known-vulnerable fixture and one of our small agent projects; compare signal/noise with existing linters and scanners.
+
+---
+
+### betterleaks/betterleaks
+
+URL: https://github.com/betterleaks/betterleaks
+VERDICT: KEEP
+SCORE: 27
+STARS: 3732
+
+WHAT:
+Find leaked secrets everywhere.
+
+FIT:
+Editor pick in batch-4. Caveat: it can query providers about found keys; run offline only
+
+PROJECT:
+Agent Security / Governance.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -8849,6 +8933,27 @@ Study the event model and projection reports. No sensor on our hosts.
 
 ---
 
+### warp-tech/warpgate
+
+URL: https://github.com/warp-tech/warpgate
+VERDICT: WATCH
+SCORE: 22
+STARS: 8611
+
+WHAT:
+Fully transparent SSH, HTTPS, Kubernetes, database and RDP/VNC bastion/PAM that doesn't need additional client-side software
+
+FIT:
+Presented in batch-4, not picked. Caveat: access infrastructure; overlaps with Tailscale
+
+PROJECT:
+Agent Security / Governance.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ## BUCKET: AI Agents / Local-first
 
 Cards: 4
@@ -11162,7 +11267,7 @@ Run read-only critique against existing screens; compare proposed edits to our d
 
 ## BUCKET: Design / Image Editing
 
-Cards: 22
+Cards: 23
 
 ### amigo-labs/amigo-pincel
 
@@ -11182,6 +11287,27 @@ PROJECT:
 
 NEXT:
 —
+
+---
+
+### amigo-labs/pincel
+
+URL: https://github.com/amigo-labs/pincel
+VERDICT: KEEP
+SCORE: 20
+STARS: 8
+
+WHAT:
+A pixel-art and image editor for web, windows, macos and linux
+
+FIT:
+Editor pick in batch-4. Caveat: 7★, early
+
+PROJECT:
+Design / Image Editing.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -11639,7 +11765,7 @@ WATCH и сравнение с более зрелым PhotoCraft по memory mo
 
 ## BUCKET: Design Systems / Visual QA
 
-Cards: 53
+Cards: 64
 
 ### 0design/ai-native-design-framework
 
@@ -11659,6 +11785,27 @@ PROJECT:
 
 NEXT:
 —
+
+---
+
+### airbnb/lottie-web
+
+URL: https://github.com/airbnb/lottie-web
+VERDICT: KEEP
+SCORE: -10
+STARS: 33505
+
+WHAT:
+Render After Effects animations natively on Web, Android and iOS, and React Native. http://airbnb.io/lottie/
+
+FIT:
+Lottie player; last push 2025-09-01
+
+PROJECT:
+Design Systems / Visual QA.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -13023,6 +13170,27 @@ NEXT:
 
 ---
 
+### petergpt/cpp-3d-styles
+
+URL: https://github.com/petergpt/cpp-3d-styles
+VERDICT: KEEP
+SCORE: -10
+STARS: 3165
+
+WHAT:
+Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
+
+FIT:
+630 style recipes with C++ source; created 2026-12-11
+
+PROJECT:
+Design Systems / Visual QA.
+
+NEXT:
+Reference / study.
+
+---
+
 ### plugin87/ux-ui-agent-skills
 
 URL: https://github.com/plugin87/ux-ui-agent-skills
@@ -13700,6 +13868,48 @@ NEXT:
 
 ---
 
+### argyleink/anchored-auto-layout
+
+URL: https://github.com/argyleink/anchored-auto-layout
+VERDICT: WATCH
+SCORE: 0
+STARS: 47
+
+WHAT:
+(описания нет)
+
+FIT:
+Quetzal route CREATIVE; not reviewed by an agent; metadata from GitHub API only.
+
+PROJECT:
+Design Systems / Visual QA.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### bunind/gtc-tokens
+
+URL: https://github.com/bunind/gtc-tokens
+VERDICT: WATCH
+SCORE: 28
+STARS: 23
+
+WHAT:
+Claude Code skill and starter template for GTC – the predictable design token model.
+
+FIT:
+Presented in batch-4, not picked. Caveat: a method rather than a tool
+
+PROJECT:
+Design Systems / Visual QA.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### context-dot-dev/designmd-supply
 
 URL: https://github.com/context-dot-dev/designmd-supply
@@ -13811,6 +14021,27 @@ NEXT:
 
 ---
 
+### frypan05/philosopher-OKF
+
+URL: https://github.com/frypan05/philosopher-OKF
+VERDICT: TRY
+SCORE: 0
+STARS: 246
+
+WHAT:
+Agent skill that turns any topic into one self-contained HTML study page: minimal, light focused, research-paper styled.
+
+FIT:
+TRY, cheapest; pin a copy, ~8k tokens of instructions. MIT @cdc752b.
+
+PROJECT:
+Design Systems / Visual QA.
+
+NEXT:
+TRY, cheapest; pin a copy, ~8k tokens of instructions
+
+---
+
 ### heydamir/unslop
 
 URL: https://github.com/heydamir/unslop
@@ -13850,6 +14081,69 @@ Design & Media Fabrique: accessibility check next to Iris.
 
 NEXT:
 Package 7: run on one synthetic figure palette locally and compare with our own contrast check.
+
+---
+
+### Jaksenc/icon-design
+
+URL: https://github.com/Jaksenc/icon-design
+VERDICT: KEEP / TRY
+SCORE: 0
+STARS: 1171
+
+WHAT:
+One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.
+
+FIT:
+Accepted as the main local SVG checker; trial caught 4/5 planted defects, missed id attribute: a separate id test is mandatory. MIT @da41f91.
+
+PROJECT:
+Design Systems / Visual QA.
+
+NEXT:
+Accepted as the main local SVG checker; trial caught 4/5 planted defects, missed id attribute: a separate id test is mandatory
+
+---
+
+### jubayer910/Loopo
+
+URL: https://github.com/jubayer910/Loopo
+VERDICT: WATCH
+SCORE: 33
+STARS: 156
+
+WHAT:
+Free, open-source dashboard design system: 378 React + Tailwind CSS v4 components and 18 pages, light and dark tokens, and a matching Figma kit. MIT.
+
+FIT:
+Presented in batch-4, not picked. Caveat: MIT text in LICENSE; one-day history (2026-12-10); promotes a paid set
+
+PROJECT:
+Design Systems / Visual QA.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### juliangarnier/anime
+
+URL: https://github.com/juliangarnier/anime
+VERDICT: KEEP / HIGH
+SCORE: 8
+STARS: 76629
+
+WHAT:
+JavaScript animation engine
+
+FIT:
+JavaScript animation engine
+
+PROJECT:
+Design Systems / Visual QA.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -13895,6 +14189,48 @@ TRY на реальном нашем интерфейсе; сохранить DN
 
 ---
 
+### MengTo/Skills
+
+URL: https://github.com/MengTo/Skills
+VERDICT: KEEP / HIGH
+SCORE: 0
+STARS: 14419
+
+WHAT:
+Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
+
+FIT:
+page, motion and 3D scene skills with live examples
+
+PROJECT:
+Design Systems / Visual QA.
+
+NEXT:
+Reference / study.
+
+---
+
+### patriciogonzalezvivo/lygia
+
+URL: https://github.com/patriciogonzalezvivo/lygia
+VERDICT: WATCH / HOLD
+SCORE: 0
+STARS: 3698
+
+WHAT:
+LYGIA, it's a granular and multi-language (GLSL, HLSL, Metal,  WGSL,  WEGL and CUDA) shader library designed for performance and flexibility
+
+FIT:
+HOLD (license/maturity): Prosperity Public License 3.0.0: non-commercial
+
+PROJECT:
+Design Systems / Visual QA.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### pbakaus/impeccable
 
 URL: https://github.com/pbakaus/impeccable
@@ -13913,6 +14249,27 @@ Design Fabrique (Herzen/Diderot).
 
 NEXT:
 Skill Fabrique — only vetted skills with provenance/hash and read-back.
+
+---
+
+### pycodebr/hedesign
+
+URL: https://github.com/pycodebr/hedesign
+VERDICT: WATCH
+SCORE: 33
+STARS: 27
+
+WHAT:
+Design system de CSS e JavaScript puros para sistemas web com IA presente: estúdio calmo, seis tons que dizem o estado, tema claro e escuro, com DESIGN.md e skills para agentes de IA.
+
+FIT:
+Presented in batch-4, not picked. Caveat: Portuguese docs; 27★
+
+PROJECT:
+Design Systems / Visual QA.
+
+NEXT:
+Watch; no action without review.
 
 ---
 
@@ -15602,7 +15959,7 @@ Test on a labeled sample of our English, Russian and Ukrainian texts; compare fa
 
 ## BUCKET: Font Creation / Typography Tools
 
-Cards: 20
+Cards: 21
 
 ### Corne2Plum3/Giphurs
 
@@ -16123,6 +16480,27 @@ Font Creation / Typography Tools
 
 NEXT:
 проверить README, лицензию, активность и сделать smoke-test
+
+---
+
+### HiToysMaker/fontplayer
+
+URL: https://github.com/HiToysMaker/fontplayer
+VERDICT: WATCH
+SCORE: 28
+STARS: 109
+
+WHAT:
+A creative font design tool to design your own font library
+
+FIT:
+Presented in batch-4, not picked. Caveat: Chinese UI focus; Cyrillic support unchecked
+
+PROJECT:
+Font Creation / Typography Tools.
+
+NEXT:
+Watch; no action without review.
 
 ---
 
@@ -16731,7 +17109,7 @@ NEXT:
 
 ## BUCKET: Infographics / Visual Storytelling
 
-Cards: 55
+Cards: 58
 
 ### aizzaku/aiz-infographic
 
@@ -17382,6 +17760,27 @@ NEXT:
 → 5–7 slide deck
 → deterministic render
 → PDF.
+
+---
+
+### konvajs/konva
+
+URL: https://github.com/konvajs/konva
+VERDICT: KEEP
+SCORE: 13
+STARS: 15565
+
+WHAT:
+Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.
+
+FIT:
+2D canvas editor framework; LICENSE text is MIT
+
+PROJECT:
+Infographics / Visual Storytelling.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -18885,6 +19284,48 @@ Package 7: one editable synthetic figure with an accessibility check and a repro
 
 ---
 
+### kelano86/reverse-video
+
+URL: https://github.com/kelano86/reverse-video
+VERDICT: KEEP / HIGH
+SCORE: 0
+STARS: 124
+
+WHAT:
+Take any video apart and see exactly how it's made: script, pacing, cuts, captions, animation, colour, music and sound effects. A free Claude Code skill that runs locally, no API keys.
+
+FIT:
+local breakdown of a video: cuts, captions, sound, remake plan
+
+PROJECT:
+Infographics / Visual Storytelling.
+
+NEXT:
+Reference / study.
+
+---
+
+### lemomo-ai/lemo-animi
+
+URL: https://github.com/lemomo-ai/lemo-animi
+VERDICT: WATCH / HOLD
+SCORE: 0
+STARS: 755
+
+WHAT:
+Stop-motion shorts from one line, made with Codex: eight material styles, puppets drawn by an image model and moved frame by frame in code. 一句话，用 Codex 做一支定格动画短片。
+
+FIT:
+HOLD (license/maturity): CC BY-NC 4.0; films also need a commercial licence for commercial use
+
+PROJECT:
+Infographics / Visual Storytelling.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### microsoft/AesCode
 
 URL: https://github.com/microsoft/AesCode
@@ -19080,7 +19521,7 @@ NEXT:
 
 ## BUCKET: Infrastructure / Networking
 
-Cards: 14
+Cards: 15
 
 ### ipfs/kubo
 
@@ -19375,6 +19816,27 @@ Atlas / network comparison.
 
 NEXT:
 Package 6: generate views from fictitious data only. No network scanning.
+
+---
+
+### tailscale-dev/tail-watch
+
+URL: https://github.com/tailscale-dev/tail-watch
+VERDICT: TRY
+SCORE: 0
+STARS: 2
+
+WHAT:
+(описания нет)
+
+FIT:
+TRY isolated (Go binary, <=64 MiB) only after GO; no prod changes. BSD-3-Clause.
+
+PROJECT:
+Infrastructure / Networking.
+
+NEXT:
+TRY isolated (Go binary, <=64 MiB) only after GO; no prod changes
 
 ---
 
@@ -20142,7 +20604,7 @@ NEXT:
 
 ## BUCKET: Lancelot / Agent Infrastructure
 
-Cards: 231
+Cards: 252
 
 ### 6maple/mcp-for-chatgpt-web-tunnel
 
@@ -24939,6 +25401,27 @@ NEXT:
 
 ---
 
+### remi-kailli/blender-procedural-animation-skill
+
+URL: https://github.com/remi-kailli/blender-procedural-animation-skill
+VERDICT: KEEP
+SCORE: 18
+STARS: 278
+
+WHAT:
+Agent skills to direct, animate, review and deliver short 3D films in Blender through Python, with a multi-agent quality pipeline (golden poses, 12 principles, hands, contacts).
+
+FIT:
+Editor pick in batch-4. Caveat: GitHub shows NOASSERTION, LICENSE text is MIT; created 2026-12-03
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Reference / study.
+
+---
+
 ### renatoctti/emporio-da-musica-agent
 
 URL: https://github.com/renatoctti/emporio-da-musica-agent
@@ -25324,6 +25807,27 @@ Small Model Fabric / Lancelot.
 
 NEXT:
 Измерить schema tokens и точность выбора на замороженном наборе mock-инструментов.
+
+---
+
+### SrivarsanK/Glide
+
+URL: https://github.com/SrivarsanK/Glide
+VERDICT: KEEP
+SCORE: 18
+STARS: 263
+
+WHAT:
+Open-source local visual editor for Vite (React, Vue, Svelte, Astro, HTML) & Next.js. Edit live UI and Tailwind CSS visually, write splice-only AST diffs to source, with an 18-tool MCP server for Claude Code & Cursor.
+
+FIT:
+Editor pick in batch-4. Caveat: writes to source, needs a disposable branch
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -26297,6 +26801,48 @@ TRY на Camelot: isolated container, persistent `/a0/usr`, без host access/h
 
 ---
 
+### ahujasid/mcp-for-blender
+
+URL: https://github.com/ahujasid/mcp-for-blender
+VERDICT: KEEP / HIGH
+SCORE: 0
+STARS: 42018
+
+WHAT:
+Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.
+
+FIT:
+Blender control over MCP (formerly blender-mcp); GPL from 2.4.0, MIT up to 2.3.4; review telemetry terms
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Reference / study.
+
+---
+
+### alesha-pro/llm.asm
+
+URL: https://github.com/alesha-pro/llm.asm
+VERDICT: THINK
+SCORE: 0
+STARS: 9765
+
+WHAT:
+Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).
+
+FIT:
+Quetzal route COMPUTE/THINK; not reviewed by an agent; metadata from GitHub API only.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### allswebtech/hoprig
 
 URL: https://github.com/allswebtech/hoprig
@@ -26339,6 +26885,48 @@ Finish the two open checks, then one live smoke test in a disposable home direct
 
 ---
 
+### awslabs/cli-agent-orchestrator
+
+URL: https://github.com/awslabs/cli-agent-orchestrator
+VERDICT: WATCH
+SCORE: 0
+STARS: 2054
+
+WHAT:
+Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions
+
+FIT:
+WATCH; Claude Code runs with --dangerously-skip-permissions by default and CAO can persist a settings key. Do not connect to Telegraph.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### C10udburst/pi-dashboard
+
+URL: https://github.com/C10udburst/pi-dashboard
+VERDICT: WATCH
+SCORE: 0
+STARS: 6
+
+WHAT:
+Local analytics over the session logs written by pi and omp agents
+
+FIT:
+No LICENSE: ideas only (clean-room), do not copy code.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### codician-team/diffinery
 
 URL: https://github.com/codician-team/diffinery
@@ -26361,6 +26949,48 @@ WATCH; использовать identity/PR/approval architecture как referen
 
 ---
 
+### CopilotKit/CopilotKit
+
+URL: https://github.com/CopilotKit/CopilotKit
+VERDICT: WATCH
+SCORE: 0
+STARS: 39433
+
+WHAT:
+The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol
+
+FIT:
+Only if Portal moves to a component UI; the base SSE client consumes AG-UI 1.0 without the SDK.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### CopilotKit/OpenBot
+
+URL: https://github.com/CopilotKit/OpenBot
+VERDICT: WATCH
+SCORE: 0
+STARS: 16925
+
+WHAT:
+The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
+
+FIT:
+WATCH; REJECT as core: closed backend images, mandatory Intelligence licence. Reference for UX/policies only.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### Dicklesworthstone/meta_skill
 
 URL: https://github.com/Dicklesworthstone/meta_skill
@@ -26379,6 +27009,27 @@ PROJECT:
 
 NEXT:
 Do not install or run it, and do not give its code to our agents. Whether the rider covers agents built on Claude or Codex is an open legal question.
+
+---
+
+### ethanplusai/tempu
+
+URL: https://github.com/ethanplusai/tempu
+VERDICT: WATCH
+SCORE: 0
+STARS: 202
+
+WHAT:
+Open-source DAW for macOS. Hum a melody, play MIDI, and build editable multitrack songs with Codex, Claude Code, or local AI via Ollama.
+
+FIT:
+WATCH, take the propose/verify/compare pattern. macOS only; build is $29. MIT @5969b51.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
 
 ---
 
@@ -26405,6 +27056,90 @@ Use the upstream `cloudflare/agentic-inbox` instead. Check once more whether thi
 
 ---
 
+### Freika/dawarich
+
+URL: https://github.com/Freika/dawarich
+VERDICT: TRY
+SCORE: 0
+STARS: 11265
+
+WHAT:
+Your favorite self-hostable alternative to Google Timeline (Google Location History)
+
+FIT:
+TRY only in an isolated sandbox with synthetic points. AGPL-3.0, Docker (Rails+PostGIS+Redis).
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+TRY only in an isolated sandbox with synthetic points
+
+---
+
+### genspark-ai/genoffice
+
+URL: https://github.com/genspark-ai/genoffice
+VERDICT: WATCH
+SCORE: 18
+STARS: 16090
+
+WHAT:
+Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.
+
+FIT:
+Presented in batch-4, not picked. Caveat: 15k★ since 2026-07-31; check the growth and the data path to the AI provider
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### github/spec-kit
+
+URL: https://github.com/github/spec-kit
+VERDICT: KEEP / HIGH
+SCORE: 0
+STARS: 157322
+
+WHAT:
+💫 Toolkit to help you get started with SDD or any other process!
+
+FIT:
+specification-first work with agents
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Reference / study.
+
+---
+
+### glitchless-gg/glitchless-build
+
+URL: https://github.com/glitchless-gg/glitchless-build
+VERDICT: WATCH
+SCORE: 0
+STARS: 32
+
+WHAT:
+The most fun way to build games. A free, open-source desktop app that turns the AI subscription you already have (Codex, Claude Code, Antigravity or Grok Build) into your own game studio.
+
+FIT:
+WATCH; reuse individual skills (game-ui-design, game-art-review, motion-reference). Telemetry on by default; not a sandbox. MIT.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### govijr/terminal-mac
 
 URL: https://github.com/govijr/terminal-mac
@@ -26423,6 +27158,27 @@ PROJECT:
 
 NEXT:
 Сохранить как donor для схемы guest + primitive tools; не переносить desktop automation на рабочий host.
+
+---
+
+### hi-harness/hi-harness
+
+URL: https://github.com/hi-harness/hi-harness
+VERDICT: WATCH
+SCORE: 0
+STARS: 706
+
+WHAT:
+Turn your harness into a personal agent that remembers your goals and proactively follows up.
+
+FIT:
+WATCH, take ideas (decision/executor split, pre-notify dedup, per-goal threads). macOS/Windows service. Apache-2.0 @e91287c.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
 
 ---
 
@@ -26511,6 +27267,27 @@ Study the workflow and checkpoint model. No migration planned.
 
 ---
 
+### microsoft/FreeHand
+
+URL: https://github.com/microsoft/FreeHand
+VERDICT: WATCH
+SCORE: 0
+STARS: 14941
+
+WHAT:
+The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.
+
+FIT:
+WATCH; no isolation of its own; trial only after a separate GO.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### openclaw/openclaw
 
 URL: https://github.com/openclaw/openclaw
@@ -26532,6 +27309,48 @@ Re-evaluate the gateway components against our implemented ones. No deployment.
 
 ---
 
+### oraios/serena
+
+URL: https://github.com/oraios/serena
+VERDICT: WATCH
+SCORE: 0
+STARS: 32578
+
+WHAT:
+A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
+
+FIT:
+Quetzal route GITRADAR; not reviewed by an agent; metadata from GitHub API only.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### Phantom-Con-Artist/unparalleled-skillset
+
+URL: https://github.com/Phantom-Con-Artist/unparalleled-skillset
+VERDICT: WATCH
+SCORE: 18
+STARS: 99
+
+WHAT:
+Agent skills for bespoke websites and app UI: product-derived direction, no generic AI templates, and a Playwright screenshot review loop. Installs into Claude Code, Codex, Cursor, Copilot, Gemini and more via npx.
+
+FIT:
+Presented in batch-4, not picked. Caveat: overlaps with our design skills
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### pingdotgg/t3code
 
 URL: https://github.com/pingdotgg/t3code
@@ -26550,6 +27369,69 @@ PROJECT:
 
 NEXT:
 —
+
+---
+
+### psi-im/psi
+
+URL: https://github.com/psi-im/psi
+VERDICT: WATCH
+SCORE: 0
+STARS: 467
+
+WHAT:
+XMPP client
+
+FIT:
+Quetzal route GITRADAR; not reviewed by an agent; metadata from GitHub API only.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### python273/vk_api
+
+URL: https://github.com/python273/vk_api
+VERDICT: THINK
+SCORE: 0
+STARS: 1371
+
+WHAT:
+Модуль для создания скриптов для ВКонтакте | vk.com API wrapper
+
+FIT:
+Quetzal route THINK; not reviewed by an agent; metadata from GitHub API only.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### skillland-io/skill-validator
+
+URL: https://github.com/skillland-io/skill-validator
+VERDICT: WATCH
+SCORE: 18
+STARS: 71
+
+WHAT:
+Lint SKILL.md agent skills for Claude Code, Codex and Cursor. Every rule quotes the official source it relies on.
+
+FIT:
+Presented in batch-4, not picked. Caveat: tied to skillland.io scoring
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
 
 ---
 
@@ -26626,6 +27508,27 @@ NEXT:
 Зафиксировать pattern для собственной service architecture:
 business procedure должна иметь единственную implementation/validation
 path, а MCP/REST/CLI — быть adapters вокруг неё.
+
+---
+
+### zriyox/agent-supervisor-mcp
+
+URL: https://github.com/zriyox/agent-supervisor-mcp
+VERDICT: WATCH
+SCORE: 0
+STARS: 6
+
+WHAT:
+MCP server that runs parallel Codex CLI or Claude Code workers from any MCP client. One Git worktree per worker; 14 tools to dispatch, track, check, land and clean up; state on disk; web board. Formerly codex-supervisor-mcp.
+
+FIT:
+No OS sandbox for the Claude worker; multiplies quota; overlaps our dispatch.
+
+PROJECT:
+Lancelot / Agent Infrastructure.
+
+NEXT:
+Watch; no action without review.
 
 ---
 
@@ -28352,7 +29255,7 @@ TRY FOSS build на Android: Telegram screenshot, EXIF original, scan, HEIC/JXL,
 
 ## BUCKET: Mixing / Mastering / Audio Engineering
 
-Cards: 17
+Cards: 19
 
 ### BobClawblaw/torqwave
 
@@ -28749,6 +29652,48 @@ NEXT:
 
 ---
 
+### studiorack/studiorack-app
+
+URL: https://github.com/studiorack/studiorack-app
+VERDICT: WATCH
+SCORE: 20
+STARS: 51
+
+WHAT:
+Audio software manager app. Search, view, download and install audio plugins, projects and presets.
+
+FIT:
+Presented in batch-4, not picked. Caveat: installs third-party binaries
+
+PROJECT:
+Mixing / Mastering / Audio Engineering.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### taylorbrook/O-Audio-VST-Development
+
+URL: https://github.com/taylorbrook/O-Audio-VST-Development
+VERDICT: WATCH
+SCORE: 18
+STARS: 6
+
+WHAT:
+0-Audio — open-source audio plugins (VST3/AU) and the system that builds them. https://oaudio.io
+
+FIT:
+Presented in batch-4, not picked. Caveat: AGPL-3.0; 6★
+
+PROJECT:
+Mixing / Mastering / Audio Engineering.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ## BUCKET: Monitoring / Change Intelligence
 
 Cards: 4
@@ -29115,7 +30060,7 @@ NEXT:
 
 ## BUCKET: Newsroom / Data Journalism
 
-Cards: 22
+Cards: 23
 
 ### associatedpress/datakit-core
 
@@ -29520,6 +30465,27 @@ PROJECT:
 
 NEXT:
 —
+
+---
+
+### awelist/awesome-journalism
+
+URL: https://github.com/awelist/awesome-journalism
+VERDICT: WATCH
+SCORE: 20
+STARS: 18
+
+WHAT:
+A curated list of high-quality tools, resources, and organizations for professional, investigative, data, and digital journalism.
+
+FIT:
+Presented in batch-4, not picked. Caveat: no license; a list, so use as a source of candidates
+
+PROJECT:
+Newsroom / Data Journalism.
+
+NEXT:
+Watch; no action without review.
 
 ---
 
@@ -32892,7 +33858,7 @@ Isolated comparison; Loki reviews the remote MCP.
 
 ## BUCKET: Research / Agent Skills
 
-Cards: 11
+Cards: 15
 
 ### janestreet/agent_skills
 
@@ -33001,6 +33967,69 @@ Use as a fixture for trigger and collision checks; no install.
 
 ---
 
+### AqueGen/model-routing
+
+URL: https://github.com/AqueGen/model-routing
+VERDICT: WATCH
+SCORE: 0
+STARS: 7
+
+WHAT:
+Claude Code plugin for token economy: the strongest model thinks, cheaper models grind. Pinned subagents (sonnet scout and implementer, haiku test-runner, opus reviewer), a routing skill, and a dispatch counter that measures what actually stayed off the session model.
+
+FIT:
+WATCH, to #69; saves only if subagents already run; Anthropic models only. Try built-in model: haiku first.
+
+PROJECT:
+Research / Agent Skills.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### ayghri/i-have-adhd
+
+URL: https://github.com/ayghri/i-have-adhd
+VERDICT: THINK
+SCORE: 0
+STARS: 68003
+
+WHAT:
+A skill to stop your coding agent from burying the answer. ADHD-friendly output.
+
+FIT:
+Quetzal route THINK; not reviewed by an agent; metadata from GitHub API only.
+
+PROJECT:
+Research / Agent Skills.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### lerarussia/valeria-ai-art-skills
+
+URL: https://github.com/lerarussia/valeria-ai-art-skills
+VERDICT: WATCH
+SCORE: 0
+STARS: 6
+
+WHAT:
+Open AI-art skills for visual language development and curatorial applications.
+
+FIT:
+Quetzal route GITRADAR; not reviewed by an agent; metadata from GitHub API only.
+
+PROJECT:
+Research / Agent Skills.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### mattpocock/skills
 
 URL: https://github.com/mattpocock/skills
@@ -33019,6 +34048,27 @@ Skill Fabrique, methodology.
 
 NEXT:
 Pick minimal candidates after reading each skill. No automatic installation.
+
+---
+
+### melih-unsal/nightskill
+
+URL: https://github.com/melih-unsal/nightskill
+VERDICT: TRY
+SCORE: 0
+STARS: 87
+
+WHAT:
+Your AI does the job once. After that, it's one command, no model, $0. Turns web and desktop apps, even ones with no API, into tested MCP tools and skills for Claude Code, Codex, OpenClaw or any MCP client.
+
+FIT:
+TRY on a demo app, --mode read-only, lite variant only (full Docker exposes 8000/5173 without auth). Apache-2.0, alpha @2dad50c.
+
+PROJECT:
+Research / Agent Skills.
+
+NEXT:
+TRY on a demo app, --mode read-only, lite variant only (full Docker exposes 8000/5173 without auth)
 
 ---
 
@@ -34020,7 +35070,7 @@ Study the evidence bundle and provenance model. Reverse engineering only on our 
 
 ## BUCKET: Search / Retrieval Engineering
 
-Cards: 53
+Cards: 54
 
 ### ai3inc/opentoolsearch
 
@@ -34345,6 +35395,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability, provenance/QA и стоимости интеграции. Внедрять только если сохраняется отдельная архитектурная роль.
+
+---
+
+### Keutonim/Synapse
+
+URL: https://github.com/Keutonim/Synapse
+VERDICT: KEEP
+SCORE: 18
+STARS: 22
+
+WHAT:
+Local-first knowledge base that turns JSONL records into a searchable graph, backed by SurrealDB, Ollama embeddings, and Neo4j, with hybrid BM25 and vector search and a read-only MCP server for coding agents. Includes a demo dataset and setup scripts.
+
+FIT:
+Editor pick in batch-4. Caveat: needs SurrealDB, Neo4j and Ollama: heavy for our hosts
+
+PROJECT:
+Search / Retrieval Engineering.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -35532,7 +36603,7 @@ NEXT:
 
 ## BUCKET: Speech / TTS & Voice
 
-Cards: 50
+Cards: 56
 
 ### 5uck1ess/tts-bench
 
@@ -36303,6 +37374,27 @@ NEXT:
 
 ---
 
+### senstella/parakeet-mlx
+
+URL: https://github.com/senstella/parakeet-mlx
+VERDICT: KEEP
+SCORE: 0
+STARS: 1012
+
+WHAT:
+An implementation of the Nvidia's Parakeet models for Apple Silicon using MLX.
+
+FIT:
+speech recognition on Apple silicon
+
+PROJECT:
+Speech / TTS & Voice.
+
+NEXT:
+Reference / study.
+
+---
+
 ### sipeter/CloneTTS
 
 URL: https://github.com/sipeter/CloneTTS
@@ -36556,6 +37648,48 @@ Licence hold. Claude-based agents do not open, run or evaluate it. Any evaluatio
 
 ---
 
+### arifsoul/voxcpm2-tts-mcp
+
+URL: https://github.com/arifsoul/voxcpm2-tts-mcp
+VERDICT: WATCH
+SCORE: 18
+STARS: 36
+
+WHAT:
+Production VoxCPM2 (48kHz) FastAPI & MCP Server with standardized warm audio mastering, Voice Design, Controllable/Ultimate Voice Cloning, and Google Colab launcher.
+
+FIT:
+Presented in batch-4, not picked. Caveat: aimed at Google Colab; voice cloning needs consent; Indonesian docs
+
+PROJECT:
+Speech / TTS & Voice.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### CrispStrobe/CrispTTS
+
+URL: https://github.com/CrispStrobe/CrispTTS
+VERDICT: WATCH
+SCORE: 18
+STARS: 17
+
+WHAT:
+python command-line Text-to-Speech (TTS) tool esp. for German, leveraging numerous endpoints like orpheus, piper, outetts, kokoro, csm, edge, coqui, kartoffelbox, etc
+
+FIT:
+Presented in batch-4, not picked. Caveat: German focus; the author calls it experimental; EUPL-1.2
+
+PROJECT:
+Speech / TTS & Voice.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### Dicklesworthstone/franken_tts
 
 URL: https://github.com/Dicklesworthstone/franken_tts
@@ -36574,6 +37708,69 @@ PROJECT:
 
 NEXT:
 Do not install or run it, and do not give its code to our agents. Whether the rider covers agents built on Claude or Codex is an open legal question.
+
+---
+
+### katspaugh/wavesurfer.js
+
+URL: https://github.com/katspaugh/wavesurfer.js
+VERDICT: KEEP / HIGH
+SCORE: 0
+STARS: 10522
+
+WHAT:
+Audio waveform player
+
+FIT:
+waveform player for review pages
+
+PROJECT:
+Speech / TTS & Voice.
+
+NEXT:
+Reference / study.
+
+---
+
+### nyosegawa/irodori-cpu
+
+URL: https://github.com/nyosegawa/irodori-cpu
+VERDICT: WATCH
+SCORE: 0
+STARS: 448
+
+WHAT:
+CPU だけで動く Irodori-TTS 向けの高速ランタイム。Muse でも使えます / A fast CPU-only runtime for Irodori-TTS v5 that works on Muse
+
+FIT:
+Quetzal route COMPUTE/CREATIVE; not reviewed by an agent; metadata from GitHub API only.
+
+PROJECT:
+Speech / TTS & Voice.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### sentiuminc/holler
+
+URL: https://github.com/sentiuminc/holler
+VERDICT: WATCH
+SCORE: 18
+STARS: 18
+
+WHAT:
+Streaming TTS engine with 120ms TTFA and 2.5x real-time on Apple Silicon (M4 Air), built on Qwen3-TTS. Includes six American English voices, a Swift package, CLI and Python server.
+
+FIT:
+Presented in batch-4, not picked. Caveat: Apple silicon and English only
+
+PROJECT:
+Speech / TTS & Voice.
+
+NEXT:
+Watch; no action without review.
 
 ---
 
@@ -36600,7 +37797,7 @@ Package 5: check weight licence and UA/RU first; synthetic or licensed voices on
 
 ## BUCKET: System Architecture / Engineering Patterns
 
-Cards: 48
+Cards: 49
 
 ### a2ui-project/a2ui
 
@@ -37658,6 +38855,27 @@ NEXT:
 
 ---
 
+### mojtaba-arvin/video-service
+
+URL: https://github.com/mojtaba-arvin/video-service
+VERDICT: KEEP
+SCORE: 20
+STARS: 41
+
+WHAT:
+Self-hosted asynchronous video processing and orchestration platform powered by FFmpeg, gRPC and Celery. Supports HLS, MPEG-DASH, CMAF and S3-compatible storage, with durable workflows and a typed MCP interface.
+
+FIT:
+Editor pick in batch-4. Caveat: several headline features are roadmap, as the README says
+
+PROJECT:
+System Architecture / Engineering Patterns.
+
+NEXT:
+Reference / study.
+
+---
+
 ### neuregex/freefield
 
 URL: https://github.com/neuregex/freefield
@@ -38321,7 +39539,7 @@ WATCH. Проверить сначала на тестовом Android: один
 
 ## BUCKET: Telegram Bots / Automation
 
-Cards: 3
+Cards: 4
 
 ### hunvreus/heypi
 
@@ -38393,9 +39611,30 @@ TRY WHEN NEEDED: следующий бот на 5–10 команд сначал
 
 ---
 
+### telegrinder/telegrinder
+
+URL: https://github.com/telegrinder/telegrinder
+VERDICT: WATCH
+SCORE: 18
+STARS: 72
+
+WHAT:
+Modern visionary telegram bot framework
+
+FIT:
+Presented in batch-4, not picked. Caveat: compare with our current bot stack
+
+PROJECT:
+Telegram Bots / Automation.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ## BUCKET: Video Production / Editing
 
-Cards: 120
+Cards: 128
 
 ### 0xS4N4TG/papercut-explainer
 
@@ -38856,6 +40095,27 @@ PROJECT:
 
 NEXT:
 Сравнить с соседними карточками этого lane по API boundary, deployability, observability/evidence, provenance/QA и стоимости интеграции. Внедрять только при сохранении отдельной архитектурной роли.
+
+---
+
+### benjiyaya/ComfyUI-ReaVideoBreakdown
+
+URL: https://github.com/benjiyaya/ComfyUI-ReaVideoBreakdown
+VERDICT: KEEP
+SCORE: 0
+STARS: 213
+
+WHAT:
+Shot-by-shot video reverse engineering for ComfyUI — rea-video style breakdowns (VIDEO.md) using the native VLM text encoder
+
+FIT:
+rea-video idea as ComfyUI nodes; link to the rea-video card
+
+PROJECT:
+Video Production / Editing.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -41933,6 +43193,27 @@ Try on public or synthetic clips only, with Ollama rather than Gemini. Privacy r
 
 ---
 
+### JuneYaooo/capsule-cinema
+
+URL: https://github.com/JuneYaooo/capsule-cinema
+VERDICT: KEEP / HIGH
+SCORE: 0
+STARS: 522
+
+WHAT:
+把视频做成模版，一次配方无限视频 · Turn videos into templates. One recipe, unlimited videos.
+
+FIT:
+reusable short-video recipes with storyboard review; generation APIs are paid
+
+PROJECT:
+Video Production / Editing.
+
+NEXT:
+Reference / study.
+
+---
+
 ### kouhxp/yapsnap
 
 URL: https://github.com/kouhxp/yapsnap
@@ -41951,6 +43232,48 @@ Audio/Video Transcription
 
 NEXT:
 проверить как быстрый CLI для вытаскивания текста из видео
+
+---
+
+### Leonxlnx/cinetic
+
+URL: https://github.com/Leonxlnx/cinetic
+VERDICT: WATCH
+SCORE: 21
+STARS: 14822
+
+WHAT:
+Cinematic launch films and motion design from code, directed by your coding agent.
+
+FIT:
+MIT, sounds have their own licences.
+
+PROJECT:
+Video Production / Editing.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### m-bain/whisperX
+
+URL: https://github.com/m-bain/whisperX
+VERDICT: KEEP / HIGH
+SCORE: 8
+STARS: 27230
+
+WHAT:
+WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)
+
+FIT:
+word timestamps and speaker labels
+
+PROJECT:
+Video Production / Editing.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -41996,6 +43319,27 @@ NEXT:
 
 ---
 
+### Mstormer/FFWD
+
+URL: https://github.com/Mstormer/FFWD
+VERDICT: WATCH
+SCORE: 20
+STARS: 150
+
+WHAT:
+Fast video player for macOS: frame-exact seeking, smooth speed changes, and nearly any video or sound file
+
+FIT:
+Presented in batch-4, not picked. Caveat: Apple silicon only
+
+PROJECT:
+Video Production / Editing.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### OStudi/short-video-generator-AI
 
 URL: https://github.com/OStudi/short-video-generator-AI
@@ -42017,6 +43361,27 @@ NEXT:
 
 ---
 
+### Ryan-PG/Ry-SRT
+
+URL: https://github.com/Ryan-PG/Ry-SRT
+VERDICT: WATCH
+SCORE: 30
+STARS: 35
+
+WHAT:
+RySRT — offline live subtitles & transcripts from your microphone. Desktop app + Streamlit UI. Saves SRT/TXT as you speak, transcribes video & audio files. Persian & English UI. Powered by tinyasr.
+
+FIT:
+Presented in batch-4, not picked. Caveat: no license, so observation only; Ukrainian quality unchecked
+
+PROJECT:
+Video Production / Editing.
+
+NEXT:
+Watch; no action without review.
+
+---
+
 ### SamurAIGPT/AI-Youtube-Shorts-Generator
 
 URL: https://github.com/SamurAIGPT/AI-Youtube-Shorts-Generator
@@ -42035,6 +43400,48 @@ Shorts / Reels Automation
 
 NEXT:
 проверить живость, зависимости и качество нарезки
+
+---
+
+### SamurAIGPT/rea-video-turbo
+
+URL: https://github.com/SamurAIGPT/rea-video-turbo
+VERDICT: WATCH / HOLD
+SCORE: 0
+STARS: 4
+
+WHAT:
+(описания нет)
+
+FIT:
+HOLD (license/maturity): 4★, pushed only on the day it was created; LICENSE text is Apache-2.0; overlaps rea-video
+
+PROJECT:
+Video Production / Editing.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### WyattBlue/auto-editor
+
+URL: https://github.com/WyattBlue/auto-editor
+VERDICT: KEEP / HIGH
+SCORE: 0
+STARS: 6650
+
+WHAT:
+Effort free video editing!
+
+FIT:
+automatic cutting of silence, timeline export
+
+PROJECT:
+Video Production / Editing.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -42086,7 +43493,7 @@ Keep as a source/reference until suitable GPU capacity is available. Inspect the
 
 ## BUCKET: Video Production / Rendering
 
-Cards: 3
+Cards: 15
 
 ### Comfy-Org/ComfyUI
 
@@ -42106,6 +43513,27 @@ Animation/media studio (Urim/Tummim, Camelot RTX 4050 6 GB); workflow JSON/API c
 
 NEXT:
 Inventory before installation; bounded local offline workflows at pinned commit 893424f101fb: model licenses, VRAM, latency, reproducibility. No unreviewed custom nodes or paid cloud calls. Workflow/QA skill candidates → Skill Fabrique.
+
+---
+
+### google/model-viewer
+
+URL: https://github.com/google/model-viewer
+VERDICT: KEEP
+SCORE: 0
+STARS: 8486
+
+WHAT:
+Easily display interactive 3D models on the web and in AR!
+
+FIT:
+3D viewer web component
+
+PROJECT:
+Video Production / Rendering.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -42130,6 +43558,48 @@ NEXT:
 
 ---
 
+### microsoft/TRELLIS
+
+URL: https://github.com/microsoft/TRELLIS
+VERDICT: KEEP
+SCORE: 0
+STARS: 14733
+
+WHAT:
+Official repo for paper "Structured 3D Latents for Scalable and Versatile 3D Generation" (CVPR'25 Spotlight).
+
+FIT:
+image/text to 3D; MIT, two submodules have other licenses; GPU
+
+PROJECT:
+Video Production / Rendering.
+
+NEXT:
+Reference / study.
+
+---
+
+### pmndrs/postprocessing
+
+URL: https://github.com/pmndrs/postprocessing
+VERDICT: KEEP
+SCORE: 0
+STARS: 3224
+
+WHAT:
+A post processing library for three.js.
+
+FIT:
+Three.js effects; Zlib
+
+PROJECT:
+Video Production / Rendering.
+
+NEXT:
+Reference / study.
+
+---
+
 ### shinyobjectz/raea
 
 URL: https://github.com/shinyobjectz/raea
@@ -42148,6 +43618,195 @@ Media Factory; WSB visuals; Programmable Station visual packages.
 
 NEXT:
 Recreate one existing short motion composition and compare fidelity, render time, repeatability and GPU usage.
+
+---
+
+### Softcatala/whisper-ctranslate2
+
+URL: https://github.com/Softcatala/whisper-ctranslate2
+VERDICT: KEEP
+SCORE: 0
+STARS: 1387
+
+WHAT:
+Whisper command line client compatible with original OpenAI client based on CTranslate2.
+
+FIT:
+Whisper CLI on CTranslate2
+
+PROJECT:
+Video Production / Rendering.
+
+NEXT:
+Reference / study.
+
+---
+
+### VAST-AI-Research/TripoSR
+
+URL: https://github.com/VAST-AI-Research/TripoSR
+VERDICT: KEEP
+SCORE: 0
+STARS: 7833
+
+WHAT:
+TripoSR: Fast 3D Object Reconstruction from a Single Image
+
+FIT:
+fast single-image 3D; GPU
+
+PROJECT:
+Video Production / Rendering.
+
+NEXT:
+Reference / study.
+
+---
+
+### VAST-AI-Research/UniRig
+
+URL: https://github.com/VAST-AI-Research/UniRig
+VERDICT: KEEP
+SCORE: 0
+STARS: 2956
+
+WHAT:
+[SIGGRAPH 2025] One Model to Rig Them All: Diverse Skeleton Rigging with UniRig
+
+FIT:
+automatic rigging; GPU
+
+PROJECT:
+Video Production / Rendering.
+
+NEXT:
+Reference / study.
+
+---
+
+### cc40-dev/nova16
+
+URL: https://github.com/cc40-dev/nova16
+VERDICT: WATCH
+SCORE: 0
+STARS: 2
+
+WHAT:
+A 16-bit Homebrew computer with its own ISA and emulator that supports 3D graphics, with its own assembler and BIOS alongside the emulator
+
+FIT:
+Quetzal route COMPUTE_RADAR; not reviewed by an agent; metadata from GitHub API only.
+
+PROJECT:
+Video Production / Rendering.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### LearnPrompt/carl-3d-ppt
+
+URL: https://github.com/LearnPrompt/carl-3d-ppt
+VERDICT: WATCH
+SCORE: 0
+STARS: 112
+
+WHAT:
+Turn any talk into a 100% offline single-file 3D HTML presentation (Three.js + Blender GLB + Style Lock CS-1 + multi-style scenes)
+
+FIT:
+MIT; review was #6/7803030489; install awaits decision.
+
+PROJECT:
+Video Production / Rendering.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### maobao-ai/banana3-25d-parallax
+
+URL: https://github.com/maobao-ai/banana3-25d-parallax
+VERDICT: KEEP / HIGH
+SCORE: 0
+STARS: 1420
+
+WHAT:
+Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.
+
+FIT:
+still image to 2.5D parallax; depends on the Nano Banana service
+
+PROJECT:
+Video Production / Rendering.
+
+NEXT:
+Reference / study.
+
+---
+
+### pmndrs/react-three-fiber
+
+URL: https://github.com/pmndrs/react-three-fiber
+VERDICT: KEEP / HIGH
+SCORE: 0
+STARS: 34730
+
+WHAT:
+🇨🇭 A React renderer for Three.js
+
+FIT:
+Three.js in React
+
+PROJECT:
+Video Production / Rendering.
+
+NEXT:
+Reference / study.
+
+---
+
+### Tencent-Hunyuan/Hunyuan3D-2
+
+URL: https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+VERDICT: WATCH / HOLD
+SCORE: 0
+STARS: 16188
+
+WHAT:
+High-Resolution 3D Assets Generation with Large Scale Hunyuan3D Diffusion Models.
+
+FIT:
+HOLD (license/maturity): Tencent community license; excludes the EU, UK and South Korea
+
+PROJECT:
+Video Production / Rendering.
+
+NEXT:
+Watch; no action without review.
+
+---
+
+### ThreeLuckyStars/pingaling
+
+URL: https://github.com/ThreeLuckyStars/pingaling
+VERDICT: WATCH
+SCORE: 0
+STARS: 6
+
+WHAT:
+The open parts of pingaling: the watcher, server helper and push relay that watch your headscale, Tailscale or NetBird network.
+
+FIT:
+AGPL-3.0, closed iOS client, third-party push relay, 6 stars.
+
+PROJECT:
+Video Production / Rendering.
+
+NEXT:
+Watch; no action without review.
 
 ---
 
@@ -42828,7 +44487,7 @@ Review access requirements and platform terms; test only authorized public-conte
 
 ## BUCKET: Web Intelligence / SEO & AI Visibility
 
-Cards: 21
+Cards: 23
 
 ### aivisibilitycensus/geo-skills
 
@@ -42974,6 +44633,27 @@ PROJECT:
 
 NEXT:
 Pilot a small prompt set for one media-relations project and map useful citation-gap findings back to canonical Twenty entities.
+
+---
+
+### darkzOGx/open-seo-auditor
+
+URL: https://github.com/darkzOGx/open-seo-auditor
+VERDICT: KEEP
+SCORE: 18
+STARS: 15
+
+WHAT:
+Open-source Python SEO auditor for local HTML, templates and content. Run 22 technical SEO, GEO, AIO and AEO checks, explore offline reports and catch regressions in CI.
+
+FIT:
+Editor pick in batch-4. Caveat: 14★; 22 checks
+
+PROJECT:
+Web Intelligence / SEO & AI Visibility.
+
+NEXT:
+Reference / study.
 
 ---
 
@@ -43250,6 +44930,27 @@ ICR monitoring, AI visibility reports.
 
 NEXT:
 Study the data model and mention types. No runs: provider APIs are paid.
+
+---
+
+### searchfit/searchfit-seo
+
+URL: https://github.com/searchfit/searchfit-seo
+VERDICT: WATCH
+SCORE: 18
+STARS: 24
+
+WHAT:
+Free AI-powered SEO toolkit for Claude Code. Audit sites, plan content, optimize pages, track AI visibility, and more
+
+FIT:
+Presented in batch-4, not picked. Caveat: vendor toolkit; check for links to its service
+
+PROJECT:
+Web Intelligence / SEO & AI Visibility.
+
+NEXT:
+Watch; no action without review.
 
 ---
 
