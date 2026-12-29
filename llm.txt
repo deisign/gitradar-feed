@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-29T08:28:55
+Generated: 2026-12-29T11:25:02
 Date: 2026-12-29
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -118,6 +118,12 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Web Data / Crawling & Extraction: 23
 - Web Data / Platform Discovery: 2
 - Web Intelligence / SEO & AI Visibility: 23
+
+## Discovery (separate, NOT editorially reviewed)
+
+- Discovery entries: 2033
+- File: llm-discovery.txt — auto-scored shortlist items, README/code not read by an editor.
+- Their auto verdicts/scores are not editorial decisions and are not counted or ranked with curated cards above.
 
 ## Today's run
 

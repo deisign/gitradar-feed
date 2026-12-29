@@ -15,5 +15,8 @@ Generated files:
 - `lancelot.jsonl` — Lancelot subset
 - `lancelot-meta.json` — Lancelot feed metadata
 - `meta.json` — mirror metadata
+- `discovery.jsonl` — Discovery: auto-scored shortlist items, NOT editorially reviewed (separate from curated)
+- `discovery-meta.json` — Discovery feed metadata
+- `llm-discovery.txt` — Discovery LLM export, NOT editorially reviewed
 
 Source-of-truth remains the Creative Radar card collection.
