@@ -1,15 +1,28 @@
 # Creative Radar — DISCOVERY (auto-scored, NOT editorially reviewed)
 
-Generated: 2026-12-29T11:25:02
+Generated: 2026-12-29T11:46:03
 
 WARNING: every entry below comes from the automatic shortlist scorer.
 README/code were not read by an editor, runtime was not tested.
 AUTO_VERDICT and AUTO_SCORE are NOT editorial decisions and are NOT comparable
 with the curated cards in llm.txt. Do not recommend these as vetted tools.
 
-- Discovery entries: 2033
-- Curated cards (see llm.txt): 1631
+- Discovery entries: 2052
+- Curated cards (see llm.txt): 1632
 
+
+## BUCKET: Agent Infrastructure / Architecture
+
+- openchamber/openchamber | https://github.com/openchamber/openchamber | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★14129 | Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left off from any device.
+- googleapis/python-genai | https://github.com/googleapis/python-genai | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★4171 | Google Gen AI Python SDK provides an interface for developers to integrate Google's generative models into their Python applications.
+- LodyAI/Lody | https://github.com/LodyAI/Lody | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★2253 | Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.
+- kdlbs/kandev | https://github.com/kdlbs/kandev | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★1352 | AI Kanban & Development Environment. Orchestrate multiple agents, review changes, open PRs. Multi-provider, self-hostable, no telemetry.
+- Entwining/rexume | https://github.com/Entwining/rexume | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★144 | Give your coding agent a team in Rex. Supports the popular coding agents, from Claude Code and Codex to Pi and OpenCode, and reopens their conversations after a restart.
+- cesarandreslopez/sidekick-agent-hub | https://github.com/cesarandreslopez/sidekick-agent-hub | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★93 | See what your AI coding agents are doing and what they cost. Live activity map, tokens, cost, context and quota for Claude Code, Agy, Codex and OpenCode, in VS Code and a terminal dashboard. Plus usage reports, account switching and an MCP server your agent can query.
+
+## BUCKET: Agent Infrastructure / Browser Automation
+
+- Yuikij/browsewright | https://github.com/Yuikij/browsewright | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★27 | Turn any webpage into a typed REST API, Cron workflow, or multi-account Browser MCP — with Live View & human Take Over.
 
 ## BUCKET: Agent Memory / Context
 
@@ -152,6 +165,10 @@ with the curated cards in llm.txt. Do not recommend these as vetted tools.
 - lingmao233/wechat-agent-linux | https://github.com/lingmao233/wechat-agent-linux | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★6 | Linux WeChat agent source: SQLCipher message ingestion, AT-SPI/X11 control, persistent memory, and the Python console deployed by the dsh-plugin-wechat-agent DSH plugin.
 - FjgarciaMac/AIrecall | https://github.com/FjgarciaMac/AIrecall | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★1 | Drop-in long-term memory layer for AI agents - episodic + semantic memory with hybrid retrieval, a Python SDK and a Go memory server.
 - recallium-ai/recallium | https://github.com/recallium-ai/recallium | AUTO_VERDICT WATCH | AUTO_SCORE 7 | ★60 | Institutional engineering memory for teams and their coding agents: a persistent MCP memory server for Claude Code, Codex, Cursor, Copilot and 60+ MCP clients. The decisions, fixes and rules your agents work out, with their files and commits, shared with the teammates you choose. Recallium Cloud at 
+- mem0ai/mem0 | https://github.com/mem0ai/mem0 | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★71125 | The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
+- basicmachines-co/basic-memory | https://github.com/basicmachines-co/basic-memory | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★5142 | AI conversations that actually remember. Never re-explain your project to your AI again. Join our Discord: https://discord.gg/tyvKNccgqN
+- neilberkman/ccrider | https://github.com/neilberkman/ccrider | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★143 | Search, browse, and resume your coding agent sessions: Claude Code, Codex CLI, GitHub Copilot CLI, OpenCode, Pi, Antigravity, and Amp. TUI, CLI, and MCP server. Fast.
+- krouter-memory/KRouter | https://github.com/krouter-memory/KRouter | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★83 | KRouter Memory: zero-LLM-ingest plain-Markdown memory & MCP server for coding agents (Claude Code, Codex, Cursor). 91.0–92.6% LongMemEval S, 81.5% LoCoMo; heldout3 wrong: 26.1% lexical / 0% host-judged / 1.7% Gate.
 
 ## BUCKET: Agent Reliability / Evals & Production
 
@@ -316,6 +333,7 @@ with the curated cards in llm.txt. Do not recommend these as vetted tools.
 - r-smith/tcpTrigger | https://github.com/r-smith/tcpTrigger | AUTO_VERDICT WATCH | AUTO_SCORE 19 | ★140 | Detect intruders on your internal network. A lightweight Windows decoy that alerts you to probes, scans, and lateral movement.
 - S3DFX-CYBER/Claude-Skills-Security | https://github.com/S3DFX-CYBER/Claude-Skills-Security | AUTO_VERDICT WATCH | AUTO_SCORE 19 | ★8 | Confidence-gated security triage skill for AI coding agents. Six tracks: CVE alerts, code review, LLM apps (OWASP 2026), CI/CD workflows, containers, leaked secrets. A HIGH/MEDIUM/LOW gate suppresses false positives before severity. Works with Claude Code, Cursor, Codex, Copilot, Gemini CLI, Aider.
 - nvk/envchain-xtra | https://github.com/nvk/envchain-xtra | AUTO_VERDICT WATCH | AUTO_SCORE 19 | ★7 | Maintained envchain fork for safer macOS Keychain secret release and AI-agent security stacks
+- coipond/coi | https://github.com/coipond/coi | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★829 | Give the agent a machine. Just not yours. Each AI coding agent gets its own isolated machine with root, Docker, and systemd - active defense detects and stops threats automatically.
 
 ## BUCKET: Automation / Event Workflows
 
@@ -879,6 +897,10 @@ with the curated cards in llm.txt. Do not recommend these as vetted tools.
 - CoreBunch/Core-Framework | https://github.com/CoreBunch/Core-Framework | AUTO_VERDICT WATCH | AUTO_SCORE 10 | ★219 | A visual CSS framework and design-token builder for the web, WordPress, and Figma.
 - lynndylanhurley/devise_token_auth | https://github.com/lynndylanhurley/devise_token_auth | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★3565 | Token based authentication for Rails JSON APIs. Designed to work with jToker and ng-token-auth.
 
+## BUCKET: Development / Skill Management
+
+- frandika06/docs-ai | https://github.com/frandika06/docs-ai | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★257 | A ready-to-use AGENTS.md rulebook for vibe coding with any AI agent: Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode, Oh My Pi and more. Your agent plans before coding, tests before saying 'done', and writes secure, well-organised code by default. English & Bahasa Indonesia.
+
 ## BUCKET: Device Control / Capture
 
 - raulvidis/hermes-android | https://github.com/raulvidis/hermes-android | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★519 | Android device control for hermes-agent — bridge app + Python toolset
@@ -1020,6 +1042,10 @@ with the curated cards in llm.txt. Do not recommend these as vetted tools.
 - szekelydata/blog | https://github.com/szekelydata/blog | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★9 | SZÉKELYDATA | Erdély, Székelyföld és a nagyvilág a Big Data korszakában
 - AtlasCloudAI/awesome-seedream-5-pro-prompts | https://github.com/AtlasCloudAI/awesome-seedream-5-pro-prompts | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★6 | Curated Seedream 5.0 Pro image prompts — real previews via Atlas Cloud. Photoreal, portraits, posters, infographics, anime & more.
 - DbgKinggg/plotbeat | https://github.com/DbgKinggg/plotbeat | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★6 | HyperFrames-native data visualization templates and AI skill for deterministic chart videos.
+
+## BUCKET: Infrastructure / Server Management
+
+- kalaksi/lightkeeper | https://github.com/kalaksi/lightkeeper | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★202 | Lightkeeper is a customizable server management and monitoring tool that works directly over SSH. Supports MCP.
 
 ## BUCKET: Interactive Reports / Data Apps
 
@@ -1475,6 +1501,10 @@ with the curated cards in llm.txt. Do not recommend these as vetted tools.
 - hard-rox/dotnet-rest-api | https://github.com/hard-rox/dotnet-rest-api | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★0 | An [Agent Skills](https://agentskills.io/) skill for designing, implementing, and reviewing ASP.NET Core REST APIs. It covers resource design, HTTP semantics, DTOs, pagination, errors, caching, OpenAPI, and HTTP-level testing.
 - lichenxicatapple-blip/cat-skills | https://github.com/lichenxicatapple-blip/cat-skills | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★0 | Concise software engineering and cross-agent collaboration skills compatible with agentskills.io and npx skills.
 
+## BUCKET: Local AI / Inference Infrastructure
+
+- John-Varghese-EH/Vant | https://github.com/John-Varghese-EH/Vant | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★114 | Turn your high-end gaming PC or a friend's GPU laptop into a private AI cloud server accessible from anywhere. Zero-trust remote tunnels, drop-in local developer proxy for Claude Code & Cursor, and one-click orchestration for Ollama, ComfyUI, & 16+ AI tools.
+
 ## BUCKET: Media / Social Monitoring
 
 - CoolGenius-123/Realtime-Social-Media-Monitoring | https://github.com/CoolGenius-123/Realtime-Social-Media-Monitoring | AUTO_VERDICT WATCH | AUTO_SCORE 32 | ★22 | Created a Realtime Sentiment Analysis Social Media Monitoring Using Machine Learning and Web Scraping of Any Brand.
@@ -1629,6 +1659,10 @@ with the curated cards in llm.txt. Do not recommend these as vetted tools.
 - thintsing/MelodyMine | https://github.com/thintsing/MelodyMine | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★6 | 🎵 Download music from Bilibili, YouTube, YouTube Music, Spotify, NetEase, Kuwo, Audius & Soulseek (P2P). Multi-source metadata (MusicBrainz + NetEase + iTunes), synced lyrics, clean ID3 tags, auto cover art. AI skill (WorkBuddy / Hermes / OpenClaw) or standalone CLI.
 - XBisATrouble/netease-music-plugin | https://github.com/XBisATrouble/netease-music-plugin | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★5 | Netease Music Metadata Plugin for Navidrome
 - trackfetch/trackfetch | https://github.com/trackfetch/trackfetch | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★4 | A text file of songs in, tagged MP3s with cover art out. Spotify metadata, best-match YouTube audio via yt-dlp, resumable, cross-platform CLI.
+
+## BUCKET: Research / Agent Skills
+
+- google-gemini/demolab | https://github.com/google-gemini/demolab | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★11749 | Skills, prompts, and scripts used to build and reproduce Gemini model demos
 
 ## BUCKET: Reverse Engineering / Binary Analysis
 
@@ -1943,6 +1977,7 @@ with the curated cards in llm.txt. Do not recommend these as vetted tools.
 - zigzag-tech/polytts | https://github.com/zigzag-tech/polytts | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★6 | Multi-engine TTS server (Qwen3-TTS + VoxCPM2): MLX & PyTorch backends, voice cloning, incremental PCM streaming, one-model-in-VRAM manager with idle eviction.
 - tuanpmt/vtts | https://github.com/tuanpmt/vtts | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★5 | Tiny multilingual text-to-speech that runs fully on ESP32-P4 and ESP32-S3: C99 int8 runtime, per-language front-ends, single-language and bilingual voices
 - fishaudio/fish-audio-hermes | https://github.com/fishaudio/fish-audio-hermes | AUTO_VERDICT WATCH | AUTO_SCORE 17 | ★366 | Your Hermes agent speaks and listens with Fish Audio: expressive voices in 80+ languages, voice design, live dictation.
+- dkaraush/tinyasr | https://github.com/dkaraush/tinyasr | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★4132 | Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).
 - jthorborg/signalizer | https://github.com/jthorborg/signalizer | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★120 | Audio/signal visualizer plugin
 
 ## BUCKET: System Architecture / Engineering Patterns
@@ -2006,6 +2041,7 @@ with the curated cards in llm.txt. Do not recommend these as vetted tools.
 - onrik/micha | https://github.com/onrik/micha | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★35 | Client lib for Telegram bot api
 - gotd/botapi | https://github.com/gotd/botapi | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★31 | Telegram Bot API
 - NeleB54Gold/NeleBotX | https://github.com/NeleB54Gold/NeleBotX | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★31 | PHP Framework for Telegram Bot API
+- chigwell/telegram-mcp | https://github.com/chigwell/telegram-mcp | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★2318 | Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.
 
 ## BUCKET: Video Production / Editing
 
@@ -2080,6 +2116,10 @@ with the curated cards in llm.txt. Do not recommend these as vetted tools.
 - eswar-7116/python-ffmpeg-docker | https://github.com/eswar-7116/python-ffmpeg-docker | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★11 | A Docker image combining Python 3.13 + FFmpeg for seamless video/audio processing automation.
 - itaAle/Konvert | https://github.com/itaAle/Konvert | AUTO_VERDICT WATCH | AUTO_SCORE 18 | ★6 | Convert and edit audio, video, images, PDFs and Word documents entirely on your computer: 50+ formats, trim, join and normalize audio/video, extract tracks, resize and crop photos, edit, merge, split, compress and OCR PDFs. No network, no telemetry. Windows, macOS, Linux.
 - ideleaf455/prism-pipeline | https://github.com/ideleaf455/prism-pipeline | AUTO_VERDICT WATCH | AUTO_SCORE 15 | ★632 | Prism Pipeline is production tracking software that connects asset status and task handoffs across animation and VFX teams in one shared system.
+
+## BUCKET: Video Production / Rendering
+
+- anomalyco/bloodshot | https://github.com/anomalyco/bloodshot | AUTO_VERDICT WATCH | AUTO_SCORE 0 | ★6348 | A code-first film studio written in Blood
 
 ## BUCKET: Web Data / Crawling & Extraction
 

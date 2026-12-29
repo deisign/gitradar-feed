@@ -1,6 +1,6 @@
 # Creative Radar — LLM Snapshot
 
-Generated: 2026-12-29T11:25:02
+Generated: 2026-12-29T11:46:04
 Date: 2026-12-29
 
 Public scope: this file is generated from curated cards and today's shortlist only.
@@ -8,7 +8,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Status
 
-- Total curated cards: 1631
+- Total curated cards: 1632
 - Buckets: 105
 
 ## Bucket summary
@@ -18,7 +18,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 - Agent Infrastructure / Browser Automation: 4
 - Agent Infrastructure / Communications: 5
 - Agent Infrastructure / Credentials: 2
-- Agent Infrastructure / Personal AI: 6
+- Agent Infrastructure / Personal AI: 7
 - Agent Memory / Context: 129
 - Agent Reliability / Evals & Production: 55
 - Agent Security / Governance: 105
@@ -121,7 +121,7 @@ Do not assume access to raw/, scored/, review/, logs/, or the full Obsidian vaul
 
 ## Discovery (separate, NOT editorially reviewed)
 
-- Discovery entries: 2033
+- Discovery entries: 2052
 - File: llm-discovery.txt — auto-scored shortlist items, README/code not read by an editor.
 - Their auto verdicts/scores are not editorial decisions and are not counted or ranked with curated cards above.
 
@@ -765,7 +765,7 @@ NEXT:
 
 ## BUCKET: Agent Infrastructure / Personal AI
 
-Cards: 6
+Cards: 7
 
 ### LofiSu/LofiBot
 
@@ -806,6 +806,27 @@ Lancelot; Small Model Fabric; agent runtime comparison; evaluation harness.
 
 NEXT:
 Compare one existing Lancelot task against the trace schema and local engine abstraction; test in isolation rather than migrate.
+
+---
+
+### forge-z/pi-roam-apps
+
+URL: https://github.com/forge-z/pi-roam-apps
+VERDICT: WATCH
+SCORE: 0
+STARS: 38
+
+WHAT:
+Монорепозиторий из 21 независимого плагина для Pi Roam (pi.dev). Это общественный проект, а не официальная сборка. Плагины: Ask, Backups, Bot Inbox, Browser, Stats, Logins (на Pi Secrets), Health, Token Speed, Memory, Telegram, Usage, Scheduler, Tasks, Fallback, Goals, Proactive, Voice, CRM, Office, Skills, Exa. У каждого плагина свой SKILL.md для установки.
+
+FIT:
+Готовый набор модулей для персонального агента: память, планировщик, Telegram-канал, учёт расходов и лимитов, fallback-маршрутизация. Удобно сравнивать с нашим контуром агентов.
+
+PROJECT:
+Agent Infrastructure / Personal AI. Техническая оценка Pi — у Герцена (#58).
+
+NEXT:
+WATCH. Лицензии нет, поэтому код не заимствовать. Перед установкой нужен security-ревью плагинов Logins, Backups и Bot Inbox: они работают с секретами и почтой.
 
 ---
 
