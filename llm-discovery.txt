@@ -1,6 +1,6 @@
 # Creative Radar — DISCOVERY (auto-scored, NOT editorially reviewed)
 
-Generated: 2026-12-29T11:46:03
+Generated: 2026-12-30T08:29:21
 
 WARNING: every entry below comes from the automatic shortlist scorer.
 README/code were not read by an editor, runtime was not tested.
